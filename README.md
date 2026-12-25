@@ -1,19 +1,25 @@
-# county-income-analysis
+# County-Level Income and Socioeconomic Regression Analysis
 
-An R analysis of the relationship between median household income and socioeconomic and demographic characteristics across 704 U.S. counties.
+## Overview
 
-## Project files
+This collaborative academic project examines the factors associated with median household income across 704 U.S. counties. The analysis uses county-level socioeconomic, housing, demographic, education, employment, and access variables to quantify relationships with income while controlling for potential confounders.
 
-- `Final_Project_code.Rmd` — data cleaning, exploratory analysis, multiple linear regression, model diagnostics, model selection, and 10-fold cross-validation.
-- `County_Data.csv` — county-level source data used by the analysis.
-- `STAT425_Final_Project_Report.pdf` — final project report with results and interpretation.
+The full project report is included in this repository.
 
-The R Markdown file applies the documented corrections for Richmond County, NY; Benton County, MO; Cass County, IN; and Neosho County, KS before fitting the models.
+## Methodology
 
-## Run the analysis
+The project applies data cleaning and exploratory analysis, multiple linear regression, variance inflation factors, regression diagnostics, and Box-Cox, square-root, and log transformation checks. Candidate models were compared through AIC-based stepwise selection and 10-fold cross-validation. A quadratic unemployment term was tested and retained in the final model.
 
-Open `Final_Project_code.Rmd` in RStudio and select **Knit**. The R Markdown document reads `County_Data.csv` from the project directory. It uses the R packages `car`, `lmtest`, `MASS`, and `leaps`; PDF rendering also requires a LaTeX installation.
+## Key Findings
 
-## Summary
+The full quadratic model explained 86.27% of the variation in median household income, with an adjusted R-squared of 0.8603 and a cross-validation RMSE of $6,861.87. Median gross rent, home value, bachelor's degree attainment, homeownership, broadband access, and the under-18 population were positively associated with income. Uninsured and older-population rates were negatively associated with income. Associations should be interpreted as non-causal.
 
-The final model includes all 11 predictors and a quadratic unemployment-rate term. It explains about 86.27% of the observed variation in county median household income. The analysis is observational, so the reported relationships are associations and do not establish causation. Remaining heteroscedasticity and non-normal residuals mean conventional inference should be interpreted cautiously.
+## Project Files
+
+- [R analysis](Final_Project_code.Rmd)
+- [County dataset](County_Data.csv)
+- [Final project report](STAT425_Final_Project_Report.pdf)
+
+## How to Run
+
+Open `Final_Project_code.Rmd` in RStudio and knit it to PDF. Ensure `County_Data.csv` remains in the project directory and install the required R packages: `car`, `lmtest`, `MASS`, and `leaps`. PDF output requires a working LaTeX installation.
