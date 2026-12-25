@@ -12,6 +12,7 @@ Implemented in R, the analysis includes data cleaning, exploratory analysis, mul
 
 - The full quadratic model explained **R² = 86.27%** of the variation in median household income, with **adjusted R² = 0.8603**.
 - 10-fold cross-validation RMSE was **$6,861.87**.
+- Including a quadratic unemployment term captured the nonlinear association with income and improved both AIC and 10-fold cross-validation RMSE compared with the corresponding linear model.
 - Median rent, home value, bachelor's degree attainment, homeownership, broadband access, and the under-18 share were positively associated with income.
 - Uninsured and 65-and-older population rates were negatively associated with income.
 - These findings identify county-level associations and do not establish causality.
