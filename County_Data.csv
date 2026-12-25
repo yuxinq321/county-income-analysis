@@ -1,0 +1,705 @@
+County,State,FIPS,MedianIncome,PerCapitaIncome,PovertyRate,MedianHomeValue,MedianRent,CommuteTime,UnempRate2025,LaborForce2026,Unemployed2026,UnempRate2026,BachelorRate,HighSchoolRate,Age65Plus,Under18,HomeownershipRate,BroadbandRate,UninsuredRate,AvgTemp,AnnualPrecip,CensusRegion,CensusDivision,MetroStatus
+"Steuben County, NY",New York,36101,65887,37718,14.5,137900,894,22.2,4,39436,1567,4,26.3,91.6,23,21.1,73.3,86.9,5.2,43.55,37.32,Northeast,Middle Atlantic,Micropolitan
+"Flagler County, FL",Florida,12035,77363,45065,9.9,364900,1722,27.4,4.8,56629,3027,5.3,31.3,93.4,33.3,15.2,83,88.9,11.6,70.96,52.26,South,South Atlantic,Metropolitan
+"Crisp County, GA",Georgia,13081,45105,28809,22.8,140200,778,20.6,3.3,9025,334,3.7,15.3,83.8,22.6,22.8,55.5,75.5,13.2,64.4,45.89,South,South Atlantic,Micropolitan
+"Lincoln County, NM",New Mexico,35027,53303,37148,15.5,233200,956,20,4.3,8244,372,4.5,32.2,94.7,34.6,16.5,76.8,84.7,15.2,56.8,11.16,West,Mountain,Micropolitan
+"Adams County, ID",Idaho,16003,61808,36243,12.4,376500,830,19.7,5,1891,121,6.4,21.6,92.9,32.5,16.1,84.7,76.8,10,42.9,32.45,West,Mountain,Nonmetropolitan
+"Honolulu County, HI",Hawaii,15003,106195,47516,8.8,897500,2083,26.7,2.3,479478,11311,2.4,38.5,93.2,21.7,19.3,59.8,92.4,3.6,77.6,17.13,South,Pacific,Metropolitan
+"Sedgwick County, KS",Kansas,20173,69365,37825,12.5,203300,998,19.3,4.1,271644,10843,4,32.1,89.5,17.5,23.7,63.1,91.9,12.1,56.65,34.33,Midwest,West North Central,Metropolitan
+"Livingston County, NY",New York,36051,74001,37593,9.9,174600,931,25.1,3.9,29339,1250,4.3,36,92.6,23.2,17.5,76.3,88.4,4.3,49.5,35.09,Northeast,Middle Atlantic,Metropolitan
+"Lewis County, NY",New York,36049,68182,33677,12.6,166100,837,24.2,4.3,12520,478,3.8,18.6,92.3,21.8,22.6,80.2,86.5,5.6,44.2,41.96,Northeast,Middle Atlantic,Nonmetropolitan
+"Jones County, GA",Georgia,13169,75500,35815,11.7,194500,964,29.8,3.4,12940,384,3,19.9,92,20.1,21.5,83.6,89.5,11.2,64,46,South,South Atlantic,Metropolitan
+"Albany County, NY",New York,36001,85333,48210,12.6,294600,1313,21.4,3.4,165063,6017,3.6,46.4,93.7,19.8,17.5,56.6,90.5,4.5,48.2,39.4,Northeast,Middle Atlantic,Metropolitan
+"Greensville County, VA",Virginia,51081,54668,20606,26.2,159400,969,28.6,6.6,3369,183,5.4,14.7,80.9,19.8,14.9,66.3,87.4,8.2,58.9,44.61,South,South Atlantic,Micropolitan
+"Lake County, IL",Illinois,17097,110416,57153,7.8,345700,1477,28.5,5.4,356006,15160,4.3,47.7,90.6,17.9,21.8,74.8,94.3,7.5,47.8,36.54,Midwest,East North Central,Metropolitan
+"Pottawattamie County, IA",Iowa,19155,73602,37477,13.9,195700,1018,19.8,3.8,47612,1460,3.1,23.6,90.7,20.8,21.8,69.9,86.2,6.4,49.4,35.3,Midwest,West North Central,Metropolitan
+"Wahkiakum County, WA",Washington,53069,62653,35882,11.5,396800,853,33.9,7.8,1233,95,7.7,21.8,93.5,34.1,15.9,86.54,85.1,10.1,52,79.8,West,Pacific,Nonmetropolitan
+"Meigs County, OH",Ohio,39105,46873,26289,14.9,119300,722,31.4,7.1,8264,309,3.7,12.2,86.4,23.4,20.2,75.4,78.2,9.4,52.55,41.42,Midwest,East North Central,Nonmetropolitan
+"Yellowstone County, MT",Montana,30111,76570,43898,8.3,349500,1131,18.6,3.2,89072,2513,2.8,34.1,95.5,20.2,21.8,69.6,91.4,10.4,47.8,13.4,West,Mountain,Metropolitan
+"Waldo County, ME",Maine,23027,72782,40336,11.1,257700,1021,26.6,3.7,18433,584,3.2,34.4,93.6,27.9,17,81.9,89.5,9,44.15,41.91,Northeast,New England,Nonmetropolitan
+"Lake County, CA",California,06033,60621,35372,19.7,324300,1368,32.4,7.3,26424,1607,6.1,17.8,87.6,25.1,20.9,72.2,87.1,7.4,56.8,31.5,West,Pacific,Micropolitan
+"Grant County, KY",Kentucky,21081,69178,31323,13.5,209500,862,26.9,4.4,12146,537,4.4,15.3,89.9,16.3,25.9,75.1,88.9,7.7,53.69,45.1,South,East South Central,Metropolitan
+"Baraga County, MI",Michigan,26013,55327,29010,14.6,138100,616,18.4,5.2,3048,194,6.4,14.8,91.8,25.8,18.1,78.5,83.9,6.4,43,33.01,Midwest,East North Central,Nonmetropolitan
+"Archuleta County, CO",Colorado,08007,83065,45172,10.5,478100,1432,22.2,3.7,6730,195,2.9,40.9,95.4,31.5,16.9,80.1,90,11.4,42.9,20.64,West,Mountain,Nonmetropolitan
+"Quitman County, GA",Georgia,13239,40179,26057,22.3,104600,918,25,6.8,707,45,6.4,12.4,80.9,36.3,15.4,84.3,66.5,13.6,64.75,51.24,South,South Atlantic,Micropolitan
+"DeKalb County, IL",Illinois,17037,70724,36298,11.6,243600,1049,26.7,6.7,51598,2117,4.1,33,92.2,16.6,21.1,61.4,92.7,7.7,48.2,37.6,Midwest,East North Central,Metropolitan
+"Webster County, IA",Iowa,19187,68975,35947,13.1,153800,785,20.2,3.6,17885,553,3.1,22,93,21.1,21.3,70.3,87.3,7.4,47,35.6,Midwest,West North Central,Micropolitan
+"Wabasha County, MN",Minnesota,27157,82007,43686,7,264400,830,24.2,3.7,11887,428,3.6,26.5,95.1,25.4,21,83.3,85.9,5.1,46.6,33.8,Midwest,West North Central,Metropolitan
+"Cheyenne County, CO",Colorado,08017,70865,42194,13.2,187500,926,15.1,2.6,918,20,2.2,26.1,92.2,24.4,24.8,72.6,90.6,13.1,53.2,17.6,West,Mountain,Nonmetropolitan
+"Lincoln County, MN",Minnesota,27081,69694,39497,12.3,164400,674,22,4.5,2952,123,4.2,25.7,94.2,27.4,22.1,81.4,88.3,6.6,44.8,29.9,Midwest,West North Central,Nonmetropolitan
+"Richmond County, NY",New York,36085,98333,44071,11.5,6755500,1733,43.1,4.2,247294,10400,4.2,35.7,88.4,19.3,20.4,67.7,91.1,5.2,55.15,46.23,Northeast,Middle Atlantic,Metropolitan
+"Stone County, MO",Missouri,29209,63520,35448,14.1,249000,896,27.1,5.7,14474,598,4.1,24.8,91.8,33.3,16.7,83.3,88.6,11.8,55.7,46.26,Midwest,West North Central,Nonmetropolitan
+"Cass County, MI",Michigan,26027,70443,39236,12.7,218000,916,24.4,5.2,22856,1111,4.9,21.8,90,24,20,81.6,88.6,7.7,47.7,40.77,Midwest,East North Central,Metropolitan
+"Clinton County, PA",Pennsylvania,42035,60816,32043,14.8,175900,820,23.6,4.8,17608,701,4,21.5,90.3,22.4,19.9,72.3,84.9,10.1,50,40.92,Northeast,Middle Atlantic,Micropolitan
+"Wilson County, TN",Tennessee,47189,95839,46888,7.3,428000,1486,30.1,2.9,91555,2345,2.6,37.8,93.4,17,23.1,77,93.6,8.8,58.25,52.85,South,East South Central,Metropolitan
+"Owsley County, KY",Kentucky,21189,22188,18731,34.6,80100,448,31.5,4.2,1325,72,5.4,7.1,70.4,22.1,23.3,70.1,73.3,7.6,57,44.68,South,East South Central,Nonmetropolitan
+"Rockingham County, NH",New Hampshire,33015,118331,61558,4.8,497500,1687,28.9,3.4,187775,5240,2.8,45.7,96.1,22.1,17.9,78.4,94.4,4.9,47.6,50.65,Northeast,New England,Metropolitan
+"Rowan County, KY",Kentucky,21205,54321,30395,20.8,161800,825,24.7,5.6,10875,577,5.3,25.9,87.3,16.4,18.7,61.5,93.4,7.7,56,50.87,South,East South Central,Nonmetropolitan
+"Austin County, TX",Texas,48015,75789,37650,11.1,296900,1137,28.5,3.9,15408,598,3.9,25.1,86.2,22.3,22.9,76.5,77.9,21,67.95,41.73,South,West South Central,Metropolitan
+"Mora County, NM",New Mexico,35033,53663,35004,19.2,122600,887,30.7,6.1,1386,77,5.6,34.3,93.7,34.7,15.7,86.7,63.3,12.2,48.45,18.68,West,Mountain,Micropolitan
+"Forsyth County, GA",Georgia,13117,143784,58249,4.5,550400,2090,30.6,2.7,150204,3793,2.5,57.1,94.4,14,24.6,84.4,97.7,9.5,58.7,54.15,South,South Atlantic,Metropolitan
+"Buffalo County, WI",Wisconsin,55011,70479,38280,8.8,213300,876,26.5,4,6911,201,2.9,22.1,92.7,26,19.4,77.5,87.8,6.9,47.5,35.47,Midwest,East North Central,Nonmetropolitan
+"Alexander County, IL",Illinois,17003,48493,54342,24.8,59800,656,30.6,6.8,1604,98,6.1,12.6,87.4,28.5,18.3,77.48,61.9,6.6,58.1,51,Midwest,East North Central,Metropolitan
+"Custer County, ID",Idaho,16037,67574,31839,14.7,381700,691,17.3,4.8,1920,78,4.1,29.3,93.9,32.8,17,76.8,85.9,12.6,44.4,6.93,West,Mountain,Nonmetropolitan
+"Guilford County, NC",North Carolina,37081,68642,39376,13.5,259900,1163,22,4.3,264677,10383,3.9,39,90.8,18,21.2,59.9,91.2,10.1,59.6,43.95,South,South Atlantic,Metropolitan
+"Sanders County, MT",Montana,30089,57476,32019,13.9,359000,820,22,6,5053,223,4.4,21.5,91.7,34.9,16.4,81.3,87.8,18.6,47.7,22.05,West,Mountain,Nonmetropolitan
+"Henry County, TN",Tennessee,47079,50613,30246,17.1,160200,761,21.6,4.1,12882,489,3.8,19.1,89.2,25.8,19.6,73.5,84.8,12.4,57.65,53.6,South,East South Central,Micropolitan
+"Fayette County, OH",Ohio,39047,63275,33678,12.1,170700,822,27,5,13465,394,2.9,14.4,86.8,18.8,23.1,64.7,85.1,8.9,52.8,40,Midwest,East North Central,Micropolitan
+"Fillmore County, MN",Minnesota,27045,77512,38354,8.1,221100,797,25.7,2.7,11719,410,3.5,24.1,93.3,24.4,23,82.6,87,7.9,45.15,33.08,Midwest,West North Central,Metropolitan
+"Boone County, MO",Missouri,29019,72758,40954,14.3,272800,1088,18.7,3.4,104181,3185,3.1,51.5,95.4,15.4,19.7,57.7,91.3,7.6,54.5,42.64,Midwest,West North Central,Metropolitan
+"Rockdale County, GA",Georgia,13247,77247,36897,11.8,292900,1525,33.7,4,48540,1777,3.7,32.4,91.3,17.1,22,69.6,93.2,14.3,61.75,49.46,South,South Atlantic,Metropolitan
+"Gunnison County, CO",Colorado,08051,84527,52685,11,621800,1252,20.2,3.5,9567,376,3.9,64.7,97.6,16.6,15.5,66.8,92.3,6.1,36.95,10.63,West,Mountain,Nonmetropolitan
+"Choctaw County, AL",Alabama,01023,47813,28953,21.9,123400,543,33.6,5.4,4131,201,4.9,15.8,86.2,26.4,18.7,82.4,76.1,10.5,66,64.68,South,East South Central,Nonmetropolitan
+"Mason County, TX",Texas,48319,74180,34261,11.2,293600,800,30.7,4,1716,61,3.6,38.8,81.9,34.7,18.7,79.7,88.2,25.6,64,29.2,South,West South Central,Nonmetropolitan
+"Washington County, GA",Georgia,13303,46023,25101,25.1,112500,858,23.3,3.7,7805,267,3.4,16.9,84.2,21.7,20,64.5,83,13.9,64.47,46.7,South,South Atlantic,Nonmetropolitan
+"Lincoln County, MT",Montana,30053,47143,29958,15.1,296500,762,18.5,6.3,8501,482,5.7,18.9,90.5,32.1,18.1,77.6,86.6,15.8,47.4,19.15,West,Mountain,Nonmetropolitan
+"Grant County, ND",North Dakota,38037,57875,38687,16.9,93200,675,20.5,2.4,1196,22,1.8,20.7,88.9,31.2,21.3,83.4,80.5,7.9,41,17,Midwest,West North Central,Nonmetropolitan
+"Walthall County, MS",Mississippi,28147,48905,29325,22.3,126600,790,36.5,4.7,5017,195,3.9,12.9,80.5,23.4,22.1,80.3,81.6,16.2,66.15,63.73,South,East South Central,Micropolitan
+"Robertson County, KY",Kentucky,21201,51830,26050,17.3,165100,548,29.4,5.8,866,46,5.3,13.8,81.5,23.9,21.5,79.5,78.3,6.7,54.3,45.95,South,East South Central,Nonmetropolitan
+"Huerfano County, CO",Colorado,08055,52526,36579,19.2,247800,838,21.1,6.6,2418,141,5.8,26.4,93.1,36,14.5,75.1,77.9,12.2,49,15.53,West,Mountain,Nonmetropolitan
+"Canyon County, ID",Idaho,16027,76488,32651,9.9,390000,1347,25.3,3.7,136749,4707,3.4,23.2,87.7,14.9,26,75.5,93.4,14.2,52.36,9.55,West,Mountain,Metropolitan
+"LaGrange County, IN",Indiana,18087,84847,34018,8.4,225900,839,21.8,3.3,18995,541,2.8,11.5,58.9,15.5,31.5,83,66.9,31.3,49.8,37.4,Midwest,East North Central,Micropolitan
+"Nash County, NC",North Carolina,37127,62426,35344,12.5,191000,953,23.7,4.8,42119,1853,4.4,22.1,87.1,21.7,21.2,63.6,84.7,11.2,60.5,44.38,South,South Atlantic,Metropolitan
+"Iron County, MI",Michigan,26071,55940,34784,14.2,109100,716,20,5.9,4020,292,7.3,22.5,94.7,34,16.3,84.5,83.1,6.7,38.5,30.53,Midwest,East North Central,Nonmetropolitan
+"Hall County, NE",Nebraska,31079,69251,35502,15.1,224600,943,17.5,3.7,35623,1006,2.8,21.5,85.2,16.5,26.2,62,89.9,11.5,50.75,26.61,Midwest,West North Central,Metropolitan
+"Chesterfield County, SC",South Carolina,45025,49235,29214,18.5,116200,762,24.5,5.1,19475,850,4.4,13.6,82.6,20.8,22.4,72.8,82.8,12.7,61.9,48.62,South,South Atlantic,Metropolitan
+"McCurtain County, OK",Oklahoma,40089,51929,26045,21.2,144500,700,24,4,15314,742,4.8,16.3,86.1,18.7,26.2,73.1,81.5,15.6,62.4,54.51,South,West South Central,Micropolitan
+"Smith County, KS",Kansas,20183,59135,36266,10.5,94100,635,14.3,3.2,1782,63,3.5,25.6,95.6,30.8,20.9,84.8,85.5,9.5,53.45,25.75,Midwest,West North Central,Nonmetropolitan
+"Benton County, OR",Oregon,41003,77702,45624,14.3,513000,1410,19.6,4.3,50659,2040,4,54.2,95.4,20.2,14.4,56.9,92.9,5.9,52.65,42.76,West,Pacific,Metropolitan
+"Hamilton County, TX",Texas,48193,58219,35419,13.7,147700,885,18,4.2,3307,146,4.4,26.8,88.9,25.9,21.7,78.7,84.5,23.3,67.8,33.5,South,West South Central,Micropolitan
+"Anne Arundel County, MD",Maryland,24003,124911,59733,6.6,467900,2071,28.9,3.4,316184,10435,3.3,45.8,93.6,17.6,21.6,75.1,95.5,5.4,57.7,43.99,South,South Atlantic,Metropolitan
+"Becker County, MN",Minnesota,27005,71388,41842,12.8,291000,920,21.7,5.6,18744,704,3.8,28,93.2,25.4,22.5,77.2,88.8,6.6,42.1,27.43,Midwest,West North Central,Micropolitan
+"Washita County, OK",Oklahoma,40149,63501,33237,16.3,118400,815,22.4,2.9,5496,193,3.5,20.3,88.2,21.6,23.9,76,84.1,15.3,60.58,29.14,South,West South Central,Micropolitan
+"Escambia County, AL",Alabama,01053,48225,23983,19.7,136500,766,24.6,3.5,13107,548,4.2,13.5,84.4,21,22.2,70.9,79,10.4,67.6,55.21,South,East South Central,Micropolitan
+"Wayne County, IA",Iowa,19185,61964,36445,12.9,111300,659,25.4,3.1,3452,83,2.4,17.2,90.9,22.3,26.4,80.9,79.4,8.2,49.5,35.49,Midwest,West North Central,Nonmetropolitan
+"Utah County, UT",Utah,49049,100671,37082,9,538700,1541,22.6,3.6,360904,12754,3.5,44.4,95.1,8.8,29.8,68.3,93.4,8.1,54.6,17.19,West,Mountain,Metropolitan
+"Hardee County, FL",Florida,12049,60489,28365,18.9,153600,962,26.8,4.7,10524,543,5.2,12.1,76.9,17.7,24.7,71.4,88.2,18,72.7,52,South,South Atlantic,Micropolitan
+"Atoka County, OK",Oklahoma,40005,54785,26352,19.5,157600,708,27.5,3.6,5784,267,4.6,16.9,85,20,20.9,74.4,79.5,17.6,61.5,42.84,South,West South Central,Nonmetropolitan
+"Allegan County, MI",Michigan,26005,83283,39282,8.2,267100,1100,24.2,4.5,62159,2585,4.2,27.1,92.4,20.7,22,87.4,91.6,6.4,46.35,40.42,Midwest,East North Central,Nonmetropolitan
+"Huntington County, IN",Indiana,18069,66301,34854,8.8,161600,879,22,3.3,19775,544,2.8,21.3,92.7,21.5,21.4,77.4,87.4,7.6,50.4,39.05,Midwest,East North Central,Metropolitan
+"Lyon County, MN",Minnesota,27083,75303,39073,11.1,200700,781,14.6,3.9,13251,493,3.7,31.1,92.4,20,25.2,72.5,91.2,7,45.1,28.9,Midwest,West North Central,Micropolitan
+"Cleveland County, NC",North Carolina,37045,58534,30294,16.3,200000,914,25.3,4.4,44004,1826,4.1,22,88.4,20.2,21.9,70.9,85,10.1,59.8,39.9,South,South Atlantic,Micropolitan
+"Hand County, SD",South Dakota,46059,74635,45342,5.2,159300,587,13.2,1.7,1802,28,1.6,28.4,95.1,24.2,25.3,65.5,85.9,6.3,44.9,22.7,Midwest,West North Central,Nonmetropolitan
+"Ralls County, MO",Missouri,29173,65388,31088,8.5,168200,749,22.2,3.8,5184,167,3.2,17,91.9,24.5,20.5,85.5,87.9,9.6,54,39,Midwest,West North Central,Micropolitan
+"Cass County, IN",Indiana,18017,88946,106397,8.7,118700,1535,1535,5.9,17946,607,3.4,39.9,93.5,25,21.1,67.4,88,13.2,50.5,41.2,Midwest,East North Central,Micropolitan
+"Franklin County, MS",Mississippi,28037,52939,33131,18.8,101900,725,33.4,5.1,2751,116,4.2,19,87.7,24.9,21.5,81.7,86.1,12.2,65.7,61.02,South,East South Central,Nonmetropolitan
+"Anderson County, KY",Kentucky,21005,74488,35735,9.5,225100,927,30.4,4.4,11976,514,4.3,26.2,90.5,16.9,23.4,77.6,88.7,7,55.8,47.2,South,East South Central,Micropolitan
+"Gasconade County, MO",Missouri,29073,64232,35800,12.1,179900,743,27.2,3.7,7204,218,3,18.1,91,26.2,21,80.9,85.2,10.7,55.1,43.39,Midwest,West North Central,Nonmetropolitan
+"Richland County, OH",Ohio,39139,59509,31336,13.5,164800,824,21.8,5.3,51919,1679,3.2,17.9,90,22.2,20.9,67.9,87.9,9.7,49.73,40.69,Midwest,East North Central,Metropolitan
+"Humboldt County, CA",California,06023,61160,36080,18,446900,1287,19,5.3,59826,2610,4.4,33.1,91.9,22.3,17.9,56.5,90.9,5.9,52.9,40.31,West,Pacific,Nonmetropolitan
+"Floyd County, TX",Texas,48153,58462,33032,17.3,89600,676,17,4.1,2528,101,4,14.9,92.9,21.7,25.3,74,77.8,24.1,60,19,South,West South Central,Nonmetropolitan
+"Wyoming County, PA",Pennsylvania,42131,72460,40663,9.7,215400,943,25.6,4.5,12428,484,3.9,22.1,92.7,24.3,18.4,77.9,87,6.8,47.7,44.25,Northeast,Middle Atlantic,Metropolitan
+"Bent County, CO",Colorado,08011,50179,22556,28.9,146900,1162,22.2,4.6,1672,68,4.1,15.7,82.9,19.9,14.7,65.2,83.3,13.7,54.25,13.63,West,Mountain,Nonmetropolitan
+"Carson County, TX",Texas,48065,85231,42049,9.5,143000,956,24.5,2.9,3132,99,3.2,26.4,93.8,22.2,22.9,79.2,83.9,12.9,55.1,22.24,South,West South Central,Metropolitan
+"Scioto County, OH",Ohio,39145,50609,28749,19.1,137900,742,27.9,6.7,29016,1106,3.8,18.2,88.8,20.6,21.3,68.4,86.3,8.3,50.2,31.77,Midwest,East North Central,Micropolitan
+"Lancaster County, NE",Nebraska,31109,74793,41036,11.8,275200,1085,19,2.9,192725,5060,2.6,41.9,93.6,16.8,21.6,58.9,92.8,6.4,52.3,29.34,Midwest,West North Central,Metropolitan
+"DeKalb County, GA",Georgia,13089,80644,46998,12.7,357800,1692,30.4,3.6,407479,13540,3.3,47.4,90.8,15.1,21.2,58.8,93.7,14.5,62.55,49.74,South,South Atlantic,Metropolitan
+"Scurry County, TX",Texas,48415,60039,29633,15.1,113800,1020,20.3,3.8,7441,287,3.9,13,82,18.2,25,76.8,84.4,18.5,62.5,22.68,South,West South Central,Metropolitan
+"Bureau County, IL",Illinois,17011,69257,37423,9.2,126900,832,21.1,5.2,15068,689,4.6,21.7,91.5,24.9,19.9,76.1,86.3,7.3,52.2,37.78,Midwest,East North Central,Micropolitan
+"Wilkes County, NC",North Carolina,37193,51721,27947,15.3,168800,723,25.9,4,25306,915,3.6,16.9,81.7,24.7,19.5,73.5,88.1,12.7,55.8,50.56,South,South Atlantic,Micropolitan
+"Woodbury County, IA",Iowa,19193,73658,35564,13.6,183200,981,18.1,3.5,56523,1639,2.9,24.3,87.6,16.9,24.9,68.2,87.3,9,48.45,27.73,Midwest,West North Central,Metropolitan
+"Warren County, MS",Mississippi,28149,59401,34305,18.8,156400,888,21.4,4.3,18240,775,4.2,28.8,88.3,22,22.6,69.9,84.2,10.4,65.45,58.03,South,East South Central,Micropolitan
+"Rock County, MN",Minnesota,27133,71295,38826,8.9,224300,698,19.6,2.9,5412,173,3.2,26.3,93.4,23.6,22.2,76.6,90.1,5.9,46,29.49,Midwest,West North Central,Metropolitan
+"Torrance County, NM",New Mexico,35057,57842,30139,20.2,159700,872,37.3,5.3,6123,374,6.1,16.6,86.9,24.3,20.7,81.7,82.6,17,51.54,14.31,West,Mountain,Metropolitan
+"Quay County, NM",New Mexico,35037,41946,31573,20.6,87200,712,11.4,3.9,3367,159,4.7,19.6,92.1,28.3,20.4,71.6,76.4,11.2,58.5,17.11,West,Mountain,Nonmetropolitan
+"Halifax County, VA",Virginia,51083,52013,28215,15,155700,790,24.8,4.7,14511,656,4.5,19.7,83.9,27.7,19.5,74.6,71.2,9.9,56.75,44.84,South,South Atlantic,Nonmetropolitan
+"Juab County, UT",Utah,49023,101786,34034,7.7,425400,907,23.9,3.7,6066,212,3.5,20,94.2,13.6,32.5,83.8,89,10.8,50.3,15.46,West,Mountain,Metropolitan
+"Saline County, NE",Nebraska,31151,79910,33693,7.6,197400,914,21.5,3.4,7207,227,3.1,21.8,82.3,18.2,25.7,75.9,84.6,12,52.2,29.45,Midwest,West North Central,Nonmetropolitan
+"San Mateo County, CA",California,06081,158855,84288,7.2,1559600,2922,26.4,3.9,404663,12793,3.2,53.7,90.2,19.4,18.5,58.5,95.7,4.4,58.7,19.64,West,Pacific,Metropolitan
+"Wakulla County, FL",Florida,12129,81895,34149,11.8,258300,1108,32.3,3.4,17752,724,4.1,23.3,88.4,20.1,20.3,81.9,88.9,11.5,68.7,54.9,South,South Atlantic,Metropolitan
+"Mendocino County, CA",California,06045,69264,38760,13.4,512200,1317,21.5,5.9,36560,1705,4.7,25.2,87.3,26.4,19.5,61.7,89.6,8.3,58.3,50.17,West,Pacific,Micropolitan
+"Lawrence County, AL",Alabama,01079,66071,32568,16.1,172300,753,30,2.5,16286,486,3,15.2,85,20.5,21.5,81.7,79,11,60.35,57.22,South,East South Central,Metropolitan
+"Huron County, OH",Ohio,39077,67878,33599,11.7,166000,848,22.4,5.7,28597,834,2.9,16.7,90.9,21,22.3,74,88.4,8.2,50.3,39,Midwest,East North Central,Micropolitan
+"Pierce County, GA",Georgia,13229,60517,33633,17.2,153300,799,26.4,3.7,8054,269,3.3,20.2,88.1,19.5,23.7,76.5,82.9,15.8,66.1,48.8,South,South Atlantic,Nonmetropolitan
+"Howard County, NE",Nebraska,31093,76767,38592,9.5,209100,777,26.7,2.5,3584,81,2.3,26,95.9,24.5,23.5,78.2,85.3,7,51.7,27.32,Midwest,West North Central,Nonmetropolitan
+"Owen County, IN",Indiana,18119,62464,34451,12.2,172400,911,35.5,3.7,10482,341,3.3,16.8,87.6,22.7,19.8,81.4,81.2,10,52.05,48.06,Midwest,East North Central,Metropolitan
+"Franklin County, MO",Missouri,29071,73165,37792,9,227600,893,28.3,3.7,53988,1736,3.2,23.7,90.8,21.8,21.4,76.5,90,8.8,56,42.5,Northeast,West North Central,Metropolitan
+"Duval County, TX",Texas,48131,49038,22146,24.8,89400,741,29.8,4.6,4043,195,4.8,6.8,76.5,19.1,24.1,70.4,68.9,17.3,76,14.08,South,West South Central,Nonmetropolitan
+"Seneca County, NY",New York,36099,68089,37704,13.4,155400,957,21.3,3.8,13936,511,3.7,25.2,84.7,23.5,20.3,71,86.4,6.9,48.2,36.8,Northeast,Middle Atlantic,Micropolitan
+"Walker County, AL",Alabama,01127,56509,29460,18.1,135900,756,31.2,2.8,27054,889,3.3,16.6,84.2,21.1,22.5,76.1,84.7,11.3,61.1,61.76,South,East South Central,Metropolitan
+"Levy County, FL",Florida,12075,56750,33050,17.6,190600,850,30.4,4.6,19013,1014,5.3,16.5,88.1,26.7,19.2,81.4,80.8,16.5,69.3,48.31,South,South Atlantic,Metropolitan
+"Garfield County, NE",Nebraska,31071,62804,33531,11.8,176600,490,14.8,3,885,26,2.9,29.7,95.7,26,22.9,76,87.9,7.1,47.45,25.68,Midwest,West North Central,Nonmetropolitan
+"Granite County, MT",Montana,30039,59265,39904,12.2,352700,675,27.6,5.4,1282,67,5.2,34.2,93.6,30.2,15.4,77.9,86.9,12.7,39.36,23.86,West,Mountain,Nonmetropolitan
+"Union County, NM",New Mexico,35059,46694,38234,18.3,122700,683,16.7,3.6,1403,50,3.6,18.4,89,22.6,19.1,74.4,84.1,20.3,52.4,16,West,Mountain,Nonmetropolitan
+"Buffalo County, NE",Nebraska,31019,75911,38628,8.7,246400,936,16,2.5,29334,687,2.3,34.4,93.8,17.9,22.7,66.4,91.1,7.6,50.9,25.23,Midwest,West North Central,Micropolitan
+"Barrow County, GA",Georgia,13013,80653,33600,8.6,294700,1318,33.5,2.9,49818,1311,2.6,21.2,88.6,14.3,24.4,78.5,94.2,15.2,59.65,53.15,South,South Atlantic,Metropolitan
+"Watauga County, NC",North Carolina,37189,51693,34167,20.8,358900,1127,21.2,3.5,28108,883,3.1,48.1,92.6,18.7,11,62.1,90.7,10.8,50.25,52.65,South,South Atlantic,Nonmetropolitan
+"Fountain County, IN",Indiana,18045,62542,32433,11.4,143400,843,25.1,3.7,8261,241,2.9,14.7,91.1,21.6,22.9,74.6,89.6,7.9,53,45.15,Midwest,East North Central,Nonmetropolitan
+"Clark County, KY",Kentucky,21049,64348,37681,14.1,205800,938,24.2,4.3,17941,762,4.2,22.9,89.1,19.3,21.8,70.7,90.9,6.4,56,61.32,South,East South Central,Metropolitan
+"Anderson County, TN",Tennessee,47001,66183,37400,11.5,239400,1031,24.5,3.36,36534,1057,2.9,27.5,91.3,21.3,20.5,71.7,90.2,9.9,55.85,54.12,South,East South Central,Metropolitan
+"Atchison County, MO",Missouri,29005,58750,34574,12.1,106800,631,20.3,3.2,2824,68,2.4,22.2,91.5,25.2,20.1,76.8,87.5,10.5,53.54,28.48,Midwest,West North Central,Nonmetropolitan
+"Valencia County, NM",New Mexico,35061,58933,30718,15,223000,1015,30.2,4.5,32945,1636,5,20.9,86.1,19.9,22.5,83.2,83.8,14,56.1,9.2,West,Mountain,Metropolitan
+"Warren County, IL",Illinois,17187,67385,35164,14,105000,788,18.8,4.4,7649,309,4,22,87.1,22.4,21.6,75.2,84.7,8.7,50.7,38.37,Midwest,East North Central,Nonmetropolitan
+"Laurel County, KY",Kentucky,21125,57771,27836,17.8,159500,813,22.6,5.6,23312,1366,5.9,17.5,84.5,19.1,21.9,71.6,90.7,9.4,55.7,52.65,South,East South Central,Micropolitan
+"Chisago County, MN",Minnesota,27025,99400,44346,6.4,351900,1186,31,4.4,31606,1279,4,24.4,95.9,19.5,21.8,85.9,92.9,4.6,44.3,32.08,Midwest,West North Central,Metropolitan
+"Jefferson County, OK",Oklahoma,40067,48668,26783,19,82500,647,27.1,4.9,2051,121,5.9,16,84.9,22.9,23.5,70.9,74.3,14.5,63.2,35.07,South,West South Central,Nonmetropolitan
+"Morgan County, IL",Illinois,17137,66306,35963,14.1,130800,722,18.7,4.1,14743,587,4,22.6,89.5,22.9,19,72.8,85.3,6.8,51.85,39.41,Midwest,East North Central,Micropolitan
+"Cottle County, TX",Texas,48101,59063,32542,19,59300,264,17.8,2.4,1105,19,1.7,21.1,80.5,29.1,18.2,83.2,72.8,17.2,62.8,24.89,South,West South Central,Nonmetropolitan
+"DuPage County, IL",Illinois,17043,112096,58189,6.3,391400,1688,27.7,3.9,513012,22325,4.4,51.8,93,19.4,21.2,73.1,94.8,6.1,50.3,38.7,Midwest,East North Central,Metropolitan
+"Johnson County, IA",Iowa,19103,74935,45136,17.7,308600,1122,19.4,2.7,89554,2159,2.4,55.2,96.3,15.3,19,59.4,89.2,6,51.2,37.64,Midwest,West North Central,Metropolitan
+"Dane County, WI",Wisconsin,55025,89975,53181,9.9,394800,1398,20.6,2.6,339793,8461,2.5,55.3,96.4,16.9,18.6,63.6,92.9,4.6,45.5,32.44,Midwest,East North Central,Metropolitan
+"Jasper County, IA",Iowa,19099,71311,39394,9.3,186300,836,23.3,3.6,19502,575,2.9,20,94,21.7,21.4,72.3,90.4,6.3,48.3,35.51,Midwest,West North Central,Metropolitan
+"Jackson County, OK",Oklahoma,40065,62799,33346,16.4,158400,842,13.1,2.7,11890,448,3.8,24.8,86.6,18,24.2,59.2,89.5,14.1,62.47,27,South,West South Central,Nonmetropolitan
+"Shelby County, IL",Illinois,17173,72095,34820,8.8,137100,814,20.8,3.9,10482,378,3.6,18.3,94.9,25.3,21.2,78.4,88.6,5.6,53.4,39.31,Midwest,East North Central,Nonmetropolitan
+"Cavalier County, ND",North Dakota,38019,69531,47476,9.7,125800,786,18.8,3.2,1792,43,2.4,22.1,92.4,27.8,22.7,81.3,88,5.9,36.8,19.45,Midwest,West North Central,Nonmetropolitan
+"Steele County, ND",North Dakota,38091,77500,43071,7.4,130700,738,18.2,3.1,904,25,2.8,28.9,95.4,27.8,21.7,77.8,77.7,6.8,40.2,19.76,Midwest,West North Central,Nonmetropolitan
+"Corson County, SD",South Dakota,46031,44406,22830,37.9,69800,496,21,4.1,1103,31,2.8,19,86.1,12.9,35.6,59.1,85.1,10.2,43.11,16.86,Midwest,West North Central,Nonmetropolitan
+"Jerome County, ID",Idaho,16053,71724,29353,11.1,271800,966,21.7,3.3,12985,389,3,14,73.5,14.1,28.9,75.2,89.4,18.4,50.4,10.3,West,Mountain,Micropolitan
+"Marshall County, WV",West Virginia,54051,59169,34200,17.6,149800,837,24.6,4.5,12463,490,3.9,20.5,92.5,26.1,18.4,78.4,85.7,5.7,57,44,South,South Atlantic,Metropolitan
+"Jefferson County, IN",Indiana,18077,64577,33000,14.2,194600,890,22.2,3.7,15516,502,3.2,19.8,90,21.2,20.4,71.8,86.9,9.2,55.75,47.88,Midwest,East North Central,Micropolitan
+"Knox County, NE",Nebraska,31107,64636,33627,12.1,127700,647,19.5,2.9,4105,96,2.3,19,92.6,27.4,24.9,78.43,83.1,9.5,49.95,25.63,Midwest,West North Central,Nonmetropolitan
+"Cherokee County, KS",Kansas,20021,57668,29963,16.3,100100,799,20,3.6,9309,369,4,19.4,89.4,21.7,22.7,75.5,87,11.7,57.45,45.41,Midwest,West North Central,Metropolitan
+"Macon County, GA",Georgia,13193,41031,24614,29.9,97300,655,22.6,4.7,4140,197,4.8,11,77.4,22.7,17.8,62.86,76.5,20.3,64.45,45.72,South,South Atlantic,Metropolitan
+"Crawford County, IL",Illinois,17033,71674,36486,14.5,121100,811,18.1,3.9,8502,322,3.8,20.6,90.5,11.2,19.6,81.9,88.5,6.8,53.85,42.6,Midwest,East North Central,Nonmetropolitan
+"Lake County, IN",Indiana,18089,71493,37284,13.3,230600,1131,28.5,5.1,243051,10549,4.3,25.8,90.2,19.2,22.4,71.7,89.7,8.7,50.5,36,Midwest,East North Central,Metropolitan
+"Columbia County, OR",Oregon,41009,87458,39867,9.8,421600,1373,31.7,6,26267,1427,5.4,19.8,89.7,22.5,20,76.1,93.3,5.8,51.95,42.8,West,Pacific,Metropolitan
+"Lonoke County, AR",Arkansas,05085,72828,35389,10,193600,1025,29.5,3.5,38144,1249,3.3,22.1,90.7,16.9,23.9,75,89.9,9.1,60.95,50.7,South,West South Central,Metropolitan
+"Telfair County, GA",Georgia,13271,50929,20994,25.7,113300,712,27.2,5.4,3073,144,4.7,10.1,77.9,19.6,20,64.9,79.3,16.2,65.26,47.6,South,South Atlantic,Nonmetropolitan
+"Green County, KY",Kentucky,21087,46798,26178,17.9,125000,610,27.2,5.08,4502,231,5.1,17.4,87.4,22.7,21.7,77.6,84.3,9.2,56.5,51.53,South,East South Central,Micropolitan
+"Tippecanoe County, IN",Indiana,18157,60636,33313,16.8,239300,1124,17.9,3.5,103838,3163,3,40.5,92.3,14,20,53.4,91.3,8.2,51.25,39.01,Midwest,East North Central,Metropolitan
+"Newton County, GA",Georgia,13217,68706,29854,12.8,255300,1207,31.9,4.1,61274,2284,3.7,25,90.2,14,25.7,72.3,89.4,13.2,61.3,49.7,South,South Atlantic,Nonmetropolitan
+"Orange County, NY",New York,36071,97178,43052,12,387900,1680,34.1,3.9,191995,7634,4,32.5,89.8,15.9,25,67.8,89.3,5.4,51,43.94,Northeast,Middle Atlantic,Metropolitan
+"Transylvania County, NC",North Carolina,37175,66184,40147,12,373600,967,21.9,3.7,14158,469,3.3,40,93.9,31.7,16,74.7,86.9,10.1,54.75,66.93,South,South Atlantic,Micropolitan
+"Weston County, WY",Wyoming,56045,89509,45697,10.5,221700,698,30.2,3.4,3016,76,2.5,20.1,90.9,26.5,19,86.8,82.2,14.1,45.5,15.3,West,Mountain,Micropolitan
+"Hardin County, IA",Iowa,19083,65069,36477,12.5,122500,795,21.6,3.1,8905,225,2.5,21.9,93,25.1,20.3,73.6,85.4,7.7,46.8,36.7,Midwest,West North Central,Nonmetropolitan
+"Kalawao County, HI",Hawaii,15005,73750,44316,9.9,904700,1271,16.8,2.8,82606,2010,2.4,22.4,80.6,53.7,15.9,65.6,90,4.7,74.55,24.65,West,Pacific,Metropolitan
+"Lawrence County, MO",Missouri,29109,61215,28600,12.6,175100,800,25,4.2,17603,604,3.4,16.9,87.3,19.6,25.2,73.9,85.1,14,55.95,46.26,Midwest,West North Central,Nonmetropolitan
+"Rusk County, WI",Wisconsin,55107,59944,33309,13.9,163400,874,26.9,4.7,5808,214,3.7,16.9,92.9,29.2,19.4,77.9,84.9,7.6,42,33.86,Midwest,East North Central,Nonmetropolitan
+"Mower County, MN",Minnesota,27099,73074,36188,9.2,185200,927,20.7,3.7,20635,773,3.7,23.9,88.6,19.1,25.1,77.6,87.9,8.7,44.1,34.52,Midwest,West North Central,Micropolitan
+"La Paz County, AZ",Arizona,04012,49478,34376,18.7,135800,802,13.2,7.4,5735,371,6.5,13.5,85.1,38.6,17.3,72.1,78.9,17.6,73.2,3.56,West,Mountain,Nonmetropolitan
+"Wood County, WI",Wisconsin,55141,67989,37943,11.3,175600,856,20.7,3.5,34970,1086,3.1,21.4,94.5,24.6,20.6,72.6,89.8,6.1,44,32.65,Midwest,East North Central,Micropolitan
+"Dimmit County, TX",Texas,48127,38808,24227,41.1,85500,823,24.8,7,2792,189,6.8,9.8,73.3,16.2,26,66.5,73.9,16.3,58.3,19.93,South,West South Central,Nonmetropolitan
+"Cumberland County, NJ",New Jersey,34011,67436,32721,14.2,221400,1282,25.5,8.1,65251,4076,6.2,18.9,81.6,17,23.1,66.5,89.5,12.1,55,43.09,Northeast,Middle Atlantic,Metropolitan
+"Crawford County, IA",Iowa,19047,67027,34517,11.7,153700,743,17.2,4.6,8405,301,3.6,17.7,83.6,20.5,25.4,76,87.1,10.1,49.2,32.29,Midwest,West North Central,Nonmetropolitan
+"McLeod County, MN",Minnesota,27085,80084,42495,8,246100,941,23,4.3,20049,748,3.7,20.2,93.7,22.2,20.9,77.4,88.5,9.6,43.25,27.62,Midwest,West North Central,Micropolitan
+"McKinley County, NM",New Mexico,35031,47668,20856,26.2,78700,859,27,5.6,22579,1355,6,13.3,81.8,16.3,24.7,69.8,64.8,14.7,48.9,11.54,West,Mountain,Micropolitan
+"Brunswick County, NC",North Carolina,37019,77024,45985,9,349800,1351,25.7,4.3,68948,2768,4,34.7,93.5,36.6,13.6,84.6,93.3,9.4,63.46,55.22,South,South Atlantic,Metropolitan
+"Caswell County, NC",North Carolina,37033,59755,30179,16.8,164500,727,30.6,3.7,9647,325,3.4,17.9,84.3,25.4,18.3,75.3,83.3,12.3,58.55,48,South,South Atlantic,Nonmetropolitan
+"Cape Girardeau County, MO",Missouri,29031,68464,35813,12.4,220700,881,19.5,3.7,43315,1413,3.3,33.1,92.6,19.7,20.8,66.8,89.5,8.8,56.8,46.85,Midwest,West North Central,Metropolitan
+"Breckinridge County, KY",Kentucky,21027,58822,44420,18.3,156700,733,32.7,5.3,8498,470,5.5,14.2,85.9,21.6,22.6,84.46,83.9,9.5,55.4,52.78,South,East South Central,Nonmetropolitan
+"Codington County, SD",South Dakota,46029,72727,39825,8.3,237700,938,14.1,2,16621,269,1.6,21.4,93.9,21.1,21.8,69.8,87.6,9.5,43,22.71,Midwest,West North Central,Micropolitan
+"Logan County, OK",Oklahoma,40083,83899,39998,9.3,246700,891,29,3.3,26336,1162,4.4,31.4,91.5,18.4,23,85.2,91.2,13.6,61,34.7,South,West South Central,Metropolitan
+"Neshoba County, MS",Mississippi,28099,57013,26732,18.6,100000,839,25.8,3.6,12301,385,3.1,17.7,84.8,18.1,26.3,78.1,81.1,12.8,64.2,60.49,South,East South Central,Nonmetropolitan
+"Warren County, NY",New York,36113,78442,47932,12.4,267400,1105,21.5,3.8,31579,1169,3.7,36.4,93.3,27.3,16.5,72.1,90.7,5,44.85,39.04,Northeast,Middle Atlantic,Metropolitan
+"Billings County, ND",North Dakota,38007,86806,45936,9,331000,621,24.4,2.2,687,9,1.3,32.6,95.2,24.6,21.5,77.9,80.8,7.9,43.1,15.79,Midwest,West North Central,Micropolitan
+"Gallatin County, MT",Montana,30031,93528,54482,7.1,667600,1694,18.3,2.5,78043,2025,2.6,54.3,97.2,14.9,17.7,61.1,93.3,8.9,43.95,16.23,West,Mountain,Metropolitan
+"Iosco County, MI",Michigan,26069,50066,32108,14.4,142200,719,21,8.2,9193,630,6.9,19.3,90.2,33,17,82.1,84.9,5.9,45.5,31.5,Midwest,East North Central,Nonmetropolitan
+"Sangamon County, IL",Illinois,17167,75357,44151,9.7,176300,983,19.7,4.4,90461,3851,4.3,36.6,94.1,21.4,21,71.3,90.6,5.5,54,38.04,Midwest,East North Central,Metropolitan
+"Hall County, GA",Georgia,13139,80901,38556,10.1,350400,1341,27.3,2.8,111476,2869,2.6,27.3,81,17.7,23,68.6,93.6,19.1,59.85,53.24,South,South Atlantic,Metropolitan
+"Taylor County, GA",Georgia,13269,41788,26145,25.1,87700,630,32.7,4.2,2903,112,3.9,17.5,79.5,24.5,19.8,62.9,76.3,16.2,61.8,49.68,South,South Atlantic,Nonmetropolitan
+"Ontonagon County, MI",Michigan,26131,54398,34400,4,111700,540,25,7.6,2161,176,8.1,18.4,94.5,39.2,11.9,87.1,86.1,7.4,42.95,33.01,Midwest,East North Central,Nonmetropolitan
+"Traill County, ND",North Dakota,38097,87004,43618,10.4,200700,717,19.9,3.1,4190,137,3.3,30.9,94.5,22.1,22.4,74.3,84.2,5.7,43.3,22.9,Midwest,West North Central,Nonmetropolitan
+"Tuscaloosa County, AL",Alabama,01125,66231,35007,16.5,248700,1037,23.3,3,111954,3977,3.6,32.1,91.5,15.3,19.4,61.4,88.6,8.6,65,52.6,South,East South Central,Metropolitan
+"Mason County, KY",Kentucky,21161,52178,31189,15.2,161500,727,26.8,6,7093,398,5.6,20,86.3,21.8,22.5,66.1,85,8.7,54.52,47.53,South,East South Central,Nonmetropolitan
+"Zapata County, TX",Texas,48505,39239,18613,30.9,97100,617,23.6,6.9,4667,325,7,15.2,65.9,15.5,28.8,72,79.4,26.8,74.4,20.4,South,West South Central,Micropolitan
+"Aiken County, SC",South Carolina,45003,70609,38470,13.7,218000,1062,25,2.2,81789,3058,3.7,31.9,90.5,21.5,21.4,76.5,91,10.4,64.9,50.77,South,South Atlantic,Metropolitan
+"Parker County, TX",Texas,48367,104443,47117,8,375900,1500,31.9,3.5,92932,3248,3.5,32.3,91.7,17.1,24,80.7,94.6,16.3,62.7,35.88,South,West South Central,Metropolitan
+"Shelby County, IA",Iowa,19165,72738,40510,8.2,164000,783,18.5,2.8,6502,146,2.2,24.1,95.3,25.6,22.3,77.8,88.3,6.2,49.5,34.33,Midwest,West North Central,Nonmetropolitan
+"New York County, NY",New York,36061,103931,95980,15.5,1090500,2197,31.2,4.7,971767,42070,4.3,64.2,89.2,18.7,12.9,25.1,92.4,5.2,55.6,37.3,Northeast,Middle Atlantic,Metropolitan
+"Benzie County, MI",Michigan,26019,74834,42600,9.2,285700,1026,24.6,5.7,8649,425,4.9,36.9,94.1,31.1,16.2,87.8,93,6.5,45.23,34.21,Midwest,East North Central,Metropolitan
+"Martin County, FL",Florida,12085,82943,53291,8.6,432200,1569,28.4,4.2,71150,3308,4.6,37.1,93,33.6,15.9,79.6,92.2,14.6,74.65,63.7,South,South Atlantic,Metropolitan
+"Venango County, PA",Pennsylvania,42121,61522,32994,13.2,119800,795,23.1,4.6,20616,858,4.2,19.1,91.4,27.2,19.2,75.3,88.3,6.6,49,45.6,Northeast,Middle Atlantic,Micropolitan
+"Gove County, KS",Kansas,20063,66029,36884,10.3,118400,705,16.5,3.6,1217,44,3.6,24.2,94.6,24.7,26.9,79.4,82.4,12.2,52.4,23.51,Midwest,West North Central,Nonmetropolitan
+"Carroll County, VA",Virginia,51035,54484,31609,14.4,156500,738,27.3,5.8,12088,457,3.8,16.9,85.5,27.8,17.5,77.1,82.9,13,55.1,41.2,South,South Atlantic,Nonmetropolitan
+"Placer County, CA",California,06061,115998,57862,6.8,688100,2069,27.4,4.3,206650,7479,3.6,43.2,95.1,22.2,21.3,74.8,94.2,3.7,60.75,37.36,West,Pacific,Metropolitan
+"Clark County, AR",Arkansas,05019,52034,28009,20.4,155000,793,21.4,4.7,9974,406,4.1,26.2,89.3,16.1,24.4,65,83.9,10.6,63.2,54.84,South,West South Central,Micropolitan
+"Randolph County, IN",Indiana,18135,60791,32537,15.8,113400,723,24.3,3.8,12537,378,3,15.1,90.9,21.2,22.7,77.3,86.3,8.2,51,40.1,Midwest,East North Central,Nonmetropolitan
+"Franklin County, ME",Maine,23007,58675,34978,13.3,194700,802,26.8,4,13345,565,4.2,32,94.1,26.3,14.9,76.3,85.1,9.1,42.6,48.08,Northeast,New England,Nonmetropolitan
+"Warren County, IA",Iowa,19181,94588,43569,6.6,269600,973,24.1,3.9,30720,813,2.6,33.3,96.7,18.4,24,82.3,91.8,3.8,49.4,36.24,Midwest,West North Central,Metropolitan
+"Adams County, NE",Nebraska,31001,68365,38192,11,193100,857,15.2,2.9,16940,450,2.7,29.6,92.6,20.9,23.2,69.7,89.8,8.4,52.4,25.5,Midwest,West North Central,Micropolitan
+"Gray County, TX",Texas,48179,59614,33745,15.4,102900,933,17.8,3.9,8919,344,3.9,16.2,83.7,18.3,23.5,76.4,87.9,21.5,57.8,22.79,South,West South Central,Micropolitan
+"Sherman County, NE",Nebraska,31163,63578,34894,11.6,152000,818,21.8,2.8,1403,40,2.9,20.5,92,28.4,21.3,75.4,79.7,9.7,48.1,26.74,Midwest,West North Central,Nonmetropolitan
+"Polk County, TN",Tennessee,47139,62522,35592,14.6,169900,676,31.4,3.8,7324,247,3.4,16.6,86.5,23.2,17.9,83.6,84,12,58.43,57.62,South,East South Central,Metropolitan
+"Chouteau County, MT",Montana,30015,58218,31122,13.8,207800,536,18.5,2.6,2630,70,2.7,23,93.5,25.1,21.4,68.2,77.4,14.1,42.8,13,West,Mountain,Nonmetropolitan
+"Murray County, GA",Georgia,13213,69253,30470,15.7,180700,857,28.4,3.3,18801,607,3.2,15,78.9,17.3,22.8,73.8,86.8,16.1,60.15,56.53,South,South Atlantic,Metropolitan
+"Mineral County, NV",Nevada,32021,54855,30770,17.6,156200,905,15.9,10.5,1076,97,9,13.2,92.7,29.7,18.9,72.5,85.7,9.1,57,4.15,West,Mountain,Nonmetropolitan
+"Weakley County, TN",Tennessee,47183,51880,28035,17.3,151200,803,20.9,4.3,13839,532,3.8,22.7,87.2,19.7,19.1,66.3,85.3,11.9,58.6,53.56,South,East South Central,Micropolitan
+"Plumas County, CA",California,06063,66031,43235,13,360200,1194,19.8,7.5,7756,437,5.6,22.5,93.7,33.9,16.2,74.6,85.5,5.2,51,42.54,West,Pacific,Nonmetropolitan
+"Carroll County, OH",Ohio,39019,64835,35281,11.6,183100,863,31.5,5.1,11856,368,3.1,16.1,90.7,24.7,20.5,78.7,78.7,10.6,50,39.6,Midwest,East North Central,Metropolitan
+"Henry County, KY",Kentucky,21103,63347,31532,15.1,197900,895,30.5,4.4,7281,335,4.6,15.5,86.8,20.9,22.7,76.3,83.7,9,56.1,50.7,South,East South Central,Metropolitan
+"Sutton County, TX",Texas,48435,78906,35859,12.3,155700,772,24.8,5.9,912,58,6.4,18.3,81.9,23.9,23.9,76,84.7,19.9,65.6,22.5,South,West South Central,Nonmetropolitan
+"Nicholas County, WV",West Virginia,54067,54639,32265,16.4,121600,686,33.1,5.3,9386,389,4.1,23.3,90.3,26.2,19,82.2,83.2,8.4,51.6,49.75,South,South Atlantic,Nonmetropolitan
+"Lawrence County, AR",Arkansas,05075,44882,26551,21.2,98900,697,25.7,4.2,7177,273,3.8,14.5,83.2,20,22.7,66.6,86.1,11.6,61.1,50.01,South,West South Central,Nonmetropolitan
+"Brooks County, GA",Georgia,13027,46807,25859,25.4,139200,809,24.7,3.7,6501,227,3.5,15.8,84.5,22,20,71.7,74.8,19,66.9,51.7,South,South Atlantic,Metropolitan
+"Shelby County, KY",Kentucky,21211,82604,39890,9.9,304800,1033,27.2,3.9,25422,1078,4.2,32.8,89.8,18.8,22.6,73.9,91.6,8.2,53.3,48.03,South,East South Central,Metropolitan
+"Henderson County, TX",Texas,48213,33755,45533,37.3,211300,837,29.1,4.5,37643,1686,4.5,7.2,81.7,17.3,24.6,59.9,86.8,26,65.5,44.8,South,West South Central,Nonmetropolitan
+"Oktibbeha County, MS",Mississippi,28105,46695,30700,19.4,237700,915,20.7,4.1,22945,972,3.7,47,91.2,14.1,16.8,48,84.5,6.4,62.4,55.19,South,East South Central,Micropolitan
+"Maui County, HI",Hawaii,15009,97161,45622,9.9,904700,1916,23,4.25,82911,2096,2.5,31,93.2,23,20.5,65.6,90.2,4.7,76.5,17.1,West,Pacific,Metropolitan
+"Warrick County, IN",Indiana,18173,89844,47213,6.6,242500,1061,23.3,3.2,34076,988,2.9,35.2,95.1,21,22.7,82.4,91.8,5.4,56.3,48.93,Midwest,East North Central,Metropolitan
+"Grant County, KS",Kansas,20067,66476,36400,12.4,110300,718,32.3,3.7,3364,115,3.4,25.1,77.8,16.2,28.5,76.7,90.8,14.7,55.4,18.08,Midwest,West North Central,Nonmetropolitan
+"Nassau County, NY",New York,36059,146202,64198,5.9,684700,2252,36,3.3,717256,24989,3.5,49.7,92.2,20.5,20.6,81.9,94.8,4.3,54.2,46.53,Northeast,Middle Atlantic,Metropolitan
+"Lake County, FL",Florida,12069,73161,38577,9,318400,1586,30.2,4.2,198438,9462,4.8,27.8,91.4,28,18,78.3,92.6,12.6,73,44.46,South,South Atlantic,Metropolitan
+"Fisher County, TX",Texas,48151,65533,32835,14.9,78600,601,24.6,2.9,1866,58,3.1,17.1,91.3,25.8,22.3,80.4,85.4,14.8,64.5,22.7,South,West South Central,Nonmetropolitan
+"Rhea County, TN",Tennessee,47143,55033,30273,14,206000,839,29.5,4.2,14968,571,3.8,18.6,83.3,21.3,20.7,71.5,88.7,13.5,58.35,55.47,South,East South Central,Nonmetropolitan
+"Broome County, NY",New York,36007,62616,35860,15.9,154900,941,19.6,4.2,86916,3619,4.2,31,91.4,21.8,17.9,64.5,89.8,5.3,46.15,39.32,Northeast,Middle Atlantic,Metropolitan
+"Vilas County, WI",Wisconsin,55125,68431,43101,10.4,300000,847,19.5,4,10684,341,3.2,30.9,96.6,37.1,14.9,84,87.9,7.1,41.85,29.68,Midwest,East North Central,Nonmetropolitan
+"Fayette County, IL",Illinois,17051,60944,32197,15.3,130700,798,25.5,5.8,8877,398,4.5,17.2,87.3,20.6,20.7,80.6,83.9,9.2,53.5,43.4,Midwest,East North Central,Nonmetropolitan
+"Asotin County, WA",Washington,53003,72283,40742,12.3,325600,1043,15.3,3.4,9953,308,3.1,24.7,92.1,27.3,19.7,73.2,87.5,7.3,48.85,17.28,West,Pacific,Metropolitan
+"Rock County, WI",Wisconsin,55105,75673,38536,9.9,231600,1037,23.8,3.5,85754,2691,3.1,25.8,92.6,20,21.6,71.2,90.3,6.5,46.7,37.9,Midwest,East North Central,Metropolitan
+"Martin County, MN",Minnesota,27091,59507,37332,12.7,163500,761,16.9,4,10924,397,3.6,23.8,95.2,26.6,21.6,68.9,86.3,6.6,43.2,38.47,Midwest,West North Central,Nonmetropolitan
+"Douglas County, SD",South Dakota,46043,86442,43158,10.3,166900,877,19.6,1.9,1405,25,1.8,24.9,90.6,27.8,25.7,76.7,86.5,11.1,47.44,25.28,Midwest,West North Central,Nonmetropolitan
+"Posey County, IN",Indiana,18129,78129,40307,8.6,222900,782,23.4,3.3,12545,367,2.9,25.2,93,23.5,21,82.3,90.4,5.9,56.3,45.39,Midwest,East North Central,Metropolitan
+"Marion County, OH",Ohio,39101,59371,30260,16,156800,864,24.5,4.8,26685,780,2.9,14.7,89.3,20.3,21.4,67.5,86.8,7.7,51.95,41.09,Midwest,East South Central,Nonmetropolitan
+"Winneshiek County, IA",Iowa,19191,79066,41556,8.9,259200,861,18.1,3.2,12631,275,2.2,31.2,96.2,26.4,18.4,74.2,88,5.3,47.3,34.68,Midwest,West North Central,Nonmetropolitan
+"Schleicher County, TX",Texas,48413,86694,37496,15.4,122700,660,31.6,4.6,893,39,4.4,18.4,79.5,27,21.1,84.3,71.6,20,67.5,23.34,South,West South Central,Nonmetropolitan
+"Harding County, SD",South Dakota,46063,80441,45756,11.8,166100,521,18.7,1.6,793,10,1.3,30.4,93.8,23.6,24.6,76.5,93.6,9.7,43.8,14.55,Midwest,West North Central,Nonmetropolitan
+"Lincoln County, WY",Wyoming,56023,89330,43652,6.9,372600,960,25.4,3,10440,257,2.5,26,95.6,22.1,23.3,77,84.1,15.6,37.1,10.36,West,Mountain,Nonmetropolitan
+"Harrison County, MS",Mississippi,28047,59479,33062,15.9,212200,1115,24.3,3.5,94136,3007,3.2,27.5,89.4,17.6,23,62.2,89.2,12.1,68.25,65.19,South,East South Central,Metropolitan
+"Dougherty County, GA",Georgia,13095,49044,27422,23.6,134400,935,20,4.9,32385,1490,4.6,22.8,86,19.4,23.6,45.3,82.3,14.3,66.1,51.47,South,South Atlantic,Metropolitan
+"Wright County, MN",Minnesota,27171,107209,46650,6.2,358900,1288,29.4,3.8,86087,3295,3.8,34.4,94.6,15.6,26.3,84.1,93.2,4.7,44.2,30.28,Midwest,West North Central,Metropolitan
+"Grays Harbor County, WA",Washington,53027,64414,34290,15.9,314000,1062,24.3,5.9,29557,1693,5.7,18.2,89.7,25.5,19,73.2,89.8,10.4,51.3,84.94,West,Pacific,Nonmetropolitan
+"Camas County, ID",Idaho,16025,57955,36038,9,304000,1000,42.7,3.8,503,20,4,34.4,87,29.6,19.3,80,93,12.6,41.35,13.31,West,Mountain,Micropolitan
+"Charlton County, GA",Georgia,13049,61276,26867,20.4,142800,540,28.7,3,4517,137,3,12.3,81.5,17.8,18,80.1,87.3,16.8,69.55,51.81,South,South Atlantic,Nonmetropolitan
+"Kossuth County, IA",Iowa,19109,67697,38458,8.9,148300,859,16.3,2.9,7966,190,2.4,22.8,95.1,26.9,21.7,80.58,87.6,6.6,45.19,30.24,Midwest,West North Central,Nonmetropolitan
+"Tyler County, TX",Texas,48457,55396,30047,16.3,157300,1049,34.1,5.9,6611,376,5.7,12.4,85,24.6,18.8,81.2,85.2,19.8,66.5,56.15,South,West South Central,Nonmetropolitan
+"Skamania County, WA",Washington,53059,93265,47949,10.3,529500,1068,32.9,4.7,5861,266,4.5,29.8,93.3,26,17.1,80,89.3,7.4,48.3,88.9,West,Pacific,Metropolitan
+"Harrison County, WV",West Virginia,54033,60377,35791,14.2,166200,879,22.4,3.8,31127,987,3.2,27.2,89.8,22.3,20.6,73.6,86.4,7.7,53.5,47.5,South,South Atlantic,Micropolitan
+"Fulton County, AR",Arkansas,05049,42241,23947,16.3,113800,626,28.2,5.2,4208,187,4.4,16,88.3,26.3,21.4,84.7,76.5,17.8,61.2,31.58,South,West South Central,Nonmetropolitan
+"Lucas County, OH",Ohio,39095,62224,37575,16.8,163900,934,20.5,6,199056,7769,3.9,29.4,91.5,19.9,21.7,62,89.4,7.2,53.4,33.55,Midwest,East North Central,Metropolitan
+"Worcester County, MD",Maryland,24047,81745,53274,10.6,374700,1159,23.3,3.6,28057,1187,4.2,16.7,90.9,21,22.3,74,88.4,8.2,55.6,43,South,South Atlantic,Nonmetropolitan
+"Adams County, WI",Wisconsin,55001,59442,35863,12.1,200800,828,30.7,4.9,8517,339,4,17.5,89.4,33.2,12.5,86.2,84.2,7.6,43.5,31.49,Midwest,East North Central,Nonmetropolitan
+"Howard County, MD",Maryland,24027,149763,67501,5.5,597900,2099,28.5,3.5,182209,6116,3.4,64.5,95,17.2,22.7,71.5,96.6,4.7,59.1,43.73,South,South Atlantic,Metropolitan
+"Waseca County, MN",Minnesota,27161,76261,36326,8.9,220800,883,22.2,4.6,9350,415,4.4,21,93.5,21.5,21.2,80.7,88,6.4,44.75,35.76,Midwest,West North Central,Nonmetropolitan
+"White County, GA",Georgia,13311,70666,35713,10.8,278900,1032,30.4,3,14474,372,2.6,24,84.8,25.4,19.2,78.8,89.4,16.9,57.1,65.17,South,South Atlantic,Nonmetropolitan
+"Delaware County, IN",Indiana,18035,58127,31091,20.5,139400,906,21.2,4.1,52934,1981,3.7,26.2,90.5,19.3,18.9,66.5,88.4,8.8,52,40.43,Midwest,East North Central,Metropolitan
+"Vigo County, IN",Indiana,18167,52976,30731,18.3,148500,924,19.9,3.9,50731,1726,3.4,26.3,90.7,17.9,20.3,61.7,86.2,8.2,53.6,44.02,Midwest,East North Central,Metropolitan
+"Hancock County, OH",Ohio,39063,73141,39068,9,204700,979,18,4.4,36400,959,2.6,30.3,95.8,20.8,21.3,70.8,91.2,7.1,50.9,33.81,Midwest,East North Central,Micropolitan
+"Livingston County, KY",Kentucky,21139,58984,31334,13,125600,926,29.2,5.2,3935,215,5.5,14.7,91.2,25.1,19.5,81.2,83.3,6.5,58.8,50.32,South,East South Central,Metropolitan
+"Brooke County, WV",West Virginia,54009,54316,34184,13.6,141500,645,24.8,4.9,9350,406,4.3,23.4,93.8,27.4,16.2,74.6,83.1,6.2,51.6,39.49,South,South Atlantic,Metropolitan
+"Stoddard County, MO",Missouri,29207,57957,30101,14.8,143300,760,23.1,4.5,12642,460,3.6,16.7,83.7,21.5,22.3,71.8,86.9,12.8,58.53,49.26,Midwest,West North Central,Nonmetropolitan
+"Dent County, MO",Missouri,29065,56312,29909,14.4,167500,660,21,4,6404,213,3.3,16.5,83.6,23.7,22.4,78.9,76.8,12.9,54.8,47,Midwest,West North Central,Micropolitan
+"Hamilton County, TN",Tennessee,47065,76183,45341,14.5,312800,1253,22.1,3.3,200403,5921,3,37.5,91.5,19.4,20.8,63.9,91.5,11.5,60.85,52.44,South,East South Central,Metropolitan
+"Delaware County, IA",Iowa,19055,58127,31091,20.5,139400,906,21.2,3.1,10487,240,2.3,26.2,90.5,19.3,18.9,66.5,88.4,8.8,46.15,36.57,Midwest,West North Central,Nonmetropolitan
+"Woodson County, KS",Kansas,20207,50326,30702,12.9,81200,618,20.5,5.3,1285,66,5.1,23.1,90.6,27.1,20.6,84.6,85,10.3,55.15,43.04,Midwest,West North Central,Nonmetropolitan
+"Georgetown County, SC",South Carolina,45043,68713,44163,17.4,289500,1204,29.1,5.5,28838,1269,4.4,32.8,92.3,33.9,15.8,84,87.3,10.7,64.4,35.39,South,South Atlantic,Micropolitan
+"Park County, MT",Montana,30067,70047,46469,9.2,467500,976,25.3,3,11013,270,2.5,39.8,96.5,25.6,16.4,69.4,90.2,9.2,41,27.45,West,Mountain,Nonmetropolitan
+"Bradley County, AR",Arkansas,05011,41476,27130,20.6,94800,689,24.4,6.39,3758,184,4.9,15.3,86.3,20.4,23.9,71.9,79.7,13.1,61.8,55.64,South,West South Central,Nonmetropolitan
+"Labette County, KS",Kansas,20099,56325,30422,15.1,94600,746,16.7,3.9,9462,364,3.8,20.2,89.7,20.8,23.9,74,82.7,11.4,59.02,39.83,Midwest,West North Central,Nonmetropolitan
+"Hot Spring County, AR",Arkansas,05059,55405,27188,15.4,151100,1177,29.9,4.4,13370,542,4.1,17.5,89.8,20.5,19.6,76.5,82.6,9,62.4,54.5,South,West South Central,Micropolitan
+"Middlesex County, NJ",New Jersey,34023,111549,50601,8.3,462900,1871,31.2,5.2,457871,19300,4.2,45.6,89.2,17.4,20.2,63.6,94.3,8.6,54.1,47.67,Northeast,Middle Atlantic,Metropolitan
+"Washington County, KS",Kansas,20201,65483,35692,11.1,117100,562,20.3,3.4,2627,80,3,25.8,95,24.8,24.6,78.5,80.6,11.3,53.3,31.14,Midwest,West North Central,Nonmetropolitan
+"Rowan County, NC",North Carolina,37159,65725,33667,14.1,238400,1013,26.2,3.8299999999999996,69504,2390,3.4,23.3,88.9,19.9,20.9,72.3,90.2,11.2,59.4,45.05,South,South Atlantic,Metropolitan
+"Cook County, IL",Illinois,17031,83498,49329,13.7,324500,1435,31.5,4.8,2733914,144292,5.3,42.7,88.6,17.3,19.4,57.7,90.6,10.1,50.2,38.35,Midwest,East North Central,Metropolitan
+"Nueces County, TX",Texas,48355,66897,34626,15.3,208800,1283,21.7,4.2,170956,7375,4.3,23.8,85.3,17.7,23,59.7,88.8,19.1,72.15,31.7,South,West South Central,Metropolitan
+"Marinette County, WI",Wisconsin,55075,63809,36118,11.8,158600,795,21.1,4.1,19863,732,3.7,19.8,93.1,28.3,18.1,81.6,87.3,6.4,44.65,32.6,Midwest,East North Central,Micropolitan
+"McLean County, IL",Illinois,17113,79905,43372,11.6,208400,1009,18.3,3.9,90081,3388,3.8,47.2,95.9,16.8,20.1,65.1,90,5.8,50.6,38.7,Midwest,East North Central,Metropolitan
+"Linn County, IA",Iowa,19113,77649,43820,9.6,214300,945,19.3,3.8,121310,3663,3,34.7,95.2,19,21.9,73.5,91.6,5.3,50.15,37.63,Midwest,West North Central,Metropolitan
+"Williamson County, IL",Illinois,17199,65604,37284,12.3,156400,930,23.5,4.2,30856,1237,4,26.2,92.8,22.4,20.3,70.7,87.6,6,53.85,46.97,Midwest,East North Central,Micropolitan
+"Payne County, OK",Oklahoma,40119,49809,30874,20.3,223300,917,18.4,3.3,41082,1800,4.4,39.7,93.6,15.1,17.6,51,87.2,13.8,60.29,37,South,West South Central,Nonmetropolitan
+"Fulton County, IN",Indiana,18049,61360,33398,11.8,156500,839,23.8,3.9,9819,328,3.3,16.9,88.1,23,22.7,80.1,87.6,10.2,49.7,40.72,Midwest,East North Central,Nonmetropolitan
+"Dawes County, NE",Nebraska,31045,56280,32306,15.9,150900,900,15.6,2.9,4043,116,2.9,36.2,95.9,22,19.4,61.8,84.6,6.9,49.2,15.39,Midwest,West North Central,Nonmetropolitan
+"Sonoma County, CA",California,06097,104674,56640,8.4,815500,2158,25.1,4.8,244734,8994,3.7,38.5,88.7,24.2,18.1,62.6,94.4,6,56.1,22.44,West,Pacific,Metropolitan
+"Franklin County, NY",New York,36033,65151,32684,18,145400,843,20.7,4.2,18508,739,4,23.8,86.8,22.3,19.3,72.5,86.4,5.5,42.2,38.87,Northeast,Middle Atlantic,Nonmetropolitan
+"Potter County, PA",Pennsylvania,42105,59020,32778,13.9,153100,809,24,5.5,6407,315,4.9,18.2,91.7,28.8,18.9,79.7,85.8,8.5,43.95,42.01,Northeast,Middle Atlantic,Nonmetropolitan
+"Bannock County, ID",Idaho,16005,66499,33866,12.3,300700,960,17.6,4,39957,1629,4.1,30.6,93.7,16.9,24.4,69.5,88.7,8.4,47,11.82,West,Mountain,Metropolitan
+"Pershing County, NV",Nevada,32027,66902,27154,18.3,179500,715,26.1,4.2,2364,88,3.7,6.1,87.1,20.9,16.1,73,90,12.3,49.8,8,West,Mountain,Nonmetropolitan
+"Clinton County, OH",Ohio,39027,70407,36071,11.9,211900,910,24.6,4.3,20887,562,2.7,19.3,92.4,20.8,21.7,71.8,87.2,7.4,51.6,41.14,Midwest,East North Central,Micropolitan
+"Harris County, TX",Texas,48201,74983,41006,16.7,276600,1401,29,4.5,2540100,116965,4.6,34.2,82.5,13.1,24.8,54.7,92.1,22.8,69.05,45.28,South,West South Central,Metropolitan
+"Kennebec County, ME",Maine,23011,69077,38597,11.2,238200,992,25.4,3.5,61784,1813,2.9,31.9,94.8,23.3,17.7,73.7,91.1,7.2,44.7,42.75,Northeast,New England,Micropolitan
+"Camp County, TX",Texas,48063,58843,31162,15.7,173100,801,22.8,4.5,5283,247,4.7,22.2,85,19,25.9,77.5,87.3,22.6,66.1,47.5,South,West South Central,Micropolitan
+"Jerauld County, SD",South Dakota,46073,73750,45169,14.3,150800,632,15.8,1.7,877,15,1.7,21.3,93.6,30.6,24.5,84.1,86,8.8,46.9,22.3,Midwest,West North Central,Nonmetropolitan
+"Leflore County, MS",Mississippi,28083,35277,22600,31.2,101200,689,20.4,6.2,8538,517,6.1,21.2,81.8,17.7,24.4,52.4,69.3,11.3,63.45,52.73,South,East South Central,Micropolitan
+"Prowers County, CO",Colorado,08099,53508,32455,19,160600,808,11.8,3.8,5378,203,3.8,19.3,86.6,19.5,25.4,67.1,85.6,14,53.2,15.86,West,Mountain,Nonmetropolitan
+"Mayes County, OK",Oklahoma,40097,60305,31246,14.5,188200,858,25.1,3.4,20322,851,4.2,18,89.5,20.7,23.1,74.4,88.2,14.8,59.6,45.1,South,West South Central,Nonmetropolitan
+"Red River County, TX",Texas,48387,48491,29753,15,121500,1044,30.7,4.6,4811,239,5,15.4,87.3,26.9,20.7,71.5,77.3,21.2,64.6,47.1,South,West South Central,Nonmetropolitan
+"Kent County, RI",Rhode Island,44003,94345,50854,7.8,366100,1327,25.1,4.1,93008,2724,2.9,34.7,93.1,23.1,17,73.1,93.7,4.1,51.5,47.21,Northeast,New England,Metropolitan
+"Hancock County, IL",Illinois,17067,65865,37092,10.9,113800,782,24.1,3.7,8235,279,3.4,25.1,93.6,27,20.6,81.3,82.4,6.2,52.05,39.46,Midwest,East North Central,Nonmetropolitan
+"Washington County, NY",New York,36115,67112,33904,10.4,196800,889,27.8,3.9,27545,979,3.6,22.4,90.2,20.8,19.6,74.9,86.2,4.2,45.1,38.9,Northeast,New England,Nonmetropolitan
+"Apache County, AZ",Arizona,04001,41438,20885,29.3,63700,647,28.1,7.9,18739,1469,7.8,16.6,85,20.5,24.4,79.4,60,13.3,53.5,11.45,West,Mountain,Nonmetropolitan
+"McIntosh County, OK",Oklahoma,40091,46281,27663,18.9,146200,780,26.7,5.1,7583,466,6.1,15.9,87.4,27.2,20.3,76.6,78.2,16.3,62.25,45.95,South,West South Central,Nonmetropolitan
+"Johnson County, IL",Illinois,17087,62528,27765,14.6,160500,781,28.4,5,4662,226,4.8,19.6,85.4,20.7,16.4,82,80.1,6.5,56.6,48.3,Midwest,East North Central,Nonmetropolitan
+"Hamblen County, TN",Tennessee,47063,55454,30437,14.8,210900,857,23.9,3.8,27643,869,3.1,20,88.4,18.9,23.2,69.8,87.8,13.1,58.7,43.9,South,East South Central,Metropolitan
+"Osborne County, KS",Kansas,20141,63011,36950,11.3,86400,595,13.8,3.8,1699,66,3.9,23.8,93.9,30.4,22,77.2,84.3,8.2,52.5,26.65,Midwest,West North Central,Nonmetropolitan
+"Pocahontas County, IA",Iowa,19151,61875,34057,11,98100,832,20.7,3.5,3401,98,2.9,18.7,90.6,26.6,22.2,77.3,85.9,7.6,46.8,33.48,Midwest,West North Central,Nonmetropolitan
+"Smith County, TX",Texas,48423,74192,35679,12.1,240700,1238,23.1,4,122469,4758,3.9,28.6,88.7,19.2,23.4,68.8,90.6,21,65.55,46.66,South,West South Central,Metropolitan
+"Buchanan County, VA",Virginia,51027,42886,23508,23.5,94900,743,30.1,5.6,5726,368,6.4,11.5,78.6,25.2,17.3,83.1,77.2,10.3,54,46.86,South,South Atlantic,Nonmetropolitan
+"Clay County, NC",North Carolina,37043,56971,40205,11.5,278400,804,23.2,3.7,4724,163,3.5,31.8,92.5,37.4,15.2,81.2,83.3,11.4,55.6,59.4,South,South Atlantic,Nonmetropolitan
+"Marion County, IL",Illinois,17121,61240,32825,14.4,103000,794,21.1,4.8,15765,733,4.6,16.8,90.7,23.2,22.4,74.7,86,6.9,53.85,46.97,Midwest,East North Central,Micropolitan
+"Stafford County, KS",Kansas,20185,64226,34613,11.6,97600,710,21.9,2.8,2117,68,3.2,27.1,93,24.3,24.7,82.3,86.6,15.2,59,20.71,Midwest,West North Central,Nonmetropolitan
+"McMinn County, TN",Tennessee,47107,61470,32494,13,211800,803,24.6,4.4,20609,817,4,18.6,87.2,20.3,21.2,75.8,87.8,9.8,58.8,60.38,South,East South Central,Micropolitan
+"Eddy County, ND",North Dakota,38027,50850,40702,12.4,124000,590,21.8,2.6,1249,27,2.2,30.5,93.7,24.6,25.4,72,88.1,6.1,40,21.49,Midwest,West North Central,Nonmetropolitan
+"Russell County, KS",Kansas,20167,62392,36019,12.7,119000,805,13.2,3.8,3291,119,3.6,19.7,94.2,25.9,21.7,75.1,90.8,11.2,54.05,26.31,Midwest,West North Central,Nonmetropolitan
+"Clarion County, PA",Pennsylvania,42031,62649,32832,11.8,155700,798,24.6,4.4,16542,667,4,23.6,91.3,23.4,19.6,75.8,85.3,8.4,58,43.1,Northeast,Middle Atlantic,Nonmetropolitan
+"Kidder County, ND",North Dakota,38043,65610,39686,13.9,156600,853,19.8,4,1156,31,2.7,26.2,91,27.9,23.1,76.1,74.6,8.9,40.72,19.17,Midwest,West North Central,Nonmetropolitan
+"Platte County, WY",Wyoming,56031,67718,39225,10.7,297900,781,15.8,4.1,3474,114,3.3,20.7,92.9,29.2,19.3,76.1,80.7,14.6,49.55,13.7,West,Mountain,Nonmetropolitan
+"Hanson County, SD",South Dakota,46061,81071,37423,8.7,191200,782,21.7,2.1,1733,34,2,22.5,93.2,18.1,27.9,89.4,92.8,9.1,48.45,24.84,Midwest,West North Central,Micropolitan
+"Yell County, AR",Arkansas,05149,54318,48409,15.9,143600,735,21.8,4,9530,367,3.9,14.9,82.8,9.4,23.5,66.09,80.4,15.1,61.8,49.53,South,West South Central,Micropolitan
+"Washington County, UT",Utah,49053,80632,39171,9.3,510700,1566,19.2,3.5,95629,3275,3.4,35.2,94.9,22.4,23.8,71.6,93.1,12.7,62.7,9.31,West,Mountain,Metropolitan
+"Howard County, IN",Indiana,18067,64027,35963,13.6,165000,937,20.4,6.2,35583,1723,4.8,20.8,91.8,21.6,22,70.6,89,7.3,60.3,35,South,West South Central,Metropolitan
+"Screven County, GA",Georgia,13251,52792,30102,21.1,124300,679,30.7,3.8,5967,214,3.6,14.7,86.1,23.7,21.8,69.8,85.5,15.7,64.4,48.43,South,South Atlantic,Nonmetropolitan
+"Monroe County, NY",New York,36055,76382,44107,14.1,213700,1173,19.9,3.8,374112,15404,4.1,41.5,92.1,21.2,19.3,63.7,90.4,4.4,48.4,34.34,Northeast,Middle Atlantic,Metropolitan
+"Dallam County, TX",Texas,48111,71500,26698,11.7,151400,1081,15.1,2.8,3716,101,2.7,11.9,77.8,11,32.9,64,84.5,26.4,56.4,17.53,South,West South Central,Nonmetropolitan
+"Glascock County, GA",Georgia,13125,54934,23751,16.4,123800,642,49.6,3,1446,40,2.8,17,80.8,21.4,22.3,67.6,66,11,62.8,47.5,South,South Atlantic,Nonmetropolitan
+"Fillmore County, NE",Nebraska,31059,69633,38904,13.2,189800,899,22.5,4.4,3185,63,2,28,92.1,23.1,19.1,71.2,89.8,4.7,49.3,38.4,Northeast,Middle Atlantic,Metropolitan
+"Portage County, WI",Wisconsin,55097,76070,40191,10.5,243100,940,19.5,3.1,38045,1082,2.8,34,94.5,20.8,18,69.7,92.5,5.9,44.55,33.7,Midwest,East North Central,Micropolitan
+"Perquimans County, NC",North Carolina,37143,67917,35655,13.8,231700,1008,32,3.9,5340,206,3.9,21.7,88.2,29.8,17.9,76.5,85.1,10.4,60.8,50.44,South,South Atlantic,Nonmetropolitan
+"Coffee County, GA",Georgia,13069,50683,24431,23.3,128900,710,18.7,3.9,18384,638,3.5,13.9,80.5,15.5,24.4,64.7,86.8,20,65.45,51.99,South,South Atlantic,Micropolitan
+"McIntosh County, GA",Georgia,13191,50273,34457,17,182700,800,37.5,3.5,5283,185,3.5,20,83.6,28.2,17,80,87.1,18.8,67.4,49,South,South Atlantic,Metropolitan
+"Kendall County, TX",Texas,48259,114962,58970,6.5,512700,1606,28.6,3.4,24708,863,3.5,48.9,94.7,23.9,21.6,79.5,94.1,15.2,69.4,15.49,South,West South Central,Metropolitan
+"Goshen County, WY",Wyoming,56015,58929,34543,15.4,239600,778,15.5,3.4,5212,141,2.7,23,94.2,27,19.9,73.2,80.2,15.6,46,14,West,Mountain,Nonmetropolitan
+"York County, VA",Virginia,51199,109956,52374,5.3,433200,1827,23.2,3.1,33392,1134,3.4,50,95.2,20.2,22.4,71.6,94.6,5.6,60,48.56,South,South Atlantic,Metropolitan
+"Juniata County, PA",Pennsylvania,42067,66318,32932,9.7,217000,756,31,5.2,11216,406,3.6,15,83.8,22.6,22,73.8,83.9,13.5,51.9,42.1,Northeast,Middle Atlantic,Nonmetropolitan
+"Sherman County, KS",Kansas,20181,61750,37283,12.4,136700,913,15.4,3.4,2833,97,3.3,24.1,90.6,22.1,23.5,65.5,90.8,11.7,51.9,19.09,Midwest,East North Central,Nonmetropolitan
+"Osceola County, FL",Florida,12097,72637,32676,13,353300,1746,35.2,4.1,241121,11330,4.7,29.8,89.5,14.5,22.7,65.3,92.6,14.1,71.75,52,South,South Atlantic,Metropolitan
+"Rolette County, ND",North Dakota,38079,59517,26519,23.4,103800,505,16.8,5.6,5301,178,3.4,18,84.5,15.3,32.1,62.8,89.8,8.5,36.5,19.64,Midwest,West North Central,Nonmetropolitan
+"Marquette County, WI",Wisconsin,55077,65681,36513,12.2,210400,800,28.9,3.9,7631,228,3,16.2,92.2,28.7,18.3,81.2,88.9,7.9,46.8,30.81,Midwest,East North Central,Nonmetropolitan
+"Stafford County, VA",Virginia,51179,137807,53157,5.4,485100,2020,36.1,3.3,83800,3055,3.6,43.8,92.7,12.1,26,80.5,96.8,6.4,56.71,42.58,South,South Atlantic,Metropolitan
+"Ben Hill County, GA",Georgia,13017,41758,23130,22.2,112700,688,16.8,4,6855,264,3.9,13,83.9,21.3,22.6,63.3,81.1,14.9,65.85,45.35,South,South Atlantic,Micropolitan
+"Ohio County, IN",Indiana,18115,70392,37188,11.8,213100,898,34.3,3.5,3051,95,3.1,17.8,94,25.1,19.4,81.3,86.3,7.1,55,47.6,Midwest,East North Central,Metropolitan
+"Sanilac County, MI",Michigan,26151,58863,33584,16.6,168300,807,28.6,6.9,17341,1042,6,16.5,90.6,25.2,20.3,82.6,85.4,8.8,46.5,35.35,Midwest,East North Central,Nonmetropolitan
+"Kosciusko County, IN",Indiana,18085,75317,36792,9.7,216600,1043,20.3,3.5,40927,1224,3,25.1,87.9,20.3,22.5,77,87.1,12.2,49.6,40,Midwest,East North Central,Micropolitan
+"Kingman County, KS",Kansas,20095,59842,34559,10.6,111100,846,22.7,3,3844,108,2.8,25.3,91.5,22,22.1,66.3,82.8,11.1,56.05,32.28,Midwest,West North Central,Nonmetropolitan
+"Switzerland County, IN",Indiana,18155,65343,31416,14.3,175800,758,32.9,3.9,4193,142,3.4,8.9,80.2,19.8,23.1,78.5,81.3,10.7,54.6,48.5,Midwest,East North Central,Nonmetropolitan
+"Pickens County, AL",Alabama,01107,46274,27934,22,123900,648,32.6,3.9,6723,282,4.2,13.1,85.3,20.7,18.7,75.8,80.1,10.1,64.2,52,South,East South Central,Metropolitan
+"Miner County, SD",South Dakota,46097,76140,48168,11.3,142600,644,25.2,2.3,1110,22,2,16.7,94.6,27.1,22.3,84.8,82.9,9.2,44.55,26.51,Midwest,West North Central,Nonmetropolitan
+"Brown County, NE",Nebraska,31017,54676,35877,11.3,113900,876,11.9,2.5,1581,37,2.3,24,92.3,27.2,20.5,74.2,85.5,13.1,49.5,23.29,Midwest,West North Central,Nonmetropolitan
+"Ste. Genevieve County, MO",Missouri,29186,66339,35520,9.8,222200,780,31.9,3.4,9807,274,2.8,16.8,93.9,23.8,20.9,83,84.9,7.9,56.8,39.2,Midwest,West North Central,Nonmetropolitan
+"Dorchester County, MD",Maryland,24019,61839,35605,14.1,262400,1032,26.9,4.4,16302,728,4.5,19.4,86.3,24.9,20.6,65.6,85.8,8.1,58.5,49.29,South,South Atlantic,Micropolitan
+"Marion County, KY",Kentucky,21155,59627,29597,16.4,168100,726,22.4,5.2,8054,429,5.3,15.1,87.2,19.5,22.3,77.7,86.3,8.7,56.8,50.93,South,East South Central,Nonmetropolitan
+"Yakima County, WA",Washington,53077,70656,30448,16.7,310100,1109,20.3,7.4,125304,7405,5.9,19.2,76.8,15.9,26.7,61.8,89.5,15.3,49.7,8.35,West,Pacific,Metropolitan
+"San Augustine County, TX",Texas,48405,50408,26866,20.4,99900,591,31.9,5.6,3251,170,5.2,13.8,84.8,28.6,20.1,75.1,81.2,20.4,66.31,54.78,South,West South Central,Nonmetropolitan
+"Boone County, NE",Nebraska,31011,74947,39432,9.3,173700,850,17.8,2.2,3036,61,2,19.7,93.9,26.9,24,81.9,83.9,7,49.1,27.12,Midwest,West North Central,Nonmetropolitan
+"Monona County, IA",Iowa,19133,68377,35795,11.1,142900,855,22.6,3,4545,114,2.5,19.6,92.5,27.1,21.1,75.7,84.9,6.3,51,29.93,Midwest,West North Central,Nonmetropolitan
+"Brown County, OH",Ohio,39015,71270,34980,15.2,196200,817,33.9,5.3,20259,634,3.1,15.7,87.3,21.2,22.4,77.2,84.3,8.8,53.6,51.39,Midwest,East North Central,Metropolitan
+"Navajo County, AZ",Arizona,04017,54606,25210,22.7,201500,858,25,6.4,37069,2389,6.4,19.1,86.4,22.3,24.4,73.2,74.2,14.3,57,8.1,West,Mountain,Micropolitan
+"Crawford County, WI",Wisconsin,55023,64094,34846,12.9,183400,789,23.1,4.1,6758,228,3.4,18.3,92.8,26.5,19.3,77.2,83,7.5,47.7,37.74,Midwest,East North Central,Nonmetropolitan
+"McLean County, ND",North Dakota,38055,81595,43790,7.8,214800,815,24.5,2.8,5420,155,2.9,24.8,92.6,21.9,21.1,83.1,86.4,8.9,44,17.5,Midwest,West North Central,Nonmetropolitan
+"Pueblo County, CO",Colorado,08101,64010,34777,15.8,291300,1111,21.9,5.5,70962,3634,5.1,25.6,90.8,21.8,21,68.9,89.1,9.9,53.5,14.6,West,Mountain,Metropolitan
+"Fairfield County, SC",South Carolina,45039,47885,31810,16.9,151200,938,30,5.3,10122,469,4.6,15.2,85.1,29.2,16.9,74.6,81.8,10.7,62,43.87,South,South Atlantic,Metropolitan
+"Anderson County, SC",South Carolina,45007,66651,35910,13.1,231900,989,26.5,4.1,106438,3838,3.6,26.5,88.1,20.2,21.7,74.8,88.6,11.4,61.05,44.17,South,South Atlantic,Metropolitan
+"Hillsdale County, MI",Michigan,26059,64242,32981,12.8,176100,832,24,4.8,20069,1034,5.2,21.2,91.1,23.2,21.4,82,85.9,6.6,48.5,36.8,Midwest,East North Central,Nonmetropolitan
+"Aurora County, SD",South Dakota,46003,72885,40190,10.6,151900,747,21,1.7,1480,24,1.6,21.4,83.6,22.4,24.2,72.7,83.6,12.9,46.1,23.88,Midwest,West North Central,Micropolitan
+"Kings County, NY",New York,36047,80263,47575,19.2,905000,1833,41.7,5.4,1344005,66274,4.9,42.1,84.4,15.8,20.7,29.5,89.5,6.6,55.8,36.97,Northeast,Middle Atlantic,Metropolitan
+"Charlotte County, FL",Florida,12015,69952,42592,9,328900,1464,26.9,4.9,77751,4226,5.4,27,92.5,40.5,11.8,83.8,92,15.8,74.2,52.6,South,South Atlantic,Metropolitan
+"Chippewa County, MI",Michigan,26033,62217,30655,14.4,161900,797,17.4,6.1,17114,1065,6.2,23.3,92.6,21.3,17.7,75,87.8,6.9,42.4,34.46,Midwest,East North Central,Micropolitan
+"Faulk County, SD",South Dakota,46049,78523,87675,9.5,147500,820,16.9,4.9,1045,18,1.7,15.3,93.8,18.2,27,91.9,88.5,2.1,44,21.5,Northeast,East North Central,Nonmetropolitan
+"Beckham County, OK",Oklahoma,40009,53328,26421,20.2,143500,904,16.2,3.3,8867,291,3.3,12.9,82.8,18.3,22.8,67.8,88.8,15.9,57.95,28.77,South,West South Central,Micropolitan
+"Cedar County, IA",Iowa,19031,80602,41417,7.9,211300,879,24.8,2.6,10156,264,2.6,23.7,95.7,23.2,20.8,81.5,88.6,5.5,50.1,36.2,Midwest,West North Central,Nonmetropolitan
+"Washington County, VT",Vermont,50023,83449,47977,6.1,315000,1163,23.4,2.6,31305,721,2.3,48.1,96.4,24.1,16.9,73.7,91.6,4.1,42.2,45.73,Northeast,New England,Micropolitan
+"Refugio County, TX",Texas,48391,60181,28082,15.2,99000,795,24.4,4.9,2796,145,5.2,14,83.8,23.9,21.5,77,84.9,17.4,71.61,35.72,South,West South Central,Nonmetropolitan
+"Sac County, IA",Iowa,19161,73838,40084,11.5,141400,722,21.7,3.2,5180,123,2.4,22.3,92.8,26.6,22,78,84.6,6.9,46.25,33.93,Midwest,West North Central,Nonmetropolitan
+"Doniphan County, KS",Kansas,20043,74028,35226,10.6,135200,776,21.6,4,3788,143,3.8,21.7,92.6,22,21.7,82.4,87.2,7.5,54.4,36,Midwest,West North Central,Metropolitan
+"Baker County, FL",Florida,12003,79836,31580,13,256700,1302,29.9,4.2,12074,567,4.7,17.8,87.1,17.2,24.3,85.1,90.4,11,68.6,51.33,South,South Atlantic,Metropolitan
+"Kenosha County, WI",Wisconsin,55059,81239,42757,9.8,265500,1219,25.1,3.4,95346,2916,3.1,31.2,92,18.4,20.5,66.7,92.4,6.6,47.9,36.14,Midwest,East North Central,Metropolitan
+"Hamilton County, IL",Illinois,17065,65746,39790,10.5,113700,568,26.8,4.6,3573,143,4,21,91.7,23.7,21.8,76.4,80.7,6.6,54.9,43.86,Midwest,East North Central,Nonmetropolitan
+"Hinds County, MS",Mississippi,28049,49402,29530,22.2,159900,1061,22.3,3.8,97550,3652,3.7,31.2,88.7,19.4,22,58.3,89.3,13.3,64.05,63.16,South,East South Central,Metropolitan
+"Sumter County, AL",Alabama,01119,33310,21267,32.6,82600,775,23.2,4.2,4432,207,4.7,19,86.3,9.6,19.1,66.8,76,9.6,64,51,South,East South Central,Nonmetropolitan
+"Wise County, TX",Texas,48497,93421,38827,8.1,304900,1299,34.3,3.7,41815,1547,3.7,22.2,87,17,24,81.4,90.2,19.8,66.1,34.68,South,West South Central,Metropolitan
+"Ida County, IA",Iowa,19093,63073,38356,10.6,108900,696,16.1,3,3703,84,2.3,21.6,94.5,24.6,22.6,72.9,86.4,6.1,47.56,31.7,Midwest,West North Central,Nonmetropolitan
+"Madera County, CA",California,06039,76627,30077,17.7,393200,1390,27.9,8,71423,4988,7,17.9,73.1,15.4,26.2,67.5,91,9.5,62.1,12.25,West,Pacific,Metropolitan
+"Comal County, TX",Texas,48091,101889,52350,6.9,427200,1603,30.9,3.7,100082,3870,3.9,43.3,94.8,20.8,21.4,76.6,95,12.5,68.7,32.91,South,West South Central,Metropolitan
+"Appanoose County, IA",Iowa,19007,54934,31168,15.8,124200,784,20.6,4,5129,146,2.8,20.5,89.8,25.6,20.8,68.8,83.9,9.6,50.6,37.47,Midwest,West North Central,Nonmetropolitan
+"Carter County, MT",Montana,30011,54167,31342,13,199200,824,19.5,1.9,633,11,1.7,20.7,93.7,29,21.3,62.2,87.5,16.5,48.5,13.62,West,Mountain,Nonmetropolitan
+"Menominee County, MI",Michigan,26109,56435,34069,13,151800,692,22.8,4.7,10582,496,4.7,18.5,92.8,29.4,16.8,80.7,85,6.7,44.7,33.1,Midwest,East North Central,Micropolitan
+"Berkeley County, SC",South Carolina,45015,84358,40958,8.9,310300,1654,29.7,4,138036,4728,3.4,31,91.2,16.2,22.9,74.5,89.8,10.1,63.9,51.03,South,South Atlantic,Metropolitan
+"Del Norte County, CA",California,06015,67058,31028,19.9,342000,1233,19.6,6.4,9243,515,5.6,21.4,85.9,22.2,20.1,70.1,91.4,6.1,51.95,71.26,West,Pacific,Micropolitan
+"Phillips County, AR",Arkansas,05107,40134,22343,35.8,78200,737,19.9,7.1,4742,332,7,15,80.8,22.7,25.1,51.2,79.3,9.9,62.55,50.92,South,West South Central,Nonmetropolitan
+"Jefferson County, CO",Colorado,08059,110656,60827,7.2,637600,1861,26,3.8,328487,11250,3.4,52,95.8,19.9,17.5,70.7,95.1,7.3,44.7,24.5,West,Mountain,Metropolitan
+"Hidalgo County, NM",New Mexico,35023,48882,26834,24,111000,814,22.2,5.9,1169,73,6.2,18.3,87,24.7,21.6,80.8,78.4,13.9,60.62,12.29,West,Mountain,Nonmetropolitan
+"Lawrence County, MS",Mississippi,28077,43531,26221,19.9,100000,753,34.2,4.1,4922,174,3.5,13.2,83.7,21.8,23.4,83.5,75.6,13.4,65.7,60.63,South,East South Central,Nonmetropolitan
+"Sandusky County, OH",Ohio,39143,62295,35064,13.3,160700,783,20.7,3.7,27322,886,3.2,18.4,93.6,23.2,20.9,73.4,86.9,7,50.4,37.01,Midwest,East North Central,Micropolitan
+"Chaffee County, CO",Colorado,08015,84132,48535,9.6,665700,1611,18.1,3.6,10056,313,3.1,47,94.7,28,14.7,74.1,89.7,8.2,37.43,17.64,West,Mountain,Nonmetropolitan
+"Jefferson County, OR",Oregon,41031,76260,33508,13.7,374200,941,25.3,5.7,11128,536,4.8,21.2,89,22,21.4,72,89.9,8,49.3,12.15,West,Pacific,Metropolitan
+"Oscoda County, MI",Michigan,26135,49515,27888,16.5,125500,681,29.1,11,2418,222,9.2,15.6,85.9,32.8,19.2,87.2,81.4,10.1,44.4,32.04,Midwest,East North Central,Nonmetropolitan
+"Nemaha County, KS",Kansas,20131,77348,40243,8.6,217200,774,14.8,2.7,5601,154,2.7,29.9,94.2,23,25.8,78,87.8,9.2,53.1,33,Midwest,West North Central,Nonmetropolitan
+"Morgan County, TN",Tennessee,47129,65954,32330,16.6,166300,770,35.5,4,8267,293,3.5,13.6,85.5,19.9,19.7,84.9,86.9,13.2,58.35,55.51,South,East South Central,Metropolitan
+"Lincoln County, MO",Missouri,29113,89278,36965,7.9,244300,961,31.8,3.9,33551,1093,3.3,18.4,91,16.6,24.5,79,92.4,8,53.6,38.27,Midwest,West North Central,Metropolitan
+"Tuolumne County, CA",California,06109,77404,44142,12.7,433200,1302,30,5.5,21761,1037,4.8,24.6,93.3,30.5,16.8,73.9,88.8,4.8,57.15,34.73,West,Pacific,Nonmetropolitan
+"Cumberland County, KY",Kentucky,21057,40000,24221,19.8,141100,523,19.2,4.3,2978,122,4.1,19.1,82.6,25.4,22.7,75.5,81.1,9.1,59.7,51,South,East North Central,Nonmetropolitan
+"Dutchess County, NY",New York,36027,99478,53683,8.4,400600,1582,31.2,3.2,153948,5381,3.5,41.6,91.9,21.1,17.8,69.2,93.5,4.7,48.75,44.08,Northeast,Middle Atlantic,Metropolitan
+"Haakon County, SD",South Dakota,46055,65625,38280,10.8,164200,584,19,1.7,906,15,1.7,21.5,96.4,27.9,23.8,79.2,78.6,11.2,47,17.06,Midwest,West North Central,Nonmetropolitan
+"Preston County, WV",West Virginia,54077,61880,29033,15.4,162800,750,31.1,4.2,13916,458,3.3,17.5,86.2,22.5,18.1,81.5,86.4,8.5,48.5,52.78,South,South Atlantic,Metropolitan
+"Estill County, KY",Kentucky,21065,46051,25226,21,119500,711,35.3,5.9,5115,313,6.1,12.2,78.6,21.1,20.5,70.4,80.7,9.5,54.8,50.9,South,East South Central,Micropolitan
+"Lafayette County, WI",Wisconsin,55065,76462,37123,12.5,194500,830,24.7,2.7,9771,216,2.2,22.6,91.5,21.5,25.5,80.2,82.2,11.3,47.15,38.28,Midwest,East North Central,Nonmetropolitan
+"Shannon County, MO",Missouri,29203,55222,26034,21.3,157500,574,29,5.8,2947,136,4.6,12.8,88.9,24.6,24.3,81.8,82.5,10.6,56,48.2,Midwest,West North Central,Nonmetropolitan
+"Monroe County, GA",Georgia,13207,83183,42843,10.5,271200,943,25.4,2.9,14600,435,3,27,91.1,20.6,20.4,83.8,90.4,10.8,61.3,46.46,South,South Atlantic,Metropolitan
+"Tallapoosa County, AL",Alabama,01123,59356,33762,17,158500,765,25.2,3.1,16440,633,3.9,20.3,87.1,25.6,19.2,76.1,83.9,11,62.35,55.53,South,East South Central,Micropolitan
+"Pickaway County, OH",Ohio,39129,74040,35587,9.3,256800,1020,27.9,4.6,28644,795,2.8,21.7,89.8,17.8,21.8,74,89.8,7.4,52.65,38.97,Midwest,East North Central,Metropolitan
+"Chenango County, NY",New York,36017,62948,33901,12.1,137900,875,22.8,3.6,21693,734,3.4,19.6,89.8,24.8,20.3,75.4,88.8,5.2,44.8,42.99,Northeast,Middle Atlantic,Nonmetropolitan
+"San Miguel County, NM",New Mexico,35047,49431,29632,26,188500,823,22.7,4.4,10298,477,4.6,26.5,86.5,26.2,17.3,73.1,78.6,12.4,54.7,19.49,West,Mountain,Micropolitan
+"Wayne County, WV",West Virginia,54099,58878,32910,14.9,127100,915,25.3,4.5,14898,583,3.9,19.2,87.5,23.1,20.5,81.7,85.5,7.5,55.6,42.59,South,South Atlantic,Metropolitan
+"Kankakee County, IL",Illinois,17091,71281,36825,13.1,192600,1097,24.9,5.5,48740,2402,4.9,21.2,91.6,20.3,21.7,69.9,89.9,6.9,51.2,41.66,Midwest,East North Central,Metropolitan
+"Latah County, ID",Idaho,16057,65424,36063,17.3,368600,929,18.7,3.3,21858,668,3.1,43,96.5,16.7,19.9,58.7,90.1,9.2,46.7,31.63,West,Mountain,Micropolitan
+"Fresno County, CA",California,06019,74201,32963,18.2,388800,1392,23.5,8.5,478194,35632,7.5,24.3,79.1,14.6,26.3,55.5,88.9,7.5,56.1,19.45,West,Pacific,Metropolitan
+"Yuma County, AZ",Arizona,04027,62876,30204,16.6,217800,993,21.3,14,93334,15076,16.2,16.8,77.5,20.7,24.3,71,88.7,15.3,73,4.6,West,Mountain,Metropolitan
+"McClain County, OK",Oklahoma,40087,84552,40394,8.9,255900,954,27.9,2.8,24921,958,3.8,28.7,89.5,17.5,24.6,79.3,92.2,13.4,60.05,41.6,South,West South Central,Metropolitan
+"Lackawanna County, PA",Pennsylvania,42069,66223,37166,14.9,201800,1007,21.1,4.7,106691,4568,4.3,30.6,91.7,22.3,19.6,65.4,87.5,9.1,51.3,38.72,Northeast,Middle Atlantic,Metropolitan
+"Peoria County, IL",Illinois,17143,65108,40155,15.3,158500,993,19.2,5.3,82331,4035,4.9,34.9,93.4,19.7,23,67,89.5,6.3,51.8,38.1,Midwest,East North Central,Metropolitan
+"Polk County, IA",Iowa,19153,83576,45622,10.2,262100,1149,20,3.7,287204,8636,3,40.3,92.5,15.9,23.3,67.4,91.9,7,50.85,36.01,Midwest,West North Central,Metropolitan
+"Waukesha County, WI",Wisconsin,55133,106076,58126,5.5,398200,1356,22.6,2.9,221788,5951,2.7,48.9,97.2,23.2,20.3,81.8,94,3.9,45.6,31.89,Midwest,East North Central,Metropolitan
+"Burke County, GA",Georgia,13033,53014,33957,24.2,151600,758,28,4.6,10501,451,4.3,15.5,81.9,21.7,21.2,70,85.6,14.1,63.95,47.8,South,South Atlantic,Metropolitan
+"Jones County, TX",Texas,48253,59464,24595,22.7,96500,866,25.8,3.5,7481,258,3.4,12,81.3,16.4,16.2,80.4,82.4,19.3,64.72,25.07,South,West South Central,Metropolitan
+"Lincoln County, WA",Washington,53043,71512,39071,13.2,292800,883,26.4,5.8,3935,210,5.3,24.2,92.3,28.5,20.9,80.4,86.9,7.4,45.3,13.88,West,Pacific,Nonmetropolitan
+"Titus County, TX",Texas,48449,58425,27244,15,174000,907,20.3,4.7,13610,557,4.1,16.3,78.2,16.6,26.2,70.6,85.2,25.1,63.6,45.06,South,West South Central,Micropolitan
+"Deuel County, NE",Nebraska,31049,70096,43755,11.9,100200,872,28.2,3.1,957,26,2.7,25.2,91.1,32.4,18.6,81.6,86.5,9.1,49.35,18.85,Midwest,West North Central,Nonmetropolitan
+"Franklin County, IN",Indiana,18047,78074,40060,8.6,249500,870,36,3.3,12111,348,2.9,19.5,90.2,22.3,21.7,81.5,83,8.4,53.05,43.19,Midwest,East North Central,Metropolitan
+"Barbour County, WV",West Virginia,54001,51394,28037,19.3,131900,803,30.1,5.2,6325,266,4.2,12.5,88.5,22.7,20.5,78.3,84.3,8.2,52.4,49.3,South,South Atlantic,Nonmetropolitan
+"Craig County, VA",Virginia,51045,69057,34638,10.5,189000,713,36.1,3.6,2083,87,4.2,19.2,87.2,26.7,17.4,83.7,86.9,8.9,55,36,South,South Atlantic,Metropolitan
+"Adams County, IN",Indiana,18001,65289,28631,11.1,178400,833,24.6,3.4,16257,488,3,16.2,88.9,17.8,30.7,83.5,78.4,12.4,50.05,37.04,Midwest,East North Central,Micropolitan
+"Tillamook County, OR",Oregon,41057,69105,38510,15.4,430200,1246,19.4,5.3,11769,577,4.9,26.2,90.7,30.4,16.9,74.3,90.9,8.4,51.3,87.99,West,Pacific,Nonmetropolitan
+"Williamsburg County, SC",South Carolina,45089,46213,25713,25.5,104500,765,31.3,7.7,10705,685,6.4,17.4,85.7,26.1,18,76.4,76.6,12.4,63.9,52.5,South,South Atlantic,Nonmetropolitan
+"Clarke County, VA",Virginia,51043,117111,57955,8.3,550100,1371,32.2,3.3,8029,269,3.4,39.8,92.9,24.4,19.6,86.59,89.2,8.4,53.35,38.27,South,South Atlantic,Metropolitan
+"Stewart County, TN",Tennessee,47161,63114,31960,17.1,204700,945,36.3,3.9,5969,211,3.5,17.6,89.4,15.3,20.6,81.1,88,12,58,52.63,South,East South Central,Metropolitan
+"Schenectady County, NY",New York,36093,79623,43516,12.6,235700,1194,22.8,3.7,78663,3125,4,36.1,91.7,19.2,20.8,64,89.6,4.1,47.5,35.1,Northeast,Middle Atlantic,Metropolitan
+"Covington County, AL",Alabama,01039,52456,30251,18.9,152100,746,25.5,2.9,15772,516,3.3,17.2,85.2,23.7,22.3,76.3,83.8,11.4,63.95,59.99,South,East South Central,Nonmetropolitan
+"St. Joseph County, IN",Indiana,18141,66868,36834,15.4,192800,1062,21.2,4.1,130927,4700,3.6,33.5,91.5,18.1,22.5,69.9,90.3,9,48.23,40.4,Midwest,East North Central,Metropolitan
+"Appomattox County, VA",Virginia,51011,62853,32522,12.2,207600,855,26.7,3.3,7943,267,3.4,19.2,92.5,22.9,22.3,75.8,83.5,8.5,55.9,46.59,South,South Atlantic,Metropolitan
+"Franklin County, GA",Georgia,13119,53046,30074,15.2,179000,844,27,3.4,9737,323,3.3,17.8,83.1,19.6,22.4,77.2,82,17.4,62.4,46.38,South,South Atlantic,Nonmetropolitan
+"Maverick County, TX",Texas,48323,49568,21211,21.8,158700,859,21.8,9.4,25382,2181,8.6,14.3,67.5,15.3,29.8,70.5,81.4,24.2,71.3,20.44,South,West South Central,Metropolitan
+"Bath County, KY",Kentucky,21011,52314,25601,22.3,132900,731,29.4,5.2,4935,274,5.6,12.3,82.5,19.3,22.8,72.1,81.7,6.8,54.7,45.2,South,East South Central,Nonmetropolitan
+"Washington County, OR",Oregon,41067,107772,53929,8.4,588000,1849,24,4.9,339456,15653,4.6,47.5,92.7,16.5,20.3,60.8,95.4,5.5,53.4,38.17,West,Pacific,Metropolitan
+"Coahoma County, MS",Mississippi,28027,37461,22797,34.9,90300,749,20.1,6.8,6740,477,7.1,19.5,82.8,18.6,24.7,52.1,79,12.3,61.95,53.47,South,East South Central,Nonmetropolitan
+"Williamson County, TX",Texas,48491,111340,53505,5.4,447000,1796,27.9,3.5,434979,15800,3.6,48.4,94.1,13.7,23.4,66.4,95.8,11.4,66.7,37.29,South,West South Central,Metropolitan
+"Hanover County, VA",Virginia,51085,112805,53490,6.1,400400,1591,26.9,2.9,61580,1948,3.2,42.7,94.5,21.6,20.9,82.1,92.3,6.4,58.1,45.1,South,South Atlantic,Metropolitan
+"Smyth County, VA",Virginia,51173,49883,30460,17.5,139600,731,22.2,4.3,11694,526,4.5,16.8,86.8,23.6,19,71,80.2,9,53.9,48.1,South,South Atlantic,Nonmetropolitan
+"Middlesex County, MA",Massachusetts,25017,130847,69556,7.8,727800,2201,29.9,4.1,926798,35288,3.8,59.5,93.2,18,18.7,61.3,94.7,2.9,48.4,47.01,Northeast,New England,Metropolitan
+"Mackinac County, MI",Michigan,26097,63909,37835,12,174500,760,24,10.8,5248,297,5.7,25,92.2,32.2,14.8,77.9,84.4,9.6,42,33.4,Midwest,East North Central,Nonmetropolitan
+"Rogers County, OK",Oklahoma,40131,80067,39930,7.9,240500,1047,25.7,3,51819,2140,4.1,26.7,92.7,18,23,77.8,90.6,11.7,60.3,42.6,South,West South Central,Metropolitan
+"Roanoke County, VA",Virginia,51161,83709,45801,7.1,286000,1224,21.8,3.1,49280,1627,3.3,37.1,94.5,24.2,18.9,75.7,89.5,6.5,56.95,41.22,South,South Atlantic,Metropolitan
+"Kern County, CA",California,06029,70210,29699,18.6,338300,1300,24.4,9,409513,33951,8.3,18.8,77,13.4,27.1,60.1,91.6,8.6,65.1,6.45,West,Pacific,Metropolitan
+"Houston County, AL",Alabama,01069,58626,34005,17,183300,945,22.1,2.3,49036,1640,3.3,23,87.9,20.9,22.3,63.8,86.5,11.3,68.2,44.76,South,East South Central,Metropolitan
+"Traverse County, MN",Minnesota,27155,62989,37082,13.1,114100,615,17.1,3.4,1695,49,2.9,16.6,94.3,26.5,22,81.8,83.5,5.3,43.9,25.3,Midwest,West North Central,Nonmetropolitan
+"Cook County, MN",Minnesota,27031,72638,46808,9.8,336200,886,16.6,4.9,2800,129,4.6,46.6,96.6,35.3,14,77.7,92.7,5.4,40,36.82,Midwest,West North Central,Nonmetropolitan
+"Jefferson County, FL",Florida,12065,61612,31702,15.9,232600,898,29.4,3.7,7017,301,4.3,19.2,88.4,27.2,16.2,75.9,75.4,13.1,66.2,58.24,South,South Atlantic,Metropolitan
+"Chase County, KS",Kansas,20017,56484,37592,10.2,109700,825,20.6,4.1,1071,44,4.1,30.2,92.2,24.5,19.9,73.3,84.7,9,54.9,38.19,Midwest,West North Central,Micropolitan
+"Wheeler County, NE",Nebraska,31183,70250,43809,11.4,146500,509,18.4,2.5,367,8,2.2,30.3,96.8,28.9,23.7,77.7,76.6,5.8,48.46,26.77,Midwest,West North Central,Nonmetropolitan
+"Clinton County, IL",Illinois,17027,86588,42658,8,192400,912,25.9,3.3,18458,584,3.2,25.9,92.2,21.1,21.4,80.3,90.8,5.7,54.5,43.44,Midwest,East North Central,Metropolitan
+"Monroe County, MI",Michigan,26115,77335,40470,9.7,228900,1059,26.2,5.5,73284,3810,5.2,23.3,91.9,21.5,20,81.7,89.2,5,48.95,33.41,Midwest,East North Central,Metropolitan
+"Winnebago County, IA",Iowa,19189,71443,58376,10.4,135000,717,14.7,3.5,5149,133,2.6,26.1,94.7,24.8,20.4,74.69,88.6,5.6,44.9,35.92,Midwest,West North Central,Nonmetropolitan
+"Wabash County, IL",Illinois,17185,57086,37580,14.1,104900,794,23.7,3.8,5017,239,4.8,18.6,92.8,24.3,20.9,76.3,84.5,6.2,56.4,48.73,Midwest,East North Central,Nonmetropolitan
+"Prairie County, AR",Arkansas,05117,51646,30905,15.9,96400,625,26.6,4,3645,145,4,18.2,87.4,23.6,21.4,75.8,72.8,11,62.5,50.2,South,West South Central,Nonmetropolitan
+"Calvert County, MD",Maryland,24009,133922,57710,5.8,460200,1759,39.3,3.5,47532,1564,3.3,37,94.9,18.8,22.5,87.2,93.6,4.1,58.9,47.76,South,South Atlantic,Metropolitan
+"Knox County, TN",Tennessee,47093,74222,43351,12.8,320900,1261,22.2,3,263206,6687,2.5,41,92.4,17.8,20.5,65.2,89.5,9.8,59.5,48.18,South,East South Central,Metropolitan
+"Montgomery County, MS",Mississippi,28097,41748,28744,22.8,126800,734,25.6,4,3913,134,3.4,19.4,83.8,25.7,20.8,75.8,74.2,12.9,60.3,59.03,South,East South Central,Micropolitan
+"Salt Lake County, UT",Utah,49035,97494,45106,7.9,525700,1592,22.3,3.6,693185,23777,3.4,39.4,91.9,13,23.2,66.1,93.8,9.6,52,15,West,Mountain,Metropolitan
+"Wayne County, PA",Pennsylvania,42127,62381,35882,13,242100,1038,28.9,4.5,22515,859,3.8,23.4,92.3,27.2,16.2,80.5,86.7,8.6,53.67,46,Northeast,Middle Atlantic,Nonmetropolitan
+"Franklin County, AR",Arkansas,05047,55886,29603,13.7,130800,719,23.2,4.3,7520,294,3.9,14.5,87.3,20.9,23.1,78,78.8,11.8,59.7,45.33,South,West South Central,Nonmetropolitan
+"Pulaski County, GA",Georgia,13235,50406,27575,21.2,157600,883,25.6,3.4,3721,136,3.7,14.5,84.7,21,18.7,70.8,73.9,18.3,64.05,45.95,South,South Atlantic,Nonmetropolitan
+"Yuba County, CA",California,06115,76373,34585,14,412300,1311,32.4,7.1,35838,2106,5.9,17.7,85.7,14.4,26.2,63.5,91.8,5.9,63.2,33.7,West,Pacific,Metropolitan
+"Taylor County, TX",Texas,48441,67139,34253,14.8,198600,1159,17.1,3.5,73865,2568,3.5,29.3,90,16.9,23.6,60.5,92.1,16.2,67.2,16.92,South,West South Central,Metropolitan
+"White County, TN",Tennessee,47185,52188,29308,11.6,207200,849,23.7,4.3,11179,437,3.9,15.1,84.3,22.1,21,76.9,86.1,13.9,58.3,54.14,South,East South Central,Micropolitan
+"Obion County, TN",Tennessee,47131,54613,30429,15.6,133600,770,20.2,3.7,13563,408,3,18.3,85.3,22.8,21.4,68.1,83.7,12.7,58.99,53.01,South,East North Central,Micropolitan
+"Shasta County, CA",California,06089,72636,39574,14.6,366400,1317,19.8,5.5,80850,3652,4.5,23.8,92.1,24.1,20.9,65.6,91.3,6,56,45.6,West,Pacific,Metropolitan
+"Hancock County, TN",Tennessee,47067,34960,24337,32.2,134500,592,30.8,5.2,2293,114,4.7,10.8,77.6,22.5,21,72.7,71.1,11,57.1,48.9,South,East South Central,Nonmetropolitan
+"Hamilton County, KS",Kansas,20075,70250,29091,12.9,115800,909,15.2,2.8,1339,37,2.8,20.5,79.9,15.4,28.4,77.1,87.8,19.3,54.85,16.8,Midwest,West North Central,Nonmetropolitan
+"Fremont County, CO",Colorado,08043,62664,32082,15.3,324000,1070,24.7,5.3,15386,710,4.6,22,90.8,25.6,14.8,75.6,85.4,10.1,52.1,13.72,West,Mountain,Micropolitan
+"Warren County, GA",Georgia,13301,44289,24522,24.6,67100,690,28.1,4.1,2403,96,4,12.3,76.5,25,21.3,72.2,63.2,15.6,64.2,39.97,South,South Atlantic,Nonmetropolitan
+"Manatee County, FL",Florida,12081,78457,46573,9.8,391400,1671,27.3,4.2,203332,9566,4.7,35.4,90.9,29.4,17.1,74.3,91.7,15.1,73.35,56.21,South,South Atlantic,Metropolitan
+"Uinta County, WY",Wyoming,56041,82980,41512,10.7,290000,900,20.4,3.6,9823,264,2.7,22.9,94.2,18.9,25.2,76.6,92.3,12.4,40.8,12.5,West,Mountain,Metropolitan
+"Coke County, TX",Texas,48081,43333,30236,15,117900,729,25.2,3.3,1809,50,2.8,23,88.2,29.5,21.1,71.1,87.8,17.3,64.4,21.43,South,West South Central,Nonmetropolitan
+"Kershaw County, SC",South Carolina,45055,68231,35560,12.2,217100,971,30,3.8,34358,1322,3.8,24,89.1,20.4,22.8,82,90.1,10.1,64.8,46.34,South,South Atlantic,Metropolitan
+"St. Lawrence County, NY",New York,36089,62850,33177,16.8,121900,818,21,4.6,44255,2084,4.7,25.3,89.9,20.9,19.5,71.9,86.8,5.8,43.9,37.36,Northeast,Middle Atlantic,Micropolitan
+"Murray County, OK",Oklahoma,40099,66322,35820,13.7,159800,881,21.4,3.7,5858,283,4.8,19.6,86.8,22,22.2,72.1,78,13.9,62.5,38.8,South,West South Central,Nonmetropolitan
+"Linn County, OR",Oregon,41043,76329,34924,12.8,376400,1320,25.7,5.5,62083,3094,5,21.6,92.2,21.4,21.2,66.9,91,6.9,54.35,46.38,West,Pacific,Metropolitan
+"Boulder County, CO",Colorado,08013,103994,62436,10.6,756300,1966,22.3,4.3,187213,6825,3.6,64.2,95.8,18.8,16.3,62,95.7,7.3,51.55,20.66,West,Mountain,Metropolitan
+"Antelope County, NE",Nebraska,31003,66105,36317,11.4,130300,692,17.8,2.6,3014,69,2.3,20.5,93.5,26.6,24.8,79,83.3,9.4,50.3,25,Midwest,West North Central,Nonmetropolitan
+"Pulaski County, KY",Kentucky,21199,51898,29394,20.1,166900,803,23.3,4.8,28017,1425,5.1,18.1,86.3,21.6,21.7,72.5,85.1,9.1,58,53.3,South,East South Central,Micropolitan
+"Paulding County, GA",Georgia,13223,98031,38871,6.6,326300,1772,39.6,3.3,94665,2903,3.1,29.5,92.4,13.6,24.4,80.8,95.7,11.8,61.2,54.3,South,South Atlantic,Metropolitan
+"McLean County, KY",Kentucky,21149,65596,33651,15.8,148500,641,31.4,4.7,3983,203,5.1,16.8,91.7,22.5,22.1,82.8,85.3,6.7,56.8,44.31,South,East South Central,Metropolitan
+"Mahnomen County, MN",Minnesota,27087,59441,27297,16.4,161900,696,20.4,6,2374,134,5.6,16.2,88.1,21.1,29.2,73.3,85.5,7.6,39.81,25.24,Midwest,West North Central,Nonmetropolitan
+"Stark County, ND",North Dakota,38089,84449,40951,10.1,271700,960,17.5,2.5,17177,348,2,30,92.5,15.7,26,66.8,89,7.3,42.4,16.37,Midwest,West North Central,Micropolitan
+"Ector County, TX",Texas,48135,71536,36118,14.8,200200,1259,25,3.7,87752,3392,3.9,17.6,78.3,11.4,29,64.7,87.6,24.4,63.1,14,West,West South Central,Metropolitan
+"Harrison County, IN",Indiana,18061,74475,35756,8.9,229600,836,30.5,3.1,19715,643,3.3,21.7,92,21.6,21.8,83.6,85.2,7,56.9,58.95,Midwest,East North Central,Metropolitan
+"Sanpete County, UT",Utah,49039,70083,26995,12.2,347200,954,21.4,3.7,13647,505,3.7,22.9,91.4,16.7,24.9,74.3,86.9,13.4,48.3,13.05,West,Mountain,Micropolitan
+"Barry County, MI",Michigan,26015,77500,40828,9,264100,972,27.7,5,29201,1423,4.9,24.9,93.4,22,20.7,87.3,86.8,5.7,47.5,39.59,Midwest,East North Central,Metropolitan
+"Wallace County, KS",Kansas,20199,63207,39058,12.2,105000,601,16,3.3,714,24,3.4,24.5,93.1,25.5,27,74.8,90.8,10.4,53.2,19.85,Midwest,West North Central,Nonmetropolitan
+"Shenandoah County, VA",Virginia,51171,67191,36615,10.3,294900,984,28.5,3.5,21021,751,3.6,21.6,89.8,23.9,20.2,73.3,86.5,10.6,52,38.26,South,South Atlantic,Nonmetropolitan
+"Divide County, ND",North Dakota,38023,91852,49863,11.6,167600,1105,21.6,2.1,986,17,1.7,26.7,91.6,25.9,23.1,77.3,92,7.8,39.26,16.24,Midwest,West North Central,Nonmetropolitan
+"Sullivan County, IN",Indiana,18153,56204,30787,14.2,131100,829,25.2,3.5,9628,277,2.9,14.6,89,20.6,19.9,76.4,83.1,8.5,54.6,44.37,Midwest,East North Central,Metropolitan
+"Norton County, KS",Kansas,20137,54050,27666,12.6,101500,609,11,3,2448,75,3.1,22.5,95.1,20.8,20,76.2,93.1,9.4,53.5,21.29,Midwest,West North Central,Nonmetropolitan
+"Wasco County, OR",Oregon,41065,64175,38408,11.6,367400,1008,18.9,5.1,12703,617,4.9,22.4,86.2,21.4,21.4,67.5,89.4,10.7,48.7,20.3,West,Pacific,Nonmetropolitan
+"Brewster County, TX",Texas,48043,56212,38712,15.1,227000,839,14.3,3,5743,163,2.8,45.5,89.2,24.8,16.9,62.5,83.7,18.5,66.4,13,South,West South Central,Nonmetropolitan
+"Blanco County, TX",Texas,48031,87564,97756,7.4,483500,920,29.3,2.3,6584,242,3.7,34.3,92.5,25.6,17.9,74.2,89.9,17.4,66.3,33,South,West South Central,Nonmetropolitan
+"Box Butte County, NE",Nebraska,31013,68892,32060,10.8,166600,752,17.2,2.5,5115,151,3,18.6,94.5,24.7,23.8,76.8,88.3,8.5,47.2,17.5,Midwest,West North Central,Nonmetropolitan
+"Floyd County, KY",Kentucky,21071,41279,25406,27.7,98700,672,27.1,6.2,11731,723,6.2,15.3,81.5,20.6,21.2,72.2,84.7,9.2,56.3,47.25,South,East South Central,Micropolitan
+"Montgomery County, NC",North Carolina,37123,57766,31156,16,161700,766,27.1,4.1,10201,378,3.7,19.2,83.5,24.5,20.2,75,82.7,14.4,60.96,46.63,South,South Atlantic,Nonmetropolitan
+"Surry County, NC",North Carolina,37171,55656,32573,16.7,177600,761,24.3,3.5,31959,1027,3.2,20.4,83.7,22.9,20.9,73.4,86,13,55.25,46.81,South,South Atlantic,Nonmetropolitan
+"Pittsburg County, OK",Oklahoma,40121,55310,29974,18.8,156900,860,21.3,4.2,17362,957,5.5,20.2,87.7,21.4,21.6,72.7,87.5,14.3,62,41.32,South,West South Central,Micropolitan
+"Howard County, AR",Arkansas,05061,45603,25569,18.5,153900,690,19.8,4.9,4794,214,4.5,16.2,87.7,21.3,24.7,72.5,80.8,12.4,61.7,55.75,South,West South Central,Nonmetropolitan
+"Newton County, AR",Arkansas,05101,48986,29648,19.3,169300,617,33.9,4.9,2780,113,4.1,15.7,83.4,31.6,17.5,76.5,80.8,11,53.65,54.53,South,West South Central,Micropolitan
+"Logan County, OH",Ohio,39091,71551,38989,9.7,203200,845,21.8,4.3,22718,573,2.5,18.7,92.4,22.1,21.8,77.6,89,7.4,50.35,39.79,Midwest,East North Central,Micropolitan
+"Cumberland County, PA",Pennsylvania,42041,87494,46149,8.1,277600,1249,21.8,3.5,142314,4739,3.3,40,93.7,20.9,20.1,71.3,92.2,7.4,52.2,43.5,Northeast,Middle Atlantic,Metropolitan
+"Clinton County, KY",Kentucky,21053,44844,24457,21.4,122200,617,20.4,6.6,3558,195,5.5,18,78.1,22.5,22.6,71.1,81.9,9.1,57,54,South,East South Central,Nonmetropolitan
+"Wayne County, TN",Tennessee,47181,52294,27272,18.8,130700,619,31.3,3.5,6559,225,3.4,13.8,84,22.3,17.1,80.2,84.2,12.9,58.05,51.39,South,East South Central,Nonmetropolitan
+"Dunklin County, MO",Missouri,29069,47849,26244,25.4,97600,648,23.1,7,11704,585,5,13.2,81.1,19.9,25.7,62.3,88.5,11.6,59.7,51.2,Midwest,West North Central,Micropolitan
+"Alamance County, NC",North Carolina,37001,65651,34547,13.8,241500,1064,25.9,3.9,83272,2981,3.6,28.7,89,18.7,21.1,65,90.2,11.8,59.25,45.4,South,South Atlantic,Metropolitan
+"Scott County, KY",Kentucky,21209,85158,41521,8.8,288500,1247,22.2,3.2,32169,1273,4,34.7,94.2,14.9,23.8,71.7,92,5.4,55.55,45.21,South,East South Central,Metropolitan
+"Saline County, MO",Missouri,29195,57931,29533,15.5,150500,739,17.5,3.6,11745,369,3.1,22.7,86.3,18.8,21.7,69.8,85.6,10.9,53.6,42.29,Midwest,West North Central,Micropolitan
+"Neosho County, KS",Kansas,20133,56618,33222,13.3,1113000,681,16.2,3.8,7800,290,3.7,23.3,92.8,21.7,23.5,77.2,85.6,9.6,60.4,42.42,Midwest,West North Central,Nonmetropolitan
+"Lawrence County, IN",Indiana,18093,66468,35064,12.4,175000,845,27.2,3.6,22249,698,3.1,20.4,89.9,22.1,20.8,80.7,84.1,8.3,54.2,49.01,Midwest,East North Central,Micropolitan
+"Rush County, IN",Indiana,18139,66473,31606,11.4,166800,873,26.3,3.4,8472,254,3,18.6,91,20.8,22,74.9,85.8,8.9,51.6,44.49,Midwest,East North Central,Nonmetropolitan
+"Josephine County, OR",Oregon,41033,60098,35179,13.8,404300,1194,21.5,7.1,35256,2184,6.2,19.7,90.4,29.8,18.3,71.7,91.3,7.5,54.75,30.99,West,Pacific,Metropolitan
+"Loudoun County, VA",Virginia,51107,181765,71986,4.3,743800,2386,30.1,3.1,247227,8418,3.4,64.6,93.9,12.6,25.1,77.9,97,5.8,54.8,42.48,South,South Atlantic,Metropolitan
+"Bullock County, AL",Alabama,01011,31310,19271,36.7,81700,556,31.8,3.4,3999,142,3.6,8.1,74.8,21.3,18.9,66.6,68.1,13.2,63.4,57.19,South,East South Central,Nonmetropolitan
+"Johnson County, KS",Kansas,20091,109208,60137,6,391200,1434,20.6,3.5,361962,12744,3.5,57.6,96.6,18.1,22.4,68.5,95.9,6.3,55.5,40.12,Midwest,West North Central,Metropolitan
+"Shelby County, OH",Ohio,39149,73978,37878,8.9,208100,922,19,2.9,23667,592,2.5,21.4,91.4,19.7,24,73.7,92.5,7,50.3,39.72,Midwest,East North Central,Micropolitan
+"Daviess County, IN",Indiana,18027,68503,30624,12.4,197200,847,21.4,2.1,17053,460,2.7,16.5,76.6,17.3,29.5,72.4,82.3,19.8,53.64,43.2,Midwest,East North Central,Micropolitan
+"Cass County, IA",Iowa,19029,63013,37667,11.6,150300,777,15.1,3.2,6789,171,2.5,22.1,94.5,25.6,22.1,71.6,83.9,7.2,48.7,36.96,Midwest,West North Central,Nonmetropolitan
+"Marion County, IN",Indiana,18097,66346,37704,15.8,224000,1153,24.5,3.7,518805,17087,3.3,34.8,88.1,14.5,24,56.5,91.8,11,53.6,43.63,Midwest,East North Central,Metropolitan
+"DeKalb County, MO",Missouri,29063,69826,28990,11.5,169200,817,31.1,4.3,3785,126,3.3,16.4,89.4,22.6,20.6,71.1,82.7,9.7,53.2,38.2,Midwest,West North Central,Metropolitan
+"Jack County, TX",Texas,48237,68079,31491,14.3,251200,960,29.1,5.4,2703,144,5.3,14.5,81.2,18.2,20.1,72.2,87.8,6,68.2,23.25,South,West South Central,Nonmetropolitan
+"Preble County, OH",Ohio,39135,69223,34711,10.4,180900,794,26.4,4.3,21361,541,2.5,18.5,92.5,23.2,21.5,79.7,88,6.9,51.2,41.02,Midwest,East North Central,Nonmetropolitan
+"Fremont County, ID",Idaho,16043,72683,32810,11.3,314200,864,24.1,3.6,7214,215,3,22.8,90.8,19.7,24.3,82.6,93.3,15,38.5,14.29,West,Mountain,Nonmetropolitan
+"Lincoln County, ME",Maine,23015,76875,45631,9.9,332700,1055,23.3,3.3,16693,520,3.1,40.2,95,32.7,15.7,82.5,89.1,8.8,43.6,44.68,Northeast,New England,Nonmetropolitan
+"Morton County, KS",Kansas,20129,66447,32367,12.2,96100,632,16.8,3.5,1146,44,3.8,17.1,81.5,24.8,22.4,85.4,85,13.6,56,18.4,Midwest,West North Central,Nonmetropolitan
+"Richland County, SC",South Carolina,45079,63784,37859,15.8,242800,1228,23.1,4.6,218648,8896,4.1,40.7,92.2,16.7,19.6,60.3,90.4,10.3,66,46.3,South,South Atlantic,Metropolitan
+"Bledsoe County, TN",Tennessee,47007,54720,25573,19.4,189400,830,35.1,3.2,6406,176,2.7,12.4,80.3,21.8,16.3,82.5,84.8,17.8,59,56,South,East South Central,Nonmetropolitan
+"El Paso County, CO",Colorado,08041,90363,46133,8.7,461000,1696,23.5,4.1,371877,14212,3.8,41.9,95.1,15.8,22.2,66.2,94.8,8.6,48.95,16.56,West,Mountain,Metropolitan
+"Yoakum County, TX",Texas,48501,84925,36271,12.6,182600,973,26,4,3007,123,4.1,20.1,74.9,15,31.9,66.8,96.2,22.8,60.5,19.05,South,West South Central,Nonmetropolitan
+"Livingston County, MO",Missouri,29117,63627,33477,14.3,147700,768,20.3,3.6,6473,188,2.9,17.5,86.9,22.4,21.1,72.3,76.7,11,53.9,40.86,Midwest,West North Central,Nonmetropolitan
+"Washington County, TN",Tennessee,47179,62809,36806,13,249000,1005,21.6,3.3,67503,1924,2.9,34.3,91.2,21,17.7,64.5,89,11.1,56.86,46.37,South,East South Central,Metropolitan
+"Noble County, OK",Oklahoma,40103,66365,32924,13.3,146400,826,19.2,2.8,5447,200,3.7,18.2,89.8,23,21.6,76.4,82.5,11.4,59.5,36,South,West South Central,Micropolitan
+"Washington County, ID",Idaho,16087,54000,30783,12.6,278100,938,18.6,4.6,4460,193,4.3,20.6,89.6,26.5,20.9,74.6,88.5,12.4,47.21,20.64,West,Mountain,Nonmetropolitan
+"Rio Grande County, CO",Colorado,08105,64411,39615,14.7,239500,945,19.2,4.7,5083,183,3.6,34.5,88.5,26.1,19.9,67.1,88.2,14.8,40.65,9.06,West,Mountain,Nonmetropolitan
+"Mecosta County, MI",Michigan,26107,60951,29951,19.3,178900,934,23.7,6.8,16563,978,5.9,22.5,91.4,22.5,19,76.9,82,7.4,44.75,36.63,Midwest,East North Central,Micropolitan
+"Genesee County, NY",New York,36037,73314,37602,9.9,170500,929,23.5,3.3,29959,1018,3.4,23.8,92.9,22.6,18.6,73.8,90,4.4,47.1,43.71,Northeast,Middle Atlantic,Micropolitan
+"Henry County, MO",Missouri,29083,57926,32207,14.4,160600,768,21.8,3.9,10785,356,3.3,16.3,90.1,24.5,21.8,75,84.7,11.2,56.6,35.14,Midwest,West North Central,Nonmetropolitan
+"Foster County, ND",North Dakota,38031,87831,46993,8.4,167500,780,12.9,2.02,1667,26,1.6,28.5,93.2,26.1,22.2,82.3,92.6,5.4,39.7,18.79,Midwest,West North Central,Nonmetropolitan
+"Richmond County, NC",North Carolina,37153,44883,25908,21.5,127800,724,24.1,4.2,18889,694,3.7,16,83.5,20.3,23.1,65.9,87.4,10.6,63.16,50.46,South,South Atlantic,Nonmetropolitan
+"Wayne County, NY",New York,36117,74506,38259,11.7,170000,1541,23.8,3.6,43955,1625,3.7,25.6,90.8,23.2,20.1,79.9,89.6,5.6,47,39.9,Northeast,Middle Atlantic,Metropolitan
+"Wilson County, TX",Texas,48493,94565,40323,9.3,321300,1069,34.5,3.7,26564,1041,3.9,25.9,89.8,19.2,23.1,84.7,88.1,14.9,70,31.38,South,West South Central,Metropolitan
+"Lee County, IL",Illinois,17103,70292,35945,11.5,154600,894,24.6,4.6,14559,630,4.3,19.4,91.2,23.3,18.8,73.6,87.4,6.5,49.2,38.24,Midwest,East North Central,Micropolitan
+"Cassia County, ID",Idaho,16031,70830,32041,12.9,284600,1000,17.9,3.2,12139,397,3.3,21.3,85.4,15.9,29.5,68.6,88.1,16.4,47.1,33.15,West,Mountain,Nonmetropolitan
+"Washtenaw County, MI",Michigan,26161,89180,52714,13.9,374100,1463,23.5,4.3,195335,8462,4.3,58.7,96,17.7,17.2,61.6,94.1,4.8,48.4,33.7,Midwest,East North Central,Metropolitan
+"Franklin County, IA",Iowa,19069,59894,33597,11.2,124100,696,20.5,3.5,4908,145,3,19.4,90.5,22.9,23.8,72.4,84.1,9.6,46.2,36.47,Midwest,West North Central,Nonmetropolitan
+"Cross County, AR",Arkansas,05037,50863,30808,18.4,117500,764,25.5,4.4,7661,291,3.8,18.4,85,20.5,23.4,67.5,84.1,12.4,60,48.31,South,West South Central,Nonmetropolitan
+"Douglas County, NE",Nebraska,31055,80391,46334,11.8,266100,1201,20,3.3,333793,9462,2.8,42.1,91.4,15.4,24.4,61.5,92.2,8.8,51.05,30.63,Midwest,West North Central,Metropolitan
+"Hennepin County, MN",Minnesota,27053,97653,59401,9.5,392900,1487,21.9,3.6,719002,28527,4,54.1,94.1,17.1,20.5,68.3,92.8,5.8,43.5,28.95,Midwest,West North Central,Metropolitan
+"Motley County, TX",Texas,48345,61154,29921,19.4,88000,675,16.9,4.2,440,18,4.1,19.3,85.6,27.1,22.1,76.5,79.8,18.7,61.7,23.47,South,West South Central,Nonmetropolitan
+"Jim Hogg County, TX",Texas,48247,42211,19707,22.1,129400,824,21.5,4.9,2013,88,4.4,14.8,78.1,20,25.9,56.4,76.3,20.2,73.82,22.98,South,West South Central,Nonmetropolitan
+"Washington County, NC",North Carolina,37187,41813,28281,19.9,125900,743,32.4,4.8,3897,171,4.4,14.8,86.1,29.6,19.4,68,78.2,10.6,61.95,51.97,South,South Atlantic,Nonmetropolitan
+"Eddy County, NM",New Mexico,35015,78426,37970,15.1,212600,1245,21.4,3.3,32632,1158,3.5,19.3,83.4,15.5,24.8,73.3,87.1,12.9,60.5,13.24,West,Mountain,Micropolitan
+"Lincoln County, NV",Nevada,32017,72307,37860,13.2,219500,919,15,5,1756,82,4.7,20.4,94.1,24.3,23.9,75,85.8,9.2,53.95,9.42,West,Mountain,Nonmetropolitan
+"James City County, VA",Virginia,51095,109985,54983,6.4,447200,1552,26.6,3.4099999999999997,37752,1328,3.5,51,95.2,29,19.4,76.7,95.2,6.4,58.6,48.26,South,South Atlantic,Metropolitan
+"Newberry County, SC",South Carolina,45071,61780,32295,17.3,173300,872,27.2,4.4,19428,778,4,23.1,86.8,23.2,20.7,73.1,84.6,12.7,61.8,46.55,South,South Atlantic,Micropolitan
+"Cape May County, NJ",New Jersey,34009,91128,55694,9.8,434600,1360,22,9.2,44620,2903,6.5,39,94.7,33.1,15.7,80.3,93.1,6.7,56.7,45.66,Northeast,Middle Atlantic,Metropolitan
+"Westchester County, NY",New York,36119,118976,72705,8.7,663200,1951,34.6,3.4,540228,19362,3.6,53.1,89.4,19.7,20.4,61.8,93.7,5.9,50,50.1,Northeast,Middle Atlantic,Metropolitan
+"Hale County, AL",Alabama,01065,39250,26491,21,127600,715,30.2,4.2,5604,269,4.8,17.6,81.8,21,23.8,74.4,75.4,10.2,65.55,53.57,South,East South Central,Metropolitan
+"Pinal County, AZ",Arizona,04021,80266,36067,11,349000,1537,31.8,4.4,223782,10789,4.8,22.5,89.2,22.6,22,81.7,92.5,13.9,70.3,9.27,West,Mountain,Metropolitan
+"Lake County, SD",South Dakota,46079,76808,45963,8.8,247600,947,14.9,1.6,6648,119,1.8,34.6,93.4,23.5,21,73.8,86.6,9.6,44.35,25.75,Midwest,West North Central,Nonmetropolitan
+"Deschutes County, OR",Oregon,41017,92758,53083,7.5,650900,1787,19.6,4.8,111112,4902,4.4,45,95.4,23.1,18.2,70,92.7,5.9,46,13.2,West,Pacific,Metropolitan
+"Lewis County, WV",West Virginia,54041,56477,34362,16.2,151800,730,28.5,4.8,6590,246,3.7,18.9,88.5,11,20.4,72.2,84.2,6.8,52.85,51.12,South,South Atlantic,Nonmetropolitan
+"Fannin County, GA",Georgia,13111,57073,41106,13.9,306600,900,26,3.2,11534,331,2.9,24.2,88.6,32.2,15.2,78.6,88.9,17.1,55.6,59.99,South,South Atlantic,Nonmetropolitan
+"Gladwin County, MI",Michigan,26051,55349,32710,16.9,162300,690,29.8,7,9978,641,6.4,16.9,89.1,28.9,18.8,86.1,86,8.7,45.45,32.8,Midwest,East North Central,Nonmetropolitan
+"Suffolk County, MA",Massachusetts,25025,95631,58626,15.5,705800,2129,30.9,4.4,463222,19083,4.1,50.6,87.5,14.2,15.6,36.5,91.6,3.7,48.55,46.5,Northeast,New England,Metropolitan
+"Washington County, WI",Wisconsin,55131,96359,49106,6.3,344800,1153,26.4,2.8,75707,1940,2.6,35.2,95.8,23,20.1,78.1,92.8,4.6,46.1,32.83,Midwest,East North Central,Metropolitan
+"Warren County, NC",North Carolina,37185,50638,33126,20.1,154200,790,29.5,4.9,7263,325,4.5,18.9,84.2,29.5,17.2,69.4,82.5,13.1,60.8,46.58,South,South Atlantic,Nonmetropolitan
+"Finney County, KS",Kansas,20055,73009,32062,11.7,201400,1048,14.7,2.9,21185,651,3.1,19,71.8,13.3,28,64.9,91.6,16.7,53.65,19.13,Midwest,West North Central,Micropolitan
+"Morgan County, CO",Colorado,08087,73278,32280,14,338600,1025,23.3,4.1,14050,551,3.9,17.8,85.6,17.8,26.4,67.3,92.6,15.2,48.15,14.16,West,Mountain,Micropolitan
+"Hooker County, NE",Nebraska,31091,49464,34590,7.8,93800,592,14.4,4.6,313,11,3.5,24.6,95.4,28.9,19.8,55.4,76.8,6.4,49.35,21.09,Midwest,West North Central,Nonmetropolitan
+"Brown County, WI",Wisconsin,55009,79649,42366,8.2,266000,1031,19.6,2.8,147146,3917,2.7,33.5,93.6,18.4,21.8,66,92,6.3,45.5,28.4,Midwest,East North Central,Metropolitan
+"Monroe County, IL",Illinois,17133,102880,49605,4.7,282100,1042,28.3,3,19072,561,2.9,38.7,96,22.9,21.1,84.7,92.7,4.1,58,45.1,Midwest,West North Central,Metropolitan
+"Gage County, NE",Nebraska,31067,67247,36811,10.7,174000,774,21.2,3.2,11539,275,2.4,23.1,93.5,24.3,21.8,73.5,87.3,6.3,51.15,31.15,Midwest,West North Central,Nonmetropolitan
+"Little River County, AR",Arkansas,05081,53344,30221,16.3,113500,697,30.8,4.2,5188,196,3.8,17.2,91.3,23.5,21.3,80.1,78.8,9.5,63,53.2,South,West South Central,Metropolitan
+"Clinton County, NY",New York,36019,71224,38591,13.2,180600,1003,20.4,4.1,33798,1316,3.9,27.6,88.1,20.3,18.5,69.4,88,5.4,46.1,34.2,Northeast,Middle Atlantic,Metropolitan
+"Garfield County, WA",Washington,53023,64884,35385,12.9,239200,791,26.4,4.5,818,33,4,31.8,94.4,28.3,21.6,76.9,83.9,7.3,48.85,17.28,West,Pacific,Nonmetropolitan
+"Lamoille County, VT",Vermont,50015,74908,47511,8.9,304700,1160,27.1,3,14453,416,2.9,44.3,93.7,22.1,18.4,72.9,91.9,7.3,41.2,41.37,Northeast,New England,Nonmetropolitan
+"Dakota County, NE",Nebraska,31043,70329,32253,11.2,185700,1069,13.9,3.6,11253,294,2.6,14.6,78.7,14.9,29.2,63.9,85.8,11.1,51.6,20.4,Midwest,West North Central,Metropolitan
+"Sioux County, ND",North Dakota,38085,42083,21541,9.9,85400,444,17.8,3,1292,30,2.3,16.3,87.9,11.6,32.9,46.6,80.6,7.1,43,18.55,Midwest,West North Central,Nonmetropolitan
+"Berrien County, MI",Michigan,26021,65425,38351,13.4,224300,942,21.2,5.3,72467,3661,5.1,30.9,92.3,24,20.2,72.8,89.3,7.6,48.4,37.08,Midwest,East North Central,Metropolitan
+"Dunn County, ND",North Dakota,38025,97700,54172,9.5,275000,922,27.6,2.3,2066,46,2.2,25.2,93.8,18.5,26.1,74.3,89.5,8.8,42.2,16,Midwest,West North Central,Nonmetropolitan
+"Niagara County, NY",New York,36063,69633,38904,13.2,189800,899,22.5,4.4,99532,4398,4.4,28,92.1,23.1,19.1,71.2,89.8,4.7,47.55,34.92,Northeast,Middle Atlantic,Metropolitan
+"Mingo County, WV",West Virginia,54059,38119,23977,25.7,90500,647,34.1,6.5,6908,471,6.8,9.5,79,23,21.5,73.4,86,9.7,55.92,48.72,South,South Atlantic,Nonmetropolitan
+"Frontier County, NE",Nebraska,31063,70132,32801,11.3,149800,666,21.2,3.2,1120,35,3.1,25.7,93.7,24.7,22.5,74,76.8,10,49.6,21.6,Midwest,West North Central,Nonmetropolitan
+"Ford County, IL",Illinois,17053,62439,34075,9.3,122000,923,24.6,4.3,6498,258,4,18.9,91.6,22.7,22.5,72.3,86.9,7.1,49.9,38.23,Midwest,East North Central,Metropolitan
+"Mecklenburg County, VA",Virginia,51117,59944,51880,14.5,192600,823,25.7,3.7,14389,551,3.8,20.7,85.8,29.1,18.3,69.01,74.7,10.3,59.6,46.3,South,South Atlantic,Nonmetropolitan
+"Shoshone County, ID",Idaho,16079,55527,29688,15.4,267400,943,21.6,5.6,5781,259,4.5,12.7,89.9,25.9,20.4,74,88.2,11.2,46,37.21,West,Mountain,Nonmetropolitan
+"Grady County, GA",Georgia,13131,58980,29603,19.5,152400,779,26.2,3.2,11407,336,2.9,16.4,80.5,21.2,22.8,66.1,85.2,19.8,66.5,50.9,South,South Atlantic,Nonmetropolitan
+"Shawano County, WI",Wisconsin,55115,66479,36614,10.8,194000,821,22.8,3.1,20329,578,2.8,19.1,93.5,24.2,20.9,77.5,85.5,7.8,43.9,33.14,Midwest,East North Central,Micropolitan
+"Meade County, KS",Kansas,20119,71852,44251,10.6,148900,790,17.2,3.2,1945,61,3.1,26.5,88.7,20.4,26,74,88.5,15.2,56.25,22.54,Midwest,West North Central,Nonmetropolitan
+"Randolph County, IL",Illinois,17157,68131,32715,14.7,135100,780,23.1,3.9,12131,464,3.8,15.2,87.1,22.5,19.4,76.6,86.9,6.8,55.1,45.64,Midwest,East North Central,Nonmetropolitan
+"Sacramento County, CA",California,06067,92175,43324,12,534200,1790,27.3,5,777141,33012,4.2,34.1,88.3,17,22.4,59,94,6,63,18.1,West,Pacific,Metropolitan
+"Clinch County, GA",Georgia,13065,49147,32259,25.7,94400,536,23.2,3.7,2466,90,3.6,23.4,86.2,29.3,19,70.8,80.6,12.5,66.5,47.7,South,South Atlantic,Nonmetropolitan
+"Ellsworth County, KS",Kansas,20053,65560,38244,13.1,114900,708,19.2,3.2,2798,86,3.1,22.7,94.2,25.8,18.2,80.2,88.1,7.3,53.75,29.75,Midwest,West North Central,Nonmetropolitan
+"Henrico County, VA",Virginia,51087,88783,51931,10.3,359200,1541,22.6,3.3,183108,6330,3.5,46.5,93.3,18.8,20.9,64.5,92.6,7.7,58.75,43.32,South,South Atlantic,Metropolitan
+"Tompkins County, NY",New York,36109,74024,41808,17,290900,1411,20.1,3.5,49099,1851,3.8,58.8,95.6,17.6,13.3,54.1,90.6,4.8,47,32,Northeast,Middle Atlantic,Metropolitan
+"Clay County, IN",Indiana,18021,80734,44673,10.6,332700,1413,26.4,3.4,12400,505,4.1,35.7,89.6,18.9,21.1,65.2,91,9.6,54.25,43.82,Midwest,East North Central,Metropolitan
+"Daviess County, KY",Kentucky,21059,68214,36554,14.2,199900,918,19.3,4.1,48658,2066,4.2,26.2,91.9,19.4,23.7,68.1,89.8,7.7,57,44,South,East South Central,Metropolitan
+"Yadkin County, NC",North Carolina,37197,62932,34605,14.5,181200,766,29.6,3.3,16884,538,3.2,17.5,86.6,22.4,20.7,76.9,87.9,11.7,57.93,45.98,South,South Atlantic,Metropolitan
+"Gentry County, MO",Missouri,29075,55848,28303,13.8,134000,636,22.4,3.6,2870,80,2.8,21.6,89.6,21.6,26.4,74.4,84.8,12.4,52.3,37,Midwest,West North Central,Nonmetropolitan
+"Clay County, MS",Mississippi,28025,43125,27385,20.6,129100,817,21.8,4.6,8486,383,4.5,17.3,82.8,19.8,22.5,66.5,84.8,12.8,62.7,52.16,South,East South Central,Micropolitan
+"Morgan County, AL",Alabama,01103,68845,35920,15.2,212000,864,24.9,2.3,62006,1758,2.8,23.3,85.9,19.6,22.5,72.7,86,10.8,59.85,55.37,South,East South Central,Metropolitan
+"Cass County, MO",Missouri,29037,87535,42789,7,292400,1205,28,3.6,60831,1834,3,29.6,94.2,19.8,22.4,75.6,92.5,8.2,56.7,39.06,Midwest,West North Central,Metropolitan
+"Allegany County, MD",Maryland,24001,59603,31210,16.6,154900,805,22.7,5.6,24477,1179,4.8,21.1,90.4,23.5,18.1,70.7,84.9,6.5,52.8,35.2,South,South Atlantic,Micropolitan
+"Lenawee County, MI",Michigan,26091,70518,35068,9.6,196800,987,27.6,5.2,46080,2298,5,22.7,91.4,22.9,19.9,79.6,89.5,6.1,49.2,34.34,Midwest,East North Central,Micropolitan
+"Pipestone County, MN",Minnesota,27117,69628,37956,10,140200,754,16.5,4.1,4557,150,3.3,21.8,92.1,23.1,25.8,80.8,87.9,7.1,43.8,27.6,Midwest,West North Central,Nonmetropolitan
+"Lyon County, NV",Nevada,32019,80812,38076,11.4,366100,1326,29.4,4.8,30318,1362,4.5,17,87.9,22.5,20.3,76.7,93.5,12,55,4.9,West,Mountain,Micropolitan
+"Van Buren County, MI",Michigan,26159,68114,35009,13.6,206500,870,24.5,5.6,34846,1758,5,23,89.6,22.5,22,80.6,89.4,8,48.6,41.14,Midwest,East North Central,Nonmetropolitan
+"Custer County, SD",South Dakota,46033,84112,52898,9.6,372100,1112,29.5,3.2,4600,87,1.9,31.6,94.7,36.6,15.7,85.6,87.8,9.9,44.9,20.66,Midwest,West North Central,Nonmetropolitan
+"Blaine County, ID",Idaho,16013,92566,57942,6.7,735300,1338,18.7,3.2,12964,427,3.3,48,91.5,26.1,17.5,73.5,95.8,14,40.5,17.96,West,Mountain,Micropolitan
+"Colfax County, NE",Nebraska,31037,82530,33388,8.4,144700,980,17.4,2.5,5250,140,2.7,14.8,79.4,15.8,29.3,76.3,89,15,50.1,30.67,Midwest,West North Central,Nonmetropolitan
+"Faulkner County, AR",Arkansas,05045,67289,34402,12.5,232700,1005,25.5,3.7,68793,2380,3.5,35,93.4,15.4,22.3,62.3,92.9,9.2,58.7,48.38,South,West South Central,Metropolitan
+"Morgan County, KY",Kentucky,21175,47913,25674,25.3,118200,663,27.3,6,4597,268,5.8,18.7,80.9,18.7,19,78.9,85.4,9.8,52.95,44.79,South,East South Central,Nonmetropolitan
+"Lumpkin County, GA",Georgia,13187,77448,35798,13,307900,1142,28.3,3.4,16910,499,3,31.6,89.7,20.6,16.7,76.3,91.7,15.6,62,49.21,South,South Atlantic,Metropolitan
+"Santa Rosa County, FL",Florida,12113,91922,42760,10.3,329800,1544,30.5,4.1,91673,4202,4.6,32,93.1,18.8,21.4,80.6,93.7,9.8,67.6,52.7,South,South Atlantic,Metropolitan
+"Prairie County, MT",Montana,30079,51250,35904,11.2,165700,627,17,1.9,637,10,1.6,26.9,96.5,38.8,20.1,83.9,78.2,17.8,45,13.4,West,Mountain,Nonmetropolitan
+"Calumet County, WI",Wisconsin,55015,88810,44798,5.8,274200,1073,21.8,2.5,29529,672,2.3,33,95.1,19.6,20.8,80.1,92.9,4.2,45.5,36.13,Midwest,East North Central,Metropolitan
+"Foard County, TX",Texas,48155,61563,34100,16.2,70700,572,17.8,3.1,517,18,3.5,20.6,82.3,29.4,18.5,76,65.7,19.3,62.8,27.19,South,West South Central,Nonmetropolitan
+"Toombs County, GA",Georgia,13279,52621,26501,22.8,137000,768,21.2,4.5,11248,443,3.9,18.4,84.5,18.8,25.2,60.5,83.2,16.3,66.27,47.01,South,South Atlantic,Micropolitan
+"Lynn County, TX",Texas,48305,73679,37797,13.9,147300,927,22.2,3.4,2767,91,3.3,26.8,85.3,16.3,29.1,77,89,19,62,19.26,South,West South Central,Metropolitan
+"Coles County, IL",Illinois,17029,56478,33885,14.5,127400,780,18.2,4.2,23278,865,3.7,26.9,91.1,21,19.2,60.4,85.8,7.4,54.1,41.5,Midwest,East North Central,Micropolitan
+"Charles Mix County, SD",South Dakota,46023,64038,30672,20.3,170600,704,14.1,2.1,4074,76,1.9,25.7,91,19.4,28.2,72.3,82.7,14.8,49.35,25.69,Midwest,West North Central,Nonmetropolitan
+"Kay County, OK",Oklahoma,40071,58423,31071,16.8,124700,842,18.9,3.5,19761,885,4.5,19.2,90.5,20.7,23.7,69.2,84.4,13.1,59.4,33.57,South,West South Central,Micropolitan
+"Cook County, GA",Georgia,13075,53651,27361,16.6,157500,956,25.6,3.4,7906,256,3.2,17.9,83.6,18.4,24.7,66,79.2,16.7,66.3,50,South,South Atlantic,Nonmetropolitan
+"Scott County, VA",Virginia,51169,46349,28852,20.1,143000,699,29,3.9,8203,344,4.2,15.6,84.8,25.6,18.1,77,77.7,9.1,57,43.05,South,South Atlantic,Metropolitan
+"Benton County, IN",Indiana,18007,65875,33278,9.8,151000,774,25.4,3.2,4570,119,2.6,19.8,88.9,19.6,23.6,79.8,88.5,11,49.8,40.2,Midwest,East North Central,Metropolitan
+"Door County, WI",Wisconsin,55029,74796,51577,7.9,342600,1086,16.9,3.4,16112,441,2.7,37.4,96.4,36.1,14.6,78.2,89.3,7,44,32.86,Midwest,East North Central,Nonmetropolitan
+"Kingfisher County, OK",Oklahoma,40073,71975,36328,10.9,215800,891,21.8,2.5,8337,283,3.4,24.3,89.2,18.9,25.9,74.5,91.3,17,61.6,34.84,South,West South Central,Nonmetropolitan
+"Pottawatomie County, OK",Oklahoma,40125,61398,29238,15.9,165400,894,24.2,3.8,33307,1656,5,20.4,88.7,16.7,23.1,70.4,87.4,14.3,61.1,39.6,South,West South Central,Nonmetropolitan
+"Dade County, GA",Georgia,13083,64568,34347,11.6,198500,829,27.2,3.4,7476,214,2.9,18.4,88.6,22.5,19.5,80,87.4,13.4,60.3,56,South,South Atlantic,Metropolitan
+"Athens County, OH",Ohio,39009,53837,77403,7.7,185000,903,24.1,5.6,27180,909,3.3,35.4,91.8,14.7,14.9,61.9,85.1,9.3,52.2,41.6,Midwest,East North Central,Micropolitan
+"Benton County, MO",Missouri,29015,52567,32477,18.8,177900,773,31.5,5.4,7628,341,4.5,88.9,15,31.9,17.5,83.8,83.3,13.4,55.4,43.07,Midwest,West North Central,Nonmetropolitan
+"Henry County, OH",Ohio,39069,80099,41771,7.9,168600,849,23.1,5.5,13498,365,2.7,19.5,93.1,22,22.5,82.5,87.7,7.2,50.5,36.5,Midwest,East North Central,Nonmetropolitan
+"Wilson County, NC",North Carolina,37195,56423,31996,17.6,186000,953,22.5,5.1,34077,1608,4.7,21.7,85.3,21.1,21.8,60,85.7,12.3,61.05,47.08,South,South Atlantic,Micropolitan
+"Muskogee County, OK",Oklahoma,40101,53619,26897,19.6,153200,849,22.1,4.7,25154,1435,5.7,18.8,87.7,19.7,23.2,66.5,79.4,14.5,61.12,45.91,South,West South Central,Micropolitan
+"Madison County, MO",Missouri,29123,54434,31291,15.1,159000,808,23.9,4.8,5382,210,3.9,16.3,87.9,21.6,21.9,73.7,84,11.1,54.8,45.78,Midwest,West North Central,Nonmetropolitan
+"Penobscot County, ME",Maine,23019,66356,37915,14.2,214100,1041,22.7,3.7,75161,2449,3.3,30.1,94.8,22,17,70.5,88.8,7.1,41.2,39.03,Northeast,New England,Metropolitan
+"Emanuel County, GA",Georgia,13107,52772,24843,22.1,94700,783,28.5,4.1,9929,337,3.4,13.5,79.7,19.4,23.2,60.8,85.5,17.1,65.4,46.52,South,South Atlantic,Nonmetropolitan
+"Tillman County, OK",Oklahoma,40141,48393,27475,22.2,79800,733,23.7,3.9,2655,131,4.9,16.8,82.2,22.2,21.4,72.8,74.9,16.7,61.65,31.04,South,West South Central,Nonmetropolitan
+"Surry County, VA",Virginia,51181,78041,41994,11.7,238800,983,41.8,3.5,3312,116,3.5,27.1,91.4,28.9,16.9,79.5,80,7,60,44.9,South,South Atlantic,Metropolitan
+"Alexander County, NC",North Carolina,37003,65354,33425,12.2,211800,764,25.6,3.7,15533,522,3.4,16.7,85.8,21.9,19.1,80.7,85.1,10.2,59.15,49.81,South,South Atlantic,Metropolitan
+"Cullman County, AL",Alabama,01043,62656,33019,14.1,199100,908,27,2.9,40484,1249,3.1,19.7,86.3,20,21.9,76.6,87.3,11.9,60,57.5,South,East South Central,Micropolitan
+"Catoosa County, GA",Georgia,13047,74639,36562,10.4,240900,993,24.5,3.1,34695,983,2.8,24.2,89.7,20.8,20.3,74.2,88.7,13,63.4,46.93,South,South Atlantic,Metropolitan
+"Nobles County, MN",Minnesota,27105,66101,31342,13.3,197200,896,19.6,5,10798,366,3.4,17.9,79.5,17.5,28.6,74.2,88,11.9,44.4,30.5,Midwest,West North Central,Micropolitan
+"Rutherford County, TN",Tennessee,47149,85470,39158,10,382600,1502,28.1,2.9,214859,5526,2.6,35.8,92.4,11.8,24.3,64.8,93.8,10.2,59.14,54.96,South,East South Central,Metropolitan
+"Botetourt County, VA",Virginia,51023,81213,41217,5.2,289200,1035,24.3,2.9,17193,545,3.2,28.5,94.3,26.3,18.1,85.5,88.1,6,54.8,40.52,South,South Atlantic,Metropolitan
+"Sioux County, NE",Nebraska,31165,53929,31599,14.9,99300,745,19.7,3,522,14,2.7,22.4,94.4,29.6,22.3,59.6,77.1,11.2,44.7,17.1,Midwest,West North Central,Micropolitan
+"Rosebud County, MT",Montana,30087,49914,29231,16.3,182400,672,15.5,3.4,3736,151,4,20.9,90.7,19.1,27.5,63.6,77.4,12.3,49.3,14.33,West,Mountain,Nonmetropolitan
+"Miami County, KS",Kansas,20121,89000,42073,7.2,287700,1107,30,3.7,18831,663,3.5,31,94.2,20.4,23,78.2,87.4,8.2,55,41.4,Midwest,West North Central,Metropolitan
+"Murray County, MN",Minnesota,27101,74033,40935,10.2,185400,810,21,5,4296,160,3.7,23.5,91.9,30.3,20.8,82.2,85.1,7.6,44.5,28.8,Midwest,West North Central,Nonmetropolitan
+"Lamar County, TX",Texas,48277,61880,33256,17.2,200700,949,19.4,4.1,23435,1081,4.6,21.6,88.6,19.4,24.2,66.1,83.5,18.2,64.6,47.1,South,West South Central,Micropolitan
+"Union County, KY",Kentucky,21225,60327,30559,18.2,104500,790,22.1,4.2,6119,274,4.5,13.1,91.3,21.9,21.5,70.2,89.4,8.4,57.25,47.56,South,East South Central,Nonmetropolitan
+"Meagher County, MT",Montana,30059,71932,37958,15.2,259800,1263,25.4,2.8,964,25,2.6,30,91.8,32.7,16.8,75.4,84,13.3,42.1,13.04,West,Mountain,Nonmetropolitan
+"Starke County, IN",Indiana,18149,63960,29104,11.2,157700,712,29.8,4.8,9602,368,3.8,12.5,87,22.7,21.7,83,84.5,9.9,50.7,41.57,Midwest,East North Central,Nonmetropolitan
+"Knox County, IL",Illinois,17095,57030,31878,15.7,111900,788,20.4,4.3,20210,1002,5,21,89.9,23.9,19.6,70.8,84,6.4,49.85,38.03,Midwest,East North Central,Micropolitan
+"Mahaska County, IA",Iowa,19123,70940,36118,11.6,157800,793,18,2.1,12698,287,2.3,24.1,93.5,21.4,23,68,89.7,5.7,53.64,43.2,Midwest,West North Central,Micropolitan
+"Madison County, OH",Ohio,39097,87045,38124,8.8,250100,943,24.9,4.1,21140,516,2.4,24.2,89.6,18.5,19.9,77.5,90.7,8,50.65,39.26,Midwest,East North Central,Metropolitan
+"Lander County, NV",Nevada,32015,89014,38167,10.9,213800,902,24.2,4.8,2466,108,4.4,19.3,88.1,18.7,24.3,77.4,95.2,11,54.3,9.19,West,Mountain,Nonmetropolitan
+"Webb County, TX",Texas,48479,63058,24920,20.6,189900,1027,22.1,4.3,121725,5475,4.5,21.4,70.9,11.3,28.9,64.7,86.8,26.2,73.4,20.3,South,West South Central,Metropolitan
+"Belknap County, NH",New Hampshire,33001,92783,49037,8.5,374900,1167,25,3,33432,788,2.4,33.6,93.8,28.2,15.8,80.1,91.9,10.2,45.5,39.13,Northeast,New England,Micropolitan
+"Wicomico County, MD",Maryland,24045,76210,37997,16,254700,1327,23,4.3,54191,2186,4,29.5,90.8,19.1,21.6,62.3,89.7,8,55.9,45.67,South,South Atlantic,Metropolitan
+"Lincoln County, TN",Tennessee,47103,64667,35371,12.1,229700,857,30.8,3.7,16302,596,3.7,20.6,87.7,22.1,21.7,75.8,80.7,11.3,58.9,54.45,South,East South Central,Nonmetropolitan
+"Choctaw County, OK",Oklahoma,40023,100574,41891,6.3,242100,1208,26,3.5,7220,296,4.1,28.6,92.1,17,28.4,87.5,94.4,7.6,62.2,45.27,South,West South Central,Nonmetropolitan
+"Keith County, NE",Nebraska,31101,60645,36684,10.6,168000,771,14.9,2.5,4304,102,2.4,22.7,90.1,28.7,20,71.1,89.1,9,50.6,19.54,Midwest,West North Central,Nonmetropolitan
+"Madison County, GA",Georgia,13195,61963,29716,11.8,219700,972,29.5,3.1,14822,430,2.9,21.1,83.4,19,23.1,76.9,87.4,18.6,60.7,51.2,South,South Atlantic,Metropolitan
+"Wood County, TX",Texas,48499,60300,35775,13.7,216500,862,29.7,5,18300,885,4.8,21.5,87.8,29.4,17.4,80.1,88.3,24,63.75,43.79,South,West South Central,Nonmetropolitan
+"Meigs County, TN",Tennessee,47121,61375,31614,14.5,180000,875,34.4,5.1,4681,202,4.3,13.5,85.3,22.4,20.1,81,81.9,11.5,57,41.8,South,East South Central,Micropolitan
+"Las Animas County, CO",Colorado,08071,52074,30125,19.8,237600,891,19.5,6.2,5275,290,5.5,19.3,90.2,29,16.5,68.6,87.3,12.8,54.3,13.73,West,Mountain,Nonmetropolitan
+"Lake County, MI",Michigan,26085,50805,28058,24.2,133900,875,34,7.6,4399,296,6.7,12.7,85.7,28.6,14.8,82,81.2,9,45.5,34.56,Midwest,East North Central,Nonmetropolitan
+"Allegheny County, PA",Pennsylvania,42003,78548,49588,11.7,227600,1153,25.2,4,656354,24537,3.7,45.8,95.7,21.9,17.8,65.2,90.8,5.1,51.8,39.61,Northeast,Middle Atlantic,Metropolitan
+"Rio Blanco County, CO",Colorado,08103,65473,34099,10.9,274400,919,17.4,3.8,2863,97,3.4,24.7,95.8,22.1,21.4,74.3,92.9,9.2,43.55,16.07,West,Mountain,Nonmetropolitan
+"Lucas County, IA",Iowa,19117,61793,32274,14.3,120200,709,22.8,3.8,3808,131,3.4,15.8,91.8,23.5,24.2,78.8,80.4,6.8,50.29,37.24,Midwest,West North Central,Nonmetropolitan
+"Freeborn County, MN",Minnesota,27047,71023,39886,11.3,171100,849,19.7,3.9,15578,600,3.9,18.2,91.4,25.4,21.2,83.1,86.3,7.7,45.2,35.8,Midwest,West North Central,Micropolitan
+"Benton County, TN",Tennessee,47005,51746,30044,17,153600,768,26.5,4.6,6092,251,4.1,12.8,88.5,25.5,19.4,75.1,79.5,12.5,58.95,53.51,South,East South Central,Nonmetropolitan
+"Daniels County, MT",Montana,30019,55625,36513,11.4,184800,581,13.8,2.6,705,13,1.8,24.2,94.7,29.3,20.7,83.1,85.1,10.4,43.2,11.35,West,Mountain,Nonmetropolitan
+"Rockingham County, NC",North Carolina,37157,57053,32991,17.2,168600,810,27,4.2,39907,1522,3.8,17,85.5,23.5,19.8,72.1,85,10.9,59,40.47,South,South Atlantic,Metropolitan
+"Orange County, CA",California,06059,116289,54557,9.7,962600,2434,26.7,4.1499999999999995,1598456,55294,3.5,44.1,87.1,18.5,19.5,56.9,95,6.6,63.5,14.42,West,Pacific,Metropolitan
+"Delaware County, OH",Ohio,39041,133540,61395,4.3,445500,1492,25.4,3.8,128005,3116,2.4,59.4,97.1,16,23.9,78.5,96,4.1,53.3,40.15,Midwest,East North Central,Metropolitan
+"Raleigh County, WV",West Virginia,54081,52150,28797,18.7,150900,1209,23.6,4.3,29220,1088,3.7,17.5,89.8,20.5,19.6,76.5,82.6,9,52.9,43.5,South,South Atlantic,Metropolitan
+"Page County, VA",Virginia,51139,57037,32435,12.2,233200,879,34.7,4.119999999999999,11810,426,3.6,15.2,83.1,24.6,18.9,71.8,80.5,10.2,54.75,60.26,South,South Atlantic,Nonmetropolitan
+"Garvin County, OK",Oklahoma,40049,58556,30455,19.4,147800,825,24.3,3.8,11145,532,4.8,18.3,87,20.1,24.4,67.7,86.9,17.4,61.8,38.14,South,West South Central,Nonmetropolitan
+"Clackamas County, OR",Oregon,41005,103517,53728,8.1,611000,1758,26.5,4.9,223537,10164,4.5,40.5,94.7,21.9,20.1,70.7,94,5.1,55.15,44.2,West,Pacific,Metropolitan
+"Wayne County, IL",Illinois,17191,55521,31813,14.3,110700,657,24.2,4.2,7478,368,4.9,16.3,89.6,23.1,22.6,78.4,83,9.1,57.1,46,Midwest,East North Central,Nonmetropolitan
+"Will County, IL",Illinois,17197,109984,47516,7.7,319600,1462,31.4,4.6,384206,18492,4.8,37.5,91.8,16.7,22.3,82.8,94.1,6.4,50.6,40.9,Midwest,East North Central,Metropolitan
+"Ramsey County, MN",Minnesota,27123,81568,46355,13.3,326600,1329,21.4,3.8,289255,12109,4.2,45.6,91.7,17.5,21.8,66.1,92.4,7.2,43.8,29.11,Midwest,West North Central,Metropolitan
+"Champaign County, IL",Illinois,17073,63683,38439,18.8,211500,1051,16.9,4.1,107336,42845,4,46.2,95.1,15.1,18.5,54,90.5,6.4,50.9,39.68,Midwest,East North Central,Metropolitan

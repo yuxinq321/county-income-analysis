@@ -1,0 +1,608 @@
+---
+title: "STAT 425 Final Project"
+author: "Yuxin Qiu/Yizhen Su/Qingyu Liang"
+date: "2026-12-11"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+	echo = TRUE,
+	message = FALSE,
+	warning = FALSE
+)
+```
+
+## Exploratory Data Analysis: Import Data
+```{r}
+dataset <- read.csv(
+  "County_Data.csv")
+county_analysis <- dataset[, c(
+  "MedianIncome", "MedianRent", "MedianHomeValue",
+  "CommuteTime", "UnempRate2025", "BachelorRate",
+  "HighSchoolRate", "Age65Plus", "Under18", "HomeownershipRate",
+  "BroadbandRate", "UninsuredRate"
+)]
+```
+
+# Inspect Data
+```{r}
+dim(county_analysis)
+names(county_analysis)
+str(county_analysis)
+head(county_analysis)
+colSums(is.na(county_analysis))
+sum(duplicated(dataset$FIPS))
+head(dataset[order(dataset$CommuteTime, decreasing = TRUE),
+             c("County", "FIPS", "CommuteTime")], 5)
+head(dataset[order(dataset$MedianHomeValue, decreasing = TRUE),
+             c("County", "FIPS", "MedianHomeValue")], 5)
+subset(dataset, BachelorRate > HighSchoolRate,
+       select = c(County, FIPS, BachelorRate, HighSchoolRate))
+```
+### Data Cleaning
+```{r}
+dataset_clean <- dataset
+richmond <- dataset_clean$FIPS == "36085"
+benton   <- dataset_clean$FIPS == "29015"
+cass     <- dataset_clean$FIPS == "18017"
+neosho   <- dataset_clean$FIPS == "20133"
+stopifnot(sum(richmond) == 1, sum(benton) == 1,
+          sum(cass) == 1, sum(neosho) == 1)
+dataset_clean$MedianHomeValue[richmond] <- 675500
+dataset_clean$BachelorRate[benton] <- 15.0
+dataset_clean$HighSchoolRate[benton] <- 88.9
+dataset_clean$MedianIncome[cass] <- 56403
+dataset_clean$MedianHomeValue[cass] <- 133800
+dataset_clean$MedianRent[cass] <- 783
+dataset_clean$CommuteTime[cass] <- 22.3
+dataset_clean$BachelorRate[cass] <- 16.5
+dataset_clean$HighSchoolRate[cass] <- 85.6
+dataset_clean$HomeownershipRate[cass] <- 74.3
+dataset_clean$BroadbandRate[cass] <- 83.5
+dataset_clean$MedianHomeValue[neosho] <- 111300
+county_analysis <- dataset_clean[, names(county_analysis)]
+```
+
+We corrected 12 values in the variables used for analysis after consulting the course FAQ and Census QuickFacts.
+
+For Richmond County, NY, corrected median home value from USD 6,755,500 to USD 675,500.
+For Benton County, MO, corrected the swapped education rates. The bachelor’s degree or higher rate changed from 88.9% to 15.0%, and the high school or equivalent or higher rate changed from 15.0% to 88.9%.
+For Cass County, IN, corrected average commute time from 1,535 to 22.3 minutes, median household income from USD 88,946 to USD 56,403, median home value from USD 118,700 to USD 133,800, and median gross rent from USD 1,535 to USD 783. The bachelor’s degree rate changed from 39.9% to 16.5%, the high school rate from 93.5% to 85.6%, the homeownership rate from 67.4% to 74.3%, and the broadband subscription rate from 88.0% to 83.5%.
+For Neosho County, KS, corrected median home value from USD 1,113,000 to USD 111,300.
+
+
+### Numerical Summary
+```{r}
+summary(county_analysis)
+```
+# Descriptive statistics table
+```{r}
+summary_table <- data.frame(
+  Mean = apply(county_analysis, 2, mean),
+  SD = apply(county_analysis, 2, sd),
+  Median = apply(county_analysis, 2, median),
+  Min = apply(county_analysis, 2, min),
+  Max = apply(county_analysis, 2, max)
+)
+
+round(summary_table, 2)
+```
+
+Median household income varied substantially across the 704 counties, ranging from \$22,188 to \$181,765. The mean of the county median household incomes (\$68,360.39) was slightly higher than the median across counties (\$65,805.50), suggesting a right-skewed distribution.
+
+Several predictors also exhibit considerable variation across counties. The bachelor’s degree rate ranges from 6.1% to 64.7%, while median gross rent ranges from $264 to $2,922 per month. Notably, the maximum median home value ($1,559,600) is substantially higher than the median across counties ($185,550).
+
+
+## Graphical Summary
+We examined a histogram of median household income and used histograms and boxplots to assess the distributions of all 11 selected predictors.
+```{r}
+hist(county_analysis$MedianIncome,
+     main = "Figure 1:Distribution of Median Household Income",
+     xlab = "Median Household Income ($)",
+     ylab = "Frequency",
+     breaks = 30,
+     col = "#13294B",
+     border = "white")
+```
+Figure 1 confirms the right-skewed distribution of median household income, with most counties concentrated between approximately $45,000 and $85,000. A small number of high-income counties create a long right tail.
+
+### Histograms of All Predictors
+```{r}
+predictors <- county_analysis[, -1]
+par(mfrow = c(4, 3),mar = c(3, 3, 3, 1))
+for (var in names(predictors)) {
+  hist(predictors[[var]],
+       main = var,
+       xlab = "",
+       ylab = "Frequency",
+       col = "#13294B",
+       border = "white",
+       breaks = 25)
+}
+par(mfrow = c(1, 1))
+```
+
+
+### Boxplots of All Predictors
+```{r}
+par(mfrow = c(4, 3),mar = c(3, 3, 3, 1))
+for (var in names(predictors)) {
+  boxplot(predictors[[var]],
+          main = var,
+          col = "lightblue",
+          border = "#13294B",
+          outcol = "#E84A27",
+          outpch = 19)
+}
+par(mfrow = c(1, 1))
+```
+
+### Histogram and Boxplot for Median Home value
+```{r}
+par(mfrow = c(1, 2))
+hist(county_analysis$MedianHomeValue,
+     main = "Histogram",
+     xlab = "Median Home Value ($)",
+     ylab = "Frequency",
+     col = "#13294B",
+     border = "white",
+     breaks = 25)
+
+boxplot(county_analysis$MedianHomeValue,
+        main = "Boxplot",
+        ylab = "Median Home Value ($)",
+        col = "lightblue",
+        border = "#13294B",
+        outcol = "#E84A27",
+        outpch = 19)
+par(mfrow = c(1, 1))
+```
+Median rent, median home value, the unemployment rate, the bachelor’s degree rate, and the uninsured rate are right-skewed, while the high school graduation rate, the homeownership rate, and the broadband access rate are left-skewed. Commute time and the proportion of residents under age 18 appear relatively symmetric.
+
+Median home value has a pronounced right tail, and its boxplot flags several counties with unusually high values. We retained these observations and will assess their influence on the regression model during model diagnostics.
+
+
+### Scatterplots
+```{r}
+predictors <- county_analysis[, -1]
+par(mfrow = c(4, 3), mar = c(3, 3, 2, 1))
+for (var in names(predictors)) {
+  plot(predictors[[var]],
+       county_analysis$MedianIncome,
+       main = paste("Median Income vs.", var),
+       xlab = var,
+       ylab = "Median Income",
+       pch = 19,
+       cex = 0.5,
+       col = "#13294B")
+}
+par(mfrow = c(1, 1))
+```
+Correlation
+```{r}
+round(cor(predictors, county_analysis$MedianIncome), 2)
+```
+We also examined scatterplots and calculated Pearson correlation coefficients to explore the relationships between median household income and the predictors. Median rent (r = 0.77) and median home value (r = 0.73) had the strongest positive correlations with income, followed by the bachelor’s degree rate (r = 0.70) and the broadband access rate (r = 0.65). The uninsured rate had the strongest negative correlation (r = -0.35), followed by the unemployment rate (r = -0.28) and the percentage of residents aged 65 and older (r = -0.22).
+
+The scatterplots helped us assess the form of each relationship. We will use model diagnostics to assess whether nonlinear terms may improve the regression model.
+
+## Model fitting
+Multiple Linear Regression
+```{r}
+full_model <- lm(
+  MedianIncome ~ MedianRent +
+    MedianHomeValue +
+    CommuteTime +
+    UnempRate2025 +
+    BachelorRate +
+    HighSchoolRate +
+    Age65Plus +
+    Under18 +
+    HomeownershipRate +
+    BroadbandRate +
+    UninsuredRate,
+  data = county_analysis
+)
+
+summary(full_model)
+```
+
+$$
+\begin{aligned}
+\text{MedianIncome}_i
+&= \beta_0 + \beta_1\text{MedianRent}_i
+   + \beta_2\text{MedianHomeValue}_i \\
+&\quad + \beta_3\text{CommuteTime}_i
+   + \beta_4\text{UnempRate2025}_i \\
+&\quad + \beta_5\text{BachelorRate}_i
+   + \beta_6\text{HighSchoolRate}_i \\
+&\quad + \beta_7\text{Age65Plus}_i
+   + \beta_8\text{Under18}_i \\
+&\quad + \beta_9\text{HomeownershipRate}_i
+   + \beta_{10}\text{BroadbandRate}_i \\
+&\quad + \beta_{11}\text{UninsuredRate}_i + \epsilon_i
+\end{aligned}
+$$
+Individual t-tests and the overall F-test were used to assess the significance of the predictors and the overall model, respectively.
+
+The initial multiple linear regression model explains approximately 85.94% of the variation in median household income across the 704 counties, with an adjusted $R^2$ of 0.8571. The overall F-test was statistically significant ($F(11, 692) = 384.45$, $p < 0.001$). In the individual t-tests, nine of the 11 predictors were statistically significant at the 5% level after controlling for the other predictors. Commute time ($p = 0.351$) and the high school attainment rate ($p = 0.800$) had p-values above 0.05. These results are preliminary pending the assessment of the regression assumptions.
+
+## Multicollinearity check
+```{r}
+library(car)
+vif(full_model)
+```
+For the initial linear model, VIF values ranged from 1.30 to 5.33. Median rent had the highest VIF and was the only predictor with a VIF above 5. Although some multicollinearity was present, all VIF values were below the commonly used threshold of 10.
+
+## Model diagnostics
+```{r}
+par(mfrow = c(2, 2))
+plot(full_model)
+par(mfrow = c(1, 1))
+library(lmtest)
+bptest(full_model)
+shapiro.test(residuals(full_model))
+```
+**ANSWER**:The residuals-versus-fitted plot shows some curvature, particularly at the low and high ends of the fitted values, suggesting that the linear model may miss some structure. The scale-location plot shows that residual spread varies across fitted values. The Breusch–Pagan test supports this finding ($BP = 73.89$, $p = 2.21 \times 10^{-11}$).
+
+The normal Q–Q plot departs from the reference line in the tails, especially in the upper tail. The Shapiro–Wilk test also provides evidence against normality ($W = 0.98388$, $p = 5.31 \times 10^{-7}$).
+
+### Independence:
+Nearby counties may share labor markets and economic conditions, so their regression errors may be spatially correlated. We did not formally test for spatial dependence, so independence remains an assumption and a limitation of the analysis.
+
+# Identify unusual or influential observations
+The residuals-versus-leverage plot highlights observations 60, 243, and 531 for further review.
+
+
+## Unusual observations
+Studentized residuals
+```{r}
+n <- nobs(full_model)
+p <- length(coef(full_model))
+alpha <- 0.05
+stud_res <- rstudent(full_model)
+critical_value <- qt(
+  1 - alpha / (2 * n),
+  df = n - p - 1)
+outlier_index <- which(abs(stud_res) > critical_value)
+critical_value
+outlier_index
+data.frame(
+  County = dataset$County[outlier_index],
+  StudentizedResidual = stud_res[outlier_index])
+```
+Using externally studentized residuals with a Bonferroni correction at the 5% significance level, we flagged two potential response outliers. Schleicher County, TX (observation 243), had a studentized residual of 4.923, and Loudoun County, VA (observation 531), had a studentized residual of 4.746. Both exceeded the critical value of 3.997, and both counties had higher observed median household incomes than the model predicted.
+
+Leverage
+```{r}
+lev <- influence(full_model)$hat
+lev_cutoff <- 2 * p / n
+high_lev_index <- which(lev > lev_cutoff)
+lev_cutoff
+length(high_lev_index)
+head(sort(lev, decreasing = TRUE), 10)
+```
+Using a leverage cutoff of 0.0341, we identified 66 high-leverage observations. Observation 164 had the highest leverage at 0.2069, indicating that its combination of predictor values was unusual relative to the other counties.
+
+Cook's distance
+```{r}
+cook <- cooks.distance(full_model)
+influential_index <- which(cook >= 1)
+data.frame(
+  County = dataset$County[influential_index],
+  CooksDistance = cook[influential_index])
+```
+No observation exceeded the Cook’s distance threshold of 1.
+
+## Visualizing unusual observations
+```{r}
+par(mfrow = c(1, 3))
+
+plot(stud_res, type = "h",
+     main = "Studentized Residuals",
+     ylab = "Studentized residual",
+     xlab = "Observation")
+abline(h = c(-critical_value, critical_value),
+       col = "red", lty = 2)
+
+plot(lev, type = "h",
+     main = "Leverage",
+     ylab = "Leverage",
+     xlab = "Observation")
+abline(h = lev_cutoff, col = "red", lty = 2)
+
+plot(cook, type = "h",
+     main = "Cook's Distance",
+     ylab = "Cook's distance",
+     xlab = "Observation")
+abline(h = 1, col = "red", lty = 2)
+
+par(mfrow = c(1, 1))
+
+```
+**ANSWER**: Although several observations were flagged as potential outliers or high-leverage points, none had a Cook’s distance greater than or equal to 1 in the initial model. High leverage or a large residual alone does not justify removing an observation. Therefore, we retained all 704 counties for subsequent analysis.
+
+
+# Remedial Measures
+### Nonlinearity
+
+```{r, fig.width=9, fig.height=9}
+par(mfrow = c(4, 3), mar = c(3, 3, 2, 1))
+
+termplot(
+  full_model,
+  partial.resid = TRUE,
+  smooth = panel.smooth
+)
+
+par(mfrow = c(1, 1))
+```
+$$
+H_0 \colon \beta_{\text{UnempRate2025}^2} = 0
+\qquad
+H_a \colon \beta_{\text{UnempRate2025}^2} \ne 0
+$$
+```{r}
+model_quad_unemp <- lm(
+  MedianIncome ~ . + I(UnempRate2025^2),
+  data = county_analysis
+)
+anova(full_model, model_quad_unemp)
+par(mfrow = c(1, 2))
+plot(full_model, which = 1, sub.caption = "Full model")
+plot(model_quad_unemp, which = 1, sub.caption = "With unemployment squared")
+par(mfrow = c(1, 1))
+```
+The partial residual plot suggested curvature for the 2025 unemployment rate, so we added a quadratic term while retaining the linear term. The partial F-test favored the quadratic model ($F(1,691)=16.859$, $p=4.508 \times 10^{-5}$). The residuals-versus-fitted plot still showed curvature. Because the initial model showed nonconstant error variance, we treated the F-test result as preliminary and retained the quadratic model for further evaluation.
+
+```{r}
+par(mfrow = c(2, 2))
+plot(model_quad_unemp)
+par(mfrow = c(1, 1))
+
+bptest(model_quad_unemp)
+shapiro.test(residuals(model_quad_unemp))
+```
+After adding the quadratic unemployment term, the Breusch–Pagan test still indicated nonconstant error variance ($BP = 75.469$, $p = 2.996 \times 10^{-11}$). The Shapiro–Wilk test still indicated departures from normality ($W = 0.98228$, $p = 1.595 \times 10^{-7}$), consistent with the departures seen in the upper tail of the Q–Q plot.
+
+### Box-Cox and Square Root Transformation
+```{r}
+library(MASS)
+
+bc <- boxcox(model_quad_unemp, plotit = TRUE)
+bc$x[which.max(bc$y)]
+model_sqrt_income <- lm(
+  sqrt(MedianIncome) ~ . + I(UnempRate2025^2),
+  data = county_analysis
+)
+par(mfrow = c(2, 2))
+plot(model_sqrt_income)
+par(mfrow = c(1, 1))
+bptest(model_sqrt_income)
+shapiro.test(residuals(model_sqrt_income))
+```
+
+The Box–Cox profile peaked at approximately $\lambda = 0.586$, and its 95% profile likelihood interval included $\lambda = 0.5$. We therefore tried a square root transformation of median household income. However, the Breusch–Pagan and Shapiro–Wilk tests still indicated nonconstant error variance and departures from normality.
+
+### Log Transformation of the Response Variable
+
+```{r}
+model_log_income <- update(
+  model_quad_unemp, log(MedianIncome) ~ .
+)
+summary(model_log_income)
+par(mfrow = c(2, 2))
+plot(model_log_income)
+par(mfrow = c(1, 1))
+bptest(model_log_income)
+shapiro.test(residuals(model_log_income))
+```
+We also considered a log transformation of median household income. Although the residuals-versus-fitted plot showed less curvature, the Breusch–Pagan test still indicated nonconstant error variance ($BP = 96.235$, $p = 3.032 \times 10^{-15}$). The Shapiro–Wilk test indicated departures from normality ($W = 0.96145$, $p = 1.205 \times 10^{-12}$), with pronounced deviations in both tails of the Q–Q plot.
+
+Neither transformation adequately resolved the diagnostic concerns. We therefore retained median household income on its original scale for subsequent model comparisons and ease of interpretation.
+
+To determine whether a simpler linear model could achieve comparable predictive performance, we applied backward, forward, and bidirectional stepwise selection based on AIC to the original 11 predictors. The quadratic model was retained separately for comparison.
+
+### AIC-Based Variable Selection
+
+```{r}
+model_null <- update(full_model, . ~ 1)
+aic_scope <- list(lower = ~ 1, upper = formula(full_model))
+model_backward <- step(
+  full_model, scope = aic_scope, direction = "backward", trace = 0
+)
+model_forward <- step(
+  model_null, scope = aic_scope, direction = "forward", trace = 0
+)
+model_stepwise <- step(
+  model_null, scope = aic_scope, direction = "both", trace = 0
+)
+formula(model_backward)
+formula(model_forward)
+formula(model_stepwise)
+AIC(full_model, model_backward,
+    model_forward, model_stepwise)
+summary(full_model)$adj.r.squared
+summary(model_backward)$adj.r.squared
+summary(model_forward)$adj.r.squared
+summary(model_stepwise)$adj.r.squared
+```
+Backward, forward, and bidirectional stepwise AIC selection all selected the same nine predictors, excluding commute time and the high school attainment rate. The reduced model had a lower AIC than the full model (14,437.65 versus 14,440.55), while adjusted $R^2$ was similar (0.8573 versus 0.8571).
+
+### Alternative Model Selection Criteria
+```{r}
+library(leaps)
+subset_search <- regsubsets(
+  MedianIncome ~ .,
+  data = county_analysis,
+  nvmax = 11
+)
+rs <- summary(subset_search)
+rs$which[which.min(rs$bic), ]
+rs$which[which.max(rs$adjr2), ]
+rs$which[which.min(rs$cp), ]
+```
+Among subsets of the original 11 linear predictors, BIC and Mallows’ $C_p$ selected the same nine predictors as the three AIC-based selection procedures. Adjusted $R^2$ selected a slightly larger model that additionally included commute time. These results suggest that a simpler linear model could provide comparable explanatory performance. However, none of these subset selection procedures considered the quadratic unemployment term.
+
+
+### Reduced Quadratic Model
+
+```{r}
+model_reduced_quad <- update(
+  model_backward,
+  . ~ . + I(UnempRate2025^2)
+)
+
+AIC(full_model, model_backward,
+    model_quad_unemp, model_reduced_quad)
+```
+We added a quadratic unemployment term to the nine-predictor model selected by backward AIC. The reduced quadratic model achieved the lowest AIC (14,423.84), followed closely by the full quadratic model (14,425.58). Both quadratic models had lower AIC values than the corresponding linear models.
+
+### 10-Fold Cross-Validation
+To further evaluate predictive performance, we compared four candidate models using 10-fold cross-validation. These included the full linear model, the backward AIC model, the full quadratic model, and the reduced quadratic model. The same folds were used for all four approaches, and backward selection was repeated within each training set to avoid using information from the test data during variable selection.
+
+```{r}
+set.seed(425)
+k <- 10
+n_counties <- nrow(county_analysis)
+fold_id <- sample(rep(1:k, length.out = n_counties))
+pred_full <- rep(NA, n_counties)
+pred_backward <- rep(NA, n_counties)
+pred_quad <- rep(NA, n_counties)
+pred_reduced_quad <- rep(NA, n_counties)
+for (fold in 1:k) {
+  test_rows <- fold_id == fold
+  train_data <- county_analysis[!test_rows, ]
+  test_data <- county_analysis[test_rows, ]
+
+  # Full linear model
+  fit_full <- lm(MedianIncome ~ ., data = train_data)
+
+  # Backward AIC model
+  fit_backward <- step(
+    fit_full,
+    direction = "backward",
+    trace = 0
+  )
+
+  # Full quadratic model
+  fit_quad <- lm(
+    MedianIncome ~ . + I(UnempRate2025^2),
+    data = train_data
+  )
+
+  # Reduced quadratic model
+  fit_reduced_quad <- update(
+    fit_backward,
+    . ~ . + UnempRate2025 + I(UnempRate2025^2)
+  )
+
+  # Predict on the test data
+  pred_full[test_rows] <- predict(
+    fit_full, newdata = test_data
+  )
+
+  pred_backward[test_rows] <- predict(
+    fit_backward, newdata = test_data
+  )
+
+  pred_quad[test_rows] <- predict(
+    fit_quad, newdata = test_data
+  )
+
+  pred_reduced_quad[test_rows] <- predict(
+    fit_reduced_quad, newdata = test_data
+  )
+}
+
+# Calculate cross-validation RMSE
+actual <- county_analysis$MedianIncome
+
+rmse_full <- sqrt(mean((actual - pred_full)^2))
+rmse_backward <- sqrt(mean((actual - pred_backward)^2))
+rmse_quad <- sqrt(mean((actual - pred_quad)^2))
+rmse_reduced_quad <- sqrt(mean((actual - pred_reduced_quad)^2))
+
+# Compare four models
+data.frame(
+  Model = c("Full Linear Model",
+            "Backward AIC Model",
+            "Full Quadratic Model",
+            "Reduced Quadratic Model"),
+  CV_RMSE = round(c(rmse_full,
+                    rmse_backward,
+                    rmse_quad,
+                    rmse_reduced_quad), 2)
+)
+```
+The reduced quadratic model achieved the lowest cross-validation RMSE (\$6,850.31), followed closely by the full quadratic model (\$6,861.87). Both quadratic models achieved lower RMSEs than the full linear model (\$6,958.37) and the backward AIC model (\$6,935.39). However, the difference in RMSE between the two quadratic models was only \$11.56, representing an improvement of approximately 0.17%.
+
+Our primary objective was to examine how each of the 11 selected socioeconomic and demographic characteristics was associated with median household income while accounting for the other predictors. Although the reduced quadratic model achieved a slightly lower AIC and cross-validation RMSE, the improvements were minimal. Therefore, we selected the full quadratic model as our final model to retain all 11 predictors while accounting for the nonlinear relationship between unemployment rate and median household income.
+
+Because the quadratic term was identified after examining the full sample, the cross-validation results should be interpreted as exploratory.
+
+### Final Model
+
+```{r}
+final_model <- model_quad_unemp
+summary(final_model)
+b <- coef(final_model)
+u <- c(4, 5, 6)
+income_component <- b["UnempRate2025"] * u +
+  b["I(UnempRate2025^2)"] * u^2
+round(diff(income_component), 2)
+vif(final_model)
+```
+After adding the quadratic unemployment term, the VIFs for unemployment rate and its squared term increased to 14.34 and 13.42, respectively. These elevated VIFs reflect the strong correlation between the linear and quadratic terms. All other predictors had VIFs below 6. Both unemployment terms were retained to capture the nonlinear relationship while preserving model hierarchy. However, the individual coefficient estimates for these terms should be interpreted with caution.
+
+### Reassessing High-Leverage Observations
+
+```{r}
+n_final <- nrow(county_analysis)
+p_final <- length(coef(final_model))
+
+# Leverage
+lev_final <- influence(final_model)$hat
+lev_cutoff_final <- 2 * p_final / n_final
+
+high_lev_final <- which(lev_final > lev_cutoff_final)
+
+lev_cutoff_final
+length(high_lev_final)
+head(sort(lev_final, decreasing = TRUE), 10)
+max_index <- which.max(lev_final)
+data.frame(
+  County = dataset$County[max_index],
+  UnempRate2025 = county_analysis$UnempRate2025[max_index],
+  OriginalLeverage = lev[max_index],
+  FinalLeverage = lev_final[max_index]
+)
+new_high_lev <- which(
+  lev_final > lev_cutoff_final & lev <= lev_cutoff
+)
+data.frame(
+  County = dataset$County[new_high_lev],
+  OriginalLeverage = lev[new_high_lev],
+  FinalLeverage = lev_final[new_high_lev]
+)
+# Cook's distance
+cook_final <- cooks.distance(final_model)
+
+cook_final[max_index]
+which(cook_final >= 1)
+```
+Using the updated leverage cutoff of 0.0369, we identified 61 high-leverage observations in the final model. Yuma County, AZ (observation 423), had the highest leverage, increasing substantially from 0.1011 to 0.4955 after the quadratic unemployment term was introduced. This increase was associated with its unusually high unemployment rate of 14%. Carter County, MT (observation 391), was the only newly identified high-leverage observation.
+
+However, the Cook's distance for observation 423 was 0.0715, and no observation exceeded the Cook's distance threshold of 1. Therefore, all observations were retained in the final model.
+
+
+### Interpretation of the Final Model
+The final quadratic model explained 86.27% of the variation in median household income across the 704 counties, with an adjusted $R^2$ of 0.8603. The overall F-test was statistically significant ($F(12,691)=361.9$, $p<0.001$). Based on the conventional individual t-tests, all predictor terms were statistically significant at the 5% level except commute time ($p=0.1522$) and high school attainment rate ($p=0.9183$). However, because the diagnostic tests indicated heteroscedasticity and departures from normality, the results of the conventional t-tests and F-test should be interpreted with caution.
+
+
+Holding the other predictors constant, a \$100 higher monthly median rent was associated with approximately \$2,076 higher median household income, while a \$10,000 higher median home value was associated with approximately \$301 higher median household income.
+
+A one-percentage-point increase in bachelor's degree attainment, the proportion of residents under age 18, homeownership, and broadband subscription was associated with approximately \$487, \$1,187, \$786, and \$270 higher median household income, respectively. A one-percentage-point increase in the proportion of residents aged 65 or older and the uninsured rate was associated with approximately \$209 and \$530 lower median household income, respectively.
+
+The estimated association between unemployment and median household income varied with the unemployment rate. Holding the other predictors constant, predicted median household income was approximately \$2,021 lower at 5% unemployment than at 4%, and \$1,504 lower at 6% than at 5%. These county-level associations do not establish causation.
