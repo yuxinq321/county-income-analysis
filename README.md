@@ -16,10 +16,10 @@ The full quadratic model explained 86.27% of the variation in median household i
 
 ## Project Files
 
-- [R analysis](Final_Project_code.Rmd)
+- [R analysis](County_Income_Analysis_Code.rmd)
 - [County dataset](County_Data.csv)
-- [Final project report](STAT425_Final_Project_Report.pdf)
+- [Final project report](County_Income_Analysis_Report.pdf)
 
 ## How to Run
 
-Open `Final_Project_code.Rmd` in RStudio and knit it to PDF. Ensure `County_Data.csv` remains in the project directory and install the required R packages: `car`, `lmtest`, `MASS`, and `leaps`. PDF output requires a working LaTeX installation.
+Open `County_Income_Analysis_Code.rmd` in RStudio and knit it to PDF. Ensure `County_Data.csv` remains in the project directory and install the required R packages: `car`, `lmtest`, `MASS`, and `leaps`. PDF output requires a working LaTeX installation.
